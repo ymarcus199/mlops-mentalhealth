@@ -1,0 +1,47 @@
+services:
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: sahhay-backend
+    ports:
+      - "${BACKEND_PORT:-8000}:8000"
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      ENVIRONMENT: ${ENVIRONMENT:-development}
+      LOG_LEVEL: ${LOG_LEVEL:-INFO}
+      BACKEND_PORT: 8000
+      DATABASE_URL: ${DATABASE_URL:-sqlite+aiosqlite:////app/data_db/mann_saathi.db}
+      CORS_ORIGINS: ${CORS_ORIGINS:-http://localhost:5173}
+      HF_HOME: /app/.cache/huggingface
+      SAHAAY_MODEL_OUTPUT_DIR: /app/models/muril_calibrated_v2
+      MLFLOW_TRACKING_URI: sqlite:////app/mlflow_data/mlflow.db
+      MLFLOW_EXPERIMENT_NAME: ${MLFLOW_EXPERIMENT_NAME:-Sahhay-MuRIL-Experiments-Docker}
+      MLFLOW_DEFAULT_ARTIFACT_ROOT: file:///app/mlruns
+    volumes:
+      # Production MuRIL-MLPClassifier artifact (read-only, separate from container layer)
+      - ./backend/models/muril_calibrated_v2:/app/models/muril_calibrated_v2:ro
+      # Persistent Hugging Face cache for google/muril-base-cased (avoids re-download on restart)
+      - hf_cache:/app/.cache/huggingface
+      # Persistent MLflow SQLite store (preserves historical runs & stores new container runs)
+      - ./mlflow.db:/app/mlflow_data/mlflow.db
+      # Historical Windows MLflow artifacts preserved read-only
+      - ./backend/mlruns:/app/backend/mlruns:ro
+      # Linux-compatible artifact storage for new container-based MLflow runs
+      - mlflow_artifacts:/app/mlruns
+      # Persistent application SQLite database
+      - sahhay_app_db:/app/data_db
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://127.0.0.1:8000/api/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 60s
+
+volumes:
+  hf_cache:
+  mlflow_artifacts:
+  sahhay_app_db:
