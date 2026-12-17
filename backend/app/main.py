@@ -4,6 +4,8 @@ from __future__ import annotations
 
 from collections.abc import AsyncGenerator
 from contextlib import asynccontextmanager
+import logging
+import time
 from typing import cast
 
 from fastapi import FastAPI, Request, Response
@@ -15,7 +17,7 @@ from slowapi.util import get_remote_address
 from starlette.middleware.base import BaseHTTPMiddleware
 
 from app.config import get_settings
-from app.db import create_tables
+from app.db import create_tables, engine
 from app.routers import (
     auth_router,
     chat_router,
@@ -33,7 +35,30 @@ from app.routers import (
 from app.services.encryption import init_encryption
 
 settings = get_settings()
+logging.basicConfig(
+    level=getattr(logging, settings.log_level.upper(), logging.INFO),
+    format="%(asctime)s %(levelname)s [%(name)s] %(message)s",
+)
+request_logger = logging.getLogger("sahhay.http")
 limiter = Limiter(key_func=get_remote_address)
+
+
+class RequestObservabilityMiddleware(BaseHTTPMiddleware):
+    """Log request method, path, status, and latency without PII or payloads."""
+
+    async def dispatch(self, request: Request, call_next) -> Response:  # type: ignore[no-untyped-def]
+        start = time.perf_counter()
+        response = await call_next(request)
+        elapsed_ms = round((time.perf_counter() - start) * 1000.0, 2)
+        response.headers["X-Process-Time-Ms"] = str(elapsed_ms)
+        request_logger.info(
+            "method=%s path=%s status=%s latency_ms=%s",
+            request.method,
+            request.url.path,
+            response.status_code,
+            elapsed_ms,
+        )
+        return cast(Response, response)
 
 
 class SecurityHeadersMiddleware(BaseHTTPMiddleware):
@@ -84,7 +109,8 @@ async def lifespan(app: FastAPI) -> AsyncGenerator[None, None]:
 
     yield
 
-    # Shutdown logic (if any)
+    # Graceful shutdown: dispose database connection pool
+    await engine.dispose()
 
 
 def create_app() -> FastAPI:
@@ -93,9 +119,9 @@ def create_app() -> FastAPI:
         title="Sahhay API",
         description="Multilingual Mental Health Support Companion API",
         version="0.1.0",
-        docs_url="/docs",
-        redoc_url="/redoc",
-        openapi_url="/openapi.json",
+        docs_url=None if settings.is_production else "/docs",
+        redoc_url=None if settings.is_production else "/redoc",
+        openapi_url=None if settings.is_production else "/openapi.json",
         lifespan=lifespan,
     )
 
@@ -104,8 +130,9 @@ def create_app() -> FastAPI:
     app.add_exception_handler(RateLimitExceeded, _rate_limit_exceeded_handler)  # type: ignore[arg-type]
     app.add_middleware(SlowAPIMiddleware)
 
-    # Security Headers
+    # Security Headers & Request Latency Observability
     app.add_middleware(SecurityHeadersMiddleware)
+    app.add_middleware(RequestObservabilityMiddleware)
 
     # CORS
     app.add_middleware(

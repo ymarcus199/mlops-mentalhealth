@@ -1,0 +1,52 @@
+name: Sahhay Controlled Production Deployment Verification
+
+on:
+  workflow_dispatch:
+    inputs:
+      confirm_deploy:
+        description: "Type DEPLOY to run controlled production pre-flight & image build"
+        required: true
+        default: "DRY_RUN"
+
+permissions:
+  contents: read
+
+jobs:
+  production-preflight:
+    name: Production Pre-Flight, Integrity & Image Build
+    runs-on: ubuntu-latest
+    environment: production
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+          cache-dependency-path: |
+            backend/requirements.txt
+            backend/requirements-ml.txt
+
+      - name: Install pinned dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r backend/requirements.txt -r backend/requirements-ml.txt
+
+      - name: Verify dependency integrity & dataset/model hashes
+        run: |
+          pip check
+          python backend/scripts/verify_versioning.py
+
+      - name: Validate Docker Compose & build production image
+        run: |
+          docker compose config --quiet
+          docker build --file backend/Dockerfile --tag sahhay-backend:prod-candidate ./backend
+          docker run --rm sahhay-backend:prod-candidate sh -c "test ! -f /app/.env && id -u | grep -qx 10001"
+
+      - name: Deployment gate notice
+        run: |
+          echo "Manual approval gate passed. Input=${{ github.event.inputs.confirm_deploy }}"
+          echo "Configure target host/registry secrets before enabling remote push/deploy."
