@@ -93,3 +93,19 @@ docker compose restart backend
 - **FAILED Checks:** None.
 - **UNVERIFIED Checks (External Blocker — Missing Docker Engine):**
   - Live `docker compose build`, container startup, non-root `whoami`, `/api/health`, `/api/chat/message`, in-container `pytest`, and container restart persistence remain unverified until Docker Desktop / Engine is installed.
+
+## 10. Phase 5.3 Final Docker Runtime Readiness Audit
+- **Environment Audit:**
+  - `docker --version`: not recognized (CLI not installed on Windows host).
+  - `docker compose version`: not recognized (Compose plugin not installed).
+  - `C:\Program Files\Docker\Docker\resources\bin\docker.exe`: `False` (Docker Desktop not installed).
+  - `wsl -d Ubuntu -e sh -c "which docker"`: `docker not found in WSL2 Ubuntu`.
+- **Static Configuration Audit:** Verified `backend/Dockerfile`, `backend/.dockerignore`, `docker-compose.yml`, and `docs/DOCKER_DEPLOYMENT.md` (Python 3.12 compatibility, non-root `sahhay` user, `:ro` production model mount, `sahhay_app_db`, `hf_cache`, MLflow SQLite + Linux `/app/mlruns` volume, `/api/health` check, and environment variable consistency).
+- **Integrity (`verify_versioning.py`):**
+  - Production model: `d43bf72b2fc360ab41b467964388c92a606acd63d71fd95c6714bac9e16375a0` (`[OK]`)
+  - Training dataset (`4365` rows): `5b1257fffd34aa814b31da6927b8e7a64067371aea19f398a37269cabdce90df` (`[OK]`)
+  - Validation dataset (`485` rows): `bdf46594285a43e2a4b4dfc81a6c7cf2ffbde9660888325acf4bbbf377fb3409` (`[OK]`)
+  - Independent test dataset (`965` rows): `aeb9f6dbd07726cb56d4376bc36ef5543fc2303e0a0aca900ceadec540e88d5c` (`[OK]`)
+  - MLflow `Sahhay-MuRIL-Experiments`: 2 `FINISHED` runs intact (`[OK]`)
+- **Tests (`pytest`):** `tests/test_model_safety.py`, `tests/test_companion.py`, `tests/test_crisis.py`, `tests/test_distress_deep.py` → **44 passed in 101.75s** (`0 failed, 0 skipped`).
+- **Step 3 Runtime Checks (`docker compose config/build/up`, in-container `whoami`/`pip check`/`/api/health`/`/api/chat/message`/MLflow new run/restart):** **UNVERIFIED** (blocked by missing Docker Desktop / Docker Engine on host and WSL2).
