@@ -42,9 +42,9 @@ jobs:
       - name: Verify dataset and production model SHA-256 integrity
         run: python backend/scripts/verify_versioning.py
 
-      - name: Run full backend pytest suite
+      - name: Run full backend pytest suite with coverage
         working-directory: backend
-        run: pytest -q -rs
+        run: pytest -q -rs --cov=app --cov-report=term-missing
 
   docker-build-verify:
     name: Docker Compose & Backend Image Build Check
