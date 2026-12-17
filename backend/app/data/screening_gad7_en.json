@@ -1,0 +1,79 @@
+{
+  "type": "gad7",
+  "title": "GAD-7 (Generalized Anxiety Disorder 7-item)",
+  "description": "Over the last 2 weeks, how often have you been bothered by the following problems?",
+  "needs_native_review": false,
+  "questions": [
+    {
+      "index": 1,
+      "text": "Feeling nervous, anxious, or on edge",
+      "options": [
+        {"text": "Not at all", "score": 0},
+        {"text": "Several days", "score": 1},
+        {"text": "More than half the days", "score": 2},
+        {"text": "Nearly every day", "score": 3}
+      ]
+    },
+    {
+      "index": 2,
+      "text": "Not being able to stop or control worrying",
+      "options": [
+        {"text": "Not at all", "score": 0},
+        {"text": "Several days", "score": 1},
+        {"text": "More than half the days", "score": 2},
+        {"text": "Nearly every day", "score": 3}
+      ]
+    },
+    {
+      "index": 3,
+      "text": "Worrying too much about different things",
+      "options": [
+        {"text": "Not at all", "score": 0},
+        {"text": "Several days", "score": 1},
+        {"text": "More than half the days", "score": 2},
+        {"text": "Nearly every day", "score": 3}
+      ]
+    },
+    {
+      "index": 4,
+      "text": "Trouble relaxing",
+      "options": [
+        {"text": "Not at all", "score": 0},
+        {"text": "Several days", "score": 1},
+        {"text": "More than half the days", "score": 2},
+        {"text": "Nearly every day", "score": 3}
+      ]
+    },
+    {
+      "index": 5,
+      "text": "Being so restless that it is hard to sit still",
+      "options": [
+        {"text": "Not at all", "score": 0},
+        {"text": "Several days", "score": 1},
+        {"text": "More than half the days", "score": 2},
+        {"text": "Nearly every day", "score": 3}
+      ]
+    },
+    {
+      "index": 6,
+      "text": "Becoming easily annoyed or irritable",
+      "options": [
+        {"text": "Not at all", "score": 0},
+        {"text": "Several days", "score": 1},
+        {"text": "More than half the days", "score": 2},
+        {"text": "Nearly every day", "score": 3}
+      ]
+    },
+    {
+      "index": 7,
+      "text": "Feeling afraid, as if something awful might happen",
+      "options": [
+        {"text": "Not at all", "score": 0},
+        {"text": "Several days", "score": 1},
+        {"text": "More than half the days", "score": 2},
+        {"text": "Nearly every day", "score": 3}
+      ]
+    }
+  ]
+}
+

@@ -1,0 +1,62 @@
+{
+  "model_name": "MuRIL-MLPClassifier",
+  "version": "v2",
+  "artifact_path": "backend/models/muril_calibrated_v2/muril_classifier.joblib",
+  "artifact_size_bytes": 2571338,
+  "artifact_sha256": "d43bf72b2fc360ab41b467964388c92a606acd63d71fd95c6714bac9e16375a0",
+  "base_encoder": "google/muril-base-cased",
+  "model_revision": "afd9f36c7923d54e97903922ff1b260d091d202f",
+  "seed": 42,
+  "dependency_versions": {
+    "torch": "2.15.0",
+    "transformers": "5.27.0",
+    "tokenizers": "0.23.3",
+    "scikit-learn": "1.10.0",
+    "numpy": "2.5.4",
+    "pandas": "3.1.1",
+    "joblib": "1.6.0",
+    "huggingface-hub": "2.7.0"
+  },
+  "embedding_dim": 768,
+  "pooling": "attention_mask_mean_pool + L2_normalize",
+  "max_length": 128,
+  "classifier": {
+    "type": "MLPClassifier",
+    "hidden_layer_sizes": [
+      256,
+      64
+    ],
+    "activation": "relu",
+    "early_stopping": true,
+    "random_state": 42
+  },
+  "classes": {
+    "0": "low",
+    "1": "moderate",
+    "2": "severe"
+  },
+  "datasets": {
+    "train_file": "backend/data/sahaay_train.csv",
+    "train_rows": 4365,
+    "val_file": "backend/data/sahaay_val.csv",
+    "val_rows": 485,
+    "independent_test_file": "backend/data/sahaay_hf_test_clean.csv",
+    "independent_test_rows": 965
+  },
+  "validation_metrics": {
+    "accuracy": 0.7876,
+    "macro_f1": 0.7865,
+    "severe_recall": 0.8693
+  },
+  "independent_test_metrics": {
+    "accuracy": 0.744,
+    "macro_precision": 0.7251,
+    "macro_recall": 0.7019,
+    "macro_f1": 0.7102,
+    "weighted_f1": 0.7399,
+    "severe_recall": 0.6695,
+    "severe_precision": 0.6639,
+    "severe_f1": 0.6667
+  },
+  "updated_at": "2026-12-17T05:09:12.730554+00:00"
+}

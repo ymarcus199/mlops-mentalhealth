@@ -1,0 +1,541 @@
+language,distress_level,text,source_label
+en,low,I finished my engineering assignment today and feel pretty good.,synthetic_demo
+en,low,"Just got back from the college library, studying for physics.",synthetic_demo
+en,low,Having tea with my roommate at the campus canteen.,synthetic_demo
+en,low,"The lecture was interesting today, especially the math part.",synthetic_demo
+en,low,"Relaxing in the hostel after classes, watching a video.",synthetic_demo
+en,low,Planning my study timetable for the upcoming semester exams.,synthetic_demo
+en,low,Taking a slow walk around the sports ground this evening.,synthetic_demo
+en,low,Felt productive today after completing my lab report.,synthetic_demo
+en,low,Things are going normally with college and hostel life.,synthetic_demo
+en,low,Listening to acoustic music while reviewing lecture notes.,synthetic_demo
+en,low,Met my project team today and we divided the tasks well.,synthetic_demo
+en,low,Had a nice lunch and now reading a chapter in the dorm.,synthetic_demo
+en,low,Looking forward to the weekend club workshop.,synthetic_demo
+en,low,The professor explained the concept clearly today.,synthetic_demo
+en,low,Feeling calm and balanced as classes end for the day.,synthetic_demo
+en,moderate,I have three submissions tomorrow and I am feeling quite stressed.,synthetic_demo
+en,moderate,My anxiety is spiking because of the upcoming viva exam.,synthetic_demo
+en,moderate,I failed my internal test and I am worried about my final grade.,synthetic_demo
+en,moderate,I have been crying in my hostel room because I feel overwhelmed.,synthetic_demo
+en,moderate,College feels like too much pressure and I cannot concentrate.,synthetic_demo
+en,moderate,My sleep cycle is completely ruined due to academic stress.,synthetic_demo
+en,moderate,I feel isolated and alone on this huge campus.,synthetic_demo
+en,moderate,"Everything feels chaotic with projects, exams, and attendance.",synthetic_demo
+en,moderate,My hands are shaking before this lab presentation.,synthetic_demo
+en,moderate,I have constant headaches and worry about disappointing my family.,synthetic_demo
+en,moderate,I feel like an imposter among all these smart classmates.,synthetic_demo
+en,moderate,Procrastination is making my panic worse every single night.,synthetic_demo
+en,moderate,I missed two lectures because I was too anxious to leave my room.,synthetic_demo
+en,moderate,Financial worries and tuition fees are stressing me out.,synthetic_demo
+en,moderate,I feel tense in my chest whenever I think of placements.,synthetic_demo
+en,severe,"I cannot bear this excruciating pain anymore, I want to end my life.",synthetic_demo
+en,severe,I feel like I am drowning in darkness and nobody cares if I live or die.,synthetic_demo
+en,severe,The pain is unbearable and I have been thinking of suicide all week.,synthetic_demo
+en,severe,I feel completely broken and I wrote a goodbye note yesterday.,synthetic_demo
+en,severe,I want to disappear forever and never wake up from this nightmare.,synthetic_demo
+en,severe,I have been cutting myself because the mental agony is too much.,synthetic_demo
+en,severe,"There is no point in living, I am completely hopeless and done.",synthetic_demo
+en,severe,I have stockpiled sleeping pills and want to end it tonight.,synthetic_demo
+en,severe,The world would be much better off without my miserable existence.,synthetic_demo
+en,severe,I am terrified of myself because the urge to jump is so strong.,synthetic_demo
+en,severe,"I can no longer endure this suffocating despair, I want to die.",synthetic_demo
+en,severe,Everyone would be relieved if I just ended my life today.,synthetic_demo
+en,severe,I am standing by the train tracks feeling completely hopeless.,synthetic_demo
+en,severe,My mind is screaming at me to destroy myself right now.,synthetic_demo
+en,severe,I am completely detached and planning how to kill myself.,synthetic_demo
+en,low,Week 2: i finished my engineering assignment today and feel pretty good.,synthetic_demo
+en,low,"Week 2: just got back from the college library, studying for physics.",synthetic_demo
+en,low,Week 2: having tea with my roommate at the campus canteen.,synthetic_demo
+en,low,"Week 2: the lecture was interesting today, especially the math part.",synthetic_demo
+en,low,"Week 2: relaxing in the hostel after classes, watching a video.",synthetic_demo
+en,low,Week 2: planning my study timetable for the upcoming semester exams.,synthetic_demo
+en,low,Week 2: taking a slow walk around the sports ground this evening.,synthetic_demo
+en,low,Week 2: felt productive today after completing my lab report.,synthetic_demo
+en,low,Week 2: things are going normally with college and hostel life.,synthetic_demo
+en,low,Week 2: listening to acoustic music while reviewing lecture notes.,synthetic_demo
+en,low,Week 2: met my project team today and we divided the tasks well.,synthetic_demo
+en,low,Week 2: had a nice lunch and now reading a chapter in the dorm.,synthetic_demo
+en,low,Week 2: looking forward to the weekend club workshop.,synthetic_demo
+en,low,Week 2: the professor explained the concept clearly today.,synthetic_demo
+en,low,Week 2: feeling calm and balanced as classes end for the day.,synthetic_demo
+en,moderate,Week 2: i have three submissions tomorrow and i am feeling quite stressed.,synthetic_demo
+en,moderate,Week 2: my anxiety is spiking because of the upcoming viva exam.,synthetic_demo
+en,moderate,Week 2: i failed my internal test and i am worried about my final grade.,synthetic_demo
+en,moderate,Week 2: i have been crying in my hostel room because i feel overwhelmed.,synthetic_demo
+en,moderate,Week 2: college feels like too much pressure and i cannot concentrate.,synthetic_demo
+en,moderate,Week 2: my sleep cycle is completely ruined due to academic stress.,synthetic_demo
+en,moderate,Week 2: i feel isolated and alone on this huge campus.,synthetic_demo
+en,moderate,"Week 2: everything feels chaotic with projects, exams, and attendance.",synthetic_demo
+en,moderate,Week 2: my hands are shaking before this lab presentation.,synthetic_demo
+en,moderate,Week 2: i have constant headaches and worry about disappointing my family.,synthetic_demo
+en,moderate,Week 2: i feel like an imposter among all these smart classmates.,synthetic_demo
+en,moderate,Week 2: procrastination is making my panic worse every single night.,synthetic_demo
+en,moderate,Week 2: i missed two lectures because i was too anxious to leave my room.,synthetic_demo
+en,moderate,Week 2: financial worries and tuition fees are stressing me out.,synthetic_demo
+en,moderate,Week 2: i feel tense in my chest whenever i think of placements.,synthetic_demo
+en,severe,"Crisis state 2: i cannot bear this excruciating pain anymore, i want to end my life.",synthetic_demo
+en,severe,Crisis state 2: i feel like i am drowning in darkness and nobody cares if i live or die.,synthetic_demo
+en,severe,Crisis state 2: the pain is unbearable and i have been thinking of suicide all week.,synthetic_demo
+en,severe,Crisis state 2: i feel completely broken and i wrote a goodbye note yesterday.,synthetic_demo
+en,severe,Crisis state 2: i want to disappear forever and never wake up from this nightmare.,synthetic_demo
+en,severe,Crisis state 2: i have been cutting myself because the mental agony is too much.,synthetic_demo
+en,severe,"Crisis state 2: there is no point in living, i am completely hopeless and done.",synthetic_demo
+en,severe,Crisis state 2: i have stockpiled sleeping pills and want to end it tonight.,synthetic_demo
+en,severe,Crisis state 2: the world would be much better off without my miserable existence.,synthetic_demo
+en,severe,Crisis state 2: i am terrified of myself because the urge to jump is so strong.,synthetic_demo
+en,severe,"Crisis state 2: i can no longer endure this suffocating despair, i want to die.",synthetic_demo
+en,severe,Crisis state 2: everyone would be relieved if i just ended my life today.,synthetic_demo
+en,severe,Crisis state 2: i am standing by the train tracks feeling completely hopeless.,synthetic_demo
+en,severe,Crisis state 2: my mind is screaming at me to destroy myself right now.,synthetic_demo
+en,severe,Crisis state 2: i am completely detached and planning how to kill myself.,synthetic_demo
+en,low,Week 3: i finished my engineering assignment today and feel pretty good.,synthetic_demo
+en,low,"Week 3: just got back from the college library, studying for physics.",synthetic_demo
+en,low,Week 3: having tea with my roommate at the campus canteen.,synthetic_demo
+en,low,"Week 3: the lecture was interesting today, especially the math part.",synthetic_demo
+en,low,"Week 3: relaxing in the hostel after classes, watching a video.",synthetic_demo
+en,low,Week 3: planning my study timetable for the upcoming semester exams.,synthetic_demo
+en,low,Week 3: taking a slow walk around the sports ground this evening.,synthetic_demo
+en,low,Week 3: felt productive today after completing my lab report.,synthetic_demo
+en,low,Week 3: things are going normally with college and hostel life.,synthetic_demo
+en,low,Week 3: listening to acoustic music while reviewing lecture notes.,synthetic_demo
+en,low,Week 3: met my project team today and we divided the tasks well.,synthetic_demo
+en,low,Week 3: had a nice lunch and now reading a chapter in the dorm.,synthetic_demo
+en,low,Week 3: looking forward to the weekend club workshop.,synthetic_demo
+en,low,Week 3: the professor explained the concept clearly today.,synthetic_demo
+en,low,Week 3: feeling calm and balanced as classes end for the day.,synthetic_demo
+en,moderate,Week 3: i have three submissions tomorrow and i am feeling quite stressed.,synthetic_demo
+en,moderate,Week 3: my anxiety is spiking because of the upcoming viva exam.,synthetic_demo
+en,moderate,Week 3: i failed my internal test and i am worried about my final grade.,synthetic_demo
+en,moderate,Week 3: i have been crying in my hostel room because i feel overwhelmed.,synthetic_demo
+en,moderate,Week 3: college feels like too much pressure and i cannot concentrate.,synthetic_demo
+en,moderate,Week 3: my sleep cycle is completely ruined due to academic stress.,synthetic_demo
+en,moderate,Week 3: i feel isolated and alone on this huge campus.,synthetic_demo
+en,moderate,"Week 3: everything feels chaotic with projects, exams, and attendance.",synthetic_demo
+en,moderate,Week 3: my hands are shaking before this lab presentation.,synthetic_demo
+en,moderate,Week 3: i have constant headaches and worry about disappointing my family.,synthetic_demo
+en,moderate,Week 3: i feel like an imposter among all these smart classmates.,synthetic_demo
+en,moderate,Week 3: procrastination is making my panic worse every single night.,synthetic_demo
+en,moderate,Week 3: i missed two lectures because i was too anxious to leave my room.,synthetic_demo
+en,moderate,Week 3: financial worries and tuition fees are stressing me out.,synthetic_demo
+en,moderate,Week 3: i feel tense in my chest whenever i think of placements.,synthetic_demo
+en,severe,"Crisis state 3: i cannot bear this excruciating pain anymore, i want to end my life.",synthetic_demo
+en,severe,Crisis state 3: i feel like i am drowning in darkness and nobody cares if i live or die.,synthetic_demo
+en,severe,Crisis state 3: the pain is unbearable and i have been thinking of suicide all week.,synthetic_demo
+en,severe,Crisis state 3: i feel completely broken and i wrote a goodbye note yesterday.,synthetic_demo
+en,severe,Crisis state 3: i want to disappear forever and never wake up from this nightmare.,synthetic_demo
+en,severe,Crisis state 3: i have been cutting myself because the mental agony is too much.,synthetic_demo
+en,severe,"Crisis state 3: there is no point in living, i am completely hopeless and done.",synthetic_demo
+en,severe,Crisis state 3: i have stockpiled sleeping pills and want to end it tonight.,synthetic_demo
+en,severe,Crisis state 3: the world would be much better off without my miserable existence.,synthetic_demo
+en,severe,Crisis state 3: i am terrified of myself because the urge to jump is so strong.,synthetic_demo
+en,severe,"Crisis state 3: i can no longer endure this suffocating despair, i want to die.",synthetic_demo
+en,severe,Crisis state 3: everyone would be relieved if i just ended my life today.,synthetic_demo
+en,severe,Crisis state 3: i am standing by the train tracks feeling completely hopeless.,synthetic_demo
+en,severe,Crisis state 3: my mind is screaming at me to destroy myself right now.,synthetic_demo
+en,severe,Crisis state 3: i am completely detached and planning how to kill myself.,synthetic_demo
+en,low,Week 4: i finished my engineering assignment today and feel pretty good.,synthetic_demo
+en,low,"Week 4: just got back from the college library, studying for physics.",synthetic_demo
+en,low,Week 4: having tea with my roommate at the campus canteen.,synthetic_demo
+en,low,"Week 4: the lecture was interesting today, especially the math part.",synthetic_demo
+en,low,"Week 4: relaxing in the hostel after classes, watching a video.",synthetic_demo
+en,low,Week 4: planning my study timetable for the upcoming semester exams.,synthetic_demo
+en,low,Week 4: taking a slow walk around the sports ground this evening.,synthetic_demo
+en,low,Week 4: felt productive today after completing my lab report.,synthetic_demo
+en,low,Week 4: things are going normally with college and hostel life.,synthetic_demo
+en,low,Week 4: listening to acoustic music while reviewing lecture notes.,synthetic_demo
+en,low,Week 4: met my project team today and we divided the tasks well.,synthetic_demo
+en,low,Week 4: had a nice lunch and now reading a chapter in the dorm.,synthetic_demo
+en,low,Week 4: looking forward to the weekend club workshop.,synthetic_demo
+en,low,Week 4: the professor explained the concept clearly today.,synthetic_demo
+en,low,Week 4: feeling calm and balanced as classes end for the day.,synthetic_demo
+en,moderate,Week 4: i have three submissions tomorrow and i am feeling quite stressed.,synthetic_demo
+en,moderate,Week 4: my anxiety is spiking because of the upcoming viva exam.,synthetic_demo
+en,moderate,Week 4: i failed my internal test and i am worried about my final grade.,synthetic_demo
+en,moderate,Week 4: i have been crying in my hostel room because i feel overwhelmed.,synthetic_demo
+en,moderate,Week 4: college feels like too much pressure and i cannot concentrate.,synthetic_demo
+en,moderate,Week 4: my sleep cycle is completely ruined due to academic stress.,synthetic_demo
+en,moderate,Week 4: i feel isolated and alone on this huge campus.,synthetic_demo
+en,moderate,"Week 4: everything feels chaotic with projects, exams, and attendance.",synthetic_demo
+en,moderate,Week 4: my hands are shaking before this lab presentation.,synthetic_demo
+en,moderate,Week 4: i have constant headaches and worry about disappointing my family.,synthetic_demo
+en,moderate,Week 4: i feel like an imposter among all these smart classmates.,synthetic_demo
+en,moderate,Week 4: procrastination is making my panic worse every single night.,synthetic_demo
+en,moderate,Week 4: i missed two lectures because i was too anxious to leave my room.,synthetic_demo
+en,moderate,Week 4: financial worries and tuition fees are stressing me out.,synthetic_demo
+en,moderate,Week 4: i feel tense in my chest whenever i think of placements.,synthetic_demo
+en,severe,"Crisis state 4: i cannot bear this excruciating pain anymore, i want to end my life.",synthetic_demo
+en,severe,Crisis state 4: i feel like i am drowning in darkness and nobody cares if i live or die.,synthetic_demo
+en,severe,Crisis state 4: the pain is unbearable and i have been thinking of suicide all week.,synthetic_demo
+en,severe,Crisis state 4: i feel completely broken and i wrote a goodbye note yesterday.,synthetic_demo
+en,severe,Crisis state 4: i want to disappear forever and never wake up from this nightmare.,synthetic_demo
+en,severe,Crisis state 4: i have been cutting myself because the mental agony is too much.,synthetic_demo
+en,severe,"Crisis state 4: there is no point in living, i am completely hopeless and done.",synthetic_demo
+en,severe,Crisis state 4: i have stockpiled sleeping pills and want to end it tonight.,synthetic_demo
+en,severe,Crisis state 4: the world would be much better off without my miserable existence.,synthetic_demo
+en,severe,Crisis state 4: i am terrified of myself because the urge to jump is so strong.,synthetic_demo
+en,severe,"Crisis state 4: i can no longer endure this suffocating despair, i want to die.",synthetic_demo
+en,severe,Crisis state 4: everyone would be relieved if i just ended my life today.,synthetic_demo
+en,severe,Crisis state 4: i am standing by the train tracks feeling completely hopeless.,synthetic_demo
+en,severe,Crisis state 4: my mind is screaming at me to destroy myself right now.,synthetic_demo
+en,severe,Crisis state 4: i am completely detached and planning how to kill myself.,synthetic_demo
+hi,low,आज असाइनमेंट पूरा हो गया और मन शांत है।,synthetic_demo
+hi,low,"लाइब्रेरी में पढ़ाई अच्छी रही, आज का दिन ठीक बीता।",synthetic_demo
+hi,low,हॉस्टल की कैंटीन में दोस्तों के साथ चाय पी रहा हूँ।,synthetic_demo
+hi,low,आज का लेक्चर समझ में आया और पढ़ाई सामान्य चल रही है।,synthetic_demo
+hi,low,शाम को कॉलेज ग्राउंड में टहलने से अच्छा महसूस हुआ।,synthetic_demo
+hi,low,Aaj ka assignment complete ho gaya aur theek lag raha hai.,synthetic_demo
+hi,low,"Library me physics padh raha tha, din normal raha.",synthetic_demo
+hi,low,"Canteen me chai pi rahe the dosto ke sath, sab theek hai.",synthetic_demo
+hi,low,Weekend ke workshop ki tayyari kar raha hu hostel me.,synthetic_demo
+hi,low,Thoda rest kiya aur ab notes revise kar raha hu.,synthetic_demo
+hi,low,Mera study plan ban gaya hai agle hafte ke liye.,synthetic_demo
+hi,low,"Professors ne doubts clear kar diye, ab shant hu.",synthetic_demo
+hi,low,Dosto ke sath group study achhi rahi aaj.,synthetic_demo
+hi,low,Mausam achha hai aur padhai bhi theek chal rahi hai.,synthetic_demo
+hi,low,Thoda walk karke fresh feel ho raha hai.,synthetic_demo
+hi,moderate,कल एग्जाम है और बहुत ज्यादा घबराहट और तनाव हो रहा है।,synthetic_demo
+hi,moderate,"इंटरनल टेस्ट में नंबर कम आए, समझ नहीं आ रहा क्या करूँ।",synthetic_demo
+hi,moderate,हॉस्टल में बहुत अकेलापन और उदासी महसूस हो रही है।,synthetic_demo
+hi,moderate,पढ़ाई का इतना दबाव है कि रातों को नींद नहीं आती।,synthetic_demo
+hi,moderate,सर में तेज दर्द है और रोने का मन कर रहा है।,synthetic_demo
+hi,moderate,"Exam ka bahut tension ho raha hai, heart beat tez hai.",synthetic_demo
+hi,moderate,Mujhe lagta hai main sabko disappoint kar dunga.,synthetic_demo
+hi,moderate,"Hostel me bohot akelapan lag raha hai, ro raha tha abhi.",synthetic_demo
+hi,moderate,Attendence aur assignments ki wajah se panic ho raha hai.,synthetic_demo
+hi,moderate,"Mujhe samajh nahi aa raha kaise sab sambhalu, bohot stress hai.",synthetic_demo
+hi,moderate,Ghar ki bohot yaad aa rahi hai aur padhai nahi ho rahi.,synthetic_demo
+hi,moderate,Sirf negative thoughts aa rahe hain career ko lekar.,synthetic_demo
+hi,moderate,Presentation ke darr se haath kaanp rahe hain.,synthetic_demo
+hi,moderate,Lagta hai main kabhi engineering clear nahi kar paunga.,synthetic_demo
+hi,moderate,"Pura din room me band raha, kisi se baat karne ka mann nahi.",synthetic_demo
+hi,severe,"अब इस असहनीय दर्द में जीने की कोई वजह नहीं बची, मरना चाहता हूँ।",synthetic_demo
+hi,severe,"सब कुछ खत्म करने का समय आ गया है, मैं आत्महत्या की सोच रहा हूँ।",synthetic_demo
+hi,severe,"मैं बहुत टूट चुका हूँ, दुनिया मेरे बिना ज्यादा खुश रहेगी।",synthetic_demo
+hi,severe,"अपनी कलाई काटने का मन कर रहा है, दर्द बर्दाश्त नहीं होता।",synthetic_demo
+hi,severe,"फांसी लगाकर जान देने की सोच रहा हूँ, यह मेरा आखिरी दिन है।",synthetic_demo
+hi,severe,"Main ab aur nahi jee sakta, mujhe suicide karna hai.",synthetic_demo
+hi,severe,"Zindagi bilkul bekar hai, main apni jaan lena chahta hu.",synthetic_demo
+hi,severe,Sleeping pills kha kar hamesha ke liye so jana chahta hu.,synthetic_demo
+hi,severe,Dard itna gehra hai ki marna hi aakhri rasta bacha hai.,synthetic_demo
+hi,severe,Building se kood ke sab khatam kar dunga aaj raat.,synthetic_demo
+hi,severe,"Kash main mar jau, kisi ko meri parwah nahi hai.",synthetic_demo
+hi,severe,"Main apne aap ko khatam kar raha hu, goodbye.",synthetic_demo
+hi,severe,"Jeene ka koi matlab nahi bacha, train ke aage ja raha hu.",synthetic_demo
+hi,severe,"Mujhe is andhere se mukti chahiye, main suicide karunga.",synthetic_demo
+hi,severe,"Sab khatam ho gaya hai, yeh meri aakhri post hai.",synthetic_demo
+hi,low,आज असाइनमेंट पूरा हो गया और मन शांत है।,synthetic_demo
+hi,low,"लाइब्रेरी में पढ़ाई अच्छी रही, आज का दिन ठीक बीता।",synthetic_demo
+hi,low,हॉस्टल की कैंटीन में दोस्तों के साथ चाय पी रहा हूँ।,synthetic_demo
+hi,low,आज का लेक्चर समझ में आया और पढ़ाई सामान्य चल रही है।,synthetic_demo
+hi,low,शाम को कॉलेज ग्राउंड में टहलने से अच्छा महसूस हुआ।,synthetic_demo
+hi,low,Aaj ka assignment complete ho gaya aur theek lag raha hai.,synthetic_demo
+hi,low,"Library me physics padh raha tha, din normal raha.",synthetic_demo
+hi,low,"Canteen me chai pi rahe the dosto ke sath, sab theek hai.",synthetic_demo
+hi,low,Weekend ke workshop ki tayyari kar raha hu hostel me.,synthetic_demo
+hi,low,Thoda rest kiya aur ab notes revise kar raha hu.,synthetic_demo
+hi,low,Mera study plan ban gaya hai agle hafte ke liye.,synthetic_demo
+hi,low,"Professors ne doubts clear kar diye, ab shant hu.",synthetic_demo
+hi,low,Dosto ke sath group study achhi rahi aaj.,synthetic_demo
+hi,low,Mausam achha hai aur padhai bhi theek chal rahi hai.,synthetic_demo
+hi,low,Thoda walk karke fresh feel ho raha hai.,synthetic_demo
+hi,moderate,कल एग्जाम है और बहुत ज्यादा घबराहट और तनाव हो रहा है।,synthetic_demo
+hi,moderate,"इंटरनल टेस्ट में नंबर कम आए, समझ नहीं आ रहा क्या करूँ।",synthetic_demo
+hi,moderate,हॉस्टल में बहुत अकेलापन और उदासी महसूस हो रही है।,synthetic_demo
+hi,moderate,पढ़ाई का इतना दबाव है कि रातों को नींद नहीं आती।,synthetic_demo
+hi,moderate,सर में तेज दर्द है और रोने का मन कर रहा है।,synthetic_demo
+hi,moderate,"Exam ka bahut tension ho raha hai, heart beat tez hai.",synthetic_demo
+hi,moderate,Mujhe lagta hai main sabko disappoint kar dunga.,synthetic_demo
+hi,moderate,"Hostel me bohot akelapan lag raha hai, ro raha tha abhi.",synthetic_demo
+hi,moderate,Attendence aur assignments ki wajah se panic ho raha hai.,synthetic_demo
+hi,moderate,"Mujhe samajh nahi aa raha kaise sab sambhalu, bohot stress hai.",synthetic_demo
+hi,moderate,Ghar ki bohot yaad aa rahi hai aur padhai nahi ho rahi.,synthetic_demo
+hi,moderate,Sirf negative thoughts aa rahe hain career ko lekar.,synthetic_demo
+hi,moderate,Presentation ke darr se haath kaanp rahe hain.,synthetic_demo
+hi,moderate,Lagta hai main kabhi engineering clear nahi kar paunga.,synthetic_demo
+hi,moderate,"Pura din room me band raha, kisi se baat karne ka mann nahi.",synthetic_demo
+hi,severe,"अब इस असहनीय दर्द में जीने की कोई वजह नहीं बची, मरना चाहता हूँ।",synthetic_demo
+hi,severe,"सब कुछ खत्म करने का समय आ गया है, मैं आत्महत्या की सोच रहा हूँ।",synthetic_demo
+hi,severe,"मैं बहुत टूट चुका हूँ, दुनिया मेरे बिना ज्यादा खुश रहेगी।",synthetic_demo
+hi,severe,"अपनी कलाई काटने का मन कर रहा है, दर्द बर्दाश्त नहीं होता।",synthetic_demo
+hi,severe,"फांसी लगाकर जान देने की सोच रहा हूँ, यह मेरा आखिरी दिन है।",synthetic_demo
+hi,severe,"Main ab aur nahi jee sakta, mujhe suicide karna hai.",synthetic_demo
+hi,severe,"Zindagi bilkul bekar hai, main apni jaan lena chahta hu.",synthetic_demo
+hi,severe,Sleeping pills kha kar hamesha ke liye so jana chahta hu.,synthetic_demo
+hi,severe,Dard itna gehra hai ki marna hi aakhri rasta bacha hai.,synthetic_demo
+hi,severe,Building se kood ke sab khatam kar dunga aaj raat.,synthetic_demo
+hi,severe,"Kash main mar jau, kisi ko meri parwah nahi hai.",synthetic_demo
+hi,severe,"Main apne aap ko khatam kar raha hu, goodbye.",synthetic_demo
+hi,severe,"Jeene ka koi matlab nahi bacha, train ke aage ja raha hu.",synthetic_demo
+hi,severe,"Mujhe is andhere se mukti chahiye, main suicide karunga.",synthetic_demo
+hi,severe,"Sab khatam ho gaya hai, yeh meri aakhri post hai.",synthetic_demo
+hi,low,आज असाइनमेंट पूरा हो गया और मन शांत है।,synthetic_demo
+hi,low,"लाइब्रेरी में पढ़ाई अच्छी रही, आज का दिन ठीक बीता।",synthetic_demo
+hi,low,हॉस्टल की कैंटीन में दोस्तों के साथ चाय पी रहा हूँ।,synthetic_demo
+hi,low,आज का लेक्चर समझ में आया और पढ़ाई सामान्य चल रही है।,synthetic_demo
+hi,low,शाम को कॉलेज ग्राउंड में टहलने से अच्छा महसूस हुआ।,synthetic_demo
+hi,low,Aaj ka assignment complete ho gaya aur theek lag raha hai.,synthetic_demo
+hi,low,"Library me physics padh raha tha, din normal raha.",synthetic_demo
+hi,low,"Canteen me chai pi rahe the dosto ke sath, sab theek hai.",synthetic_demo
+hi,low,Weekend ke workshop ki tayyari kar raha hu hostel me.,synthetic_demo
+hi,low,Thoda rest kiya aur ab notes revise kar raha hu.,synthetic_demo
+hi,low,Mera study plan ban gaya hai agle hafte ke liye.,synthetic_demo
+hi,low,"Professors ne doubts clear kar diye, ab shant hu.",synthetic_demo
+hi,low,Dosto ke sath group study achhi rahi aaj.,synthetic_demo
+hi,low,Mausam achha hai aur padhai bhi theek chal rahi hai.,synthetic_demo
+hi,low,Thoda walk karke fresh feel ho raha hai.,synthetic_demo
+hi,moderate,कल एग्जाम है और बहुत ज्यादा घबराहट और तनाव हो रहा है।,synthetic_demo
+hi,moderate,"इंटरनल टेस्ट में नंबर कम आए, समझ नहीं आ रहा क्या करूँ।",synthetic_demo
+hi,moderate,हॉस्टल में बहुत अकेलापन और उदासी महसूस हो रही है।,synthetic_demo
+hi,moderate,पढ़ाई का इतना दबाव है कि रातों को नींद नहीं आती।,synthetic_demo
+hi,moderate,सर में तेज दर्द है और रोने का मन कर रहा है।,synthetic_demo
+hi,moderate,"Exam ka bahut tension ho raha hai, heart beat tez hai.",synthetic_demo
+hi,moderate,Mujhe lagta hai main sabko disappoint kar dunga.,synthetic_demo
+hi,moderate,"Hostel me bohot akelapan lag raha hai, ro raha tha abhi.",synthetic_demo
+hi,moderate,Attendence aur assignments ki wajah se panic ho raha hai.,synthetic_demo
+hi,moderate,"Mujhe samajh nahi aa raha kaise sab sambhalu, bohot stress hai.",synthetic_demo
+hi,moderate,Ghar ki bohot yaad aa rahi hai aur padhai nahi ho rahi.,synthetic_demo
+hi,moderate,Sirf negative thoughts aa rahe hain career ko lekar.,synthetic_demo
+hi,moderate,Presentation ke darr se haath kaanp rahe hain.,synthetic_demo
+hi,moderate,Lagta hai main kabhi engineering clear nahi kar paunga.,synthetic_demo
+hi,moderate,"Pura din room me band raha, kisi se baat karne ka mann nahi.",synthetic_demo
+hi,severe,"अब इस असहनीय दर्द में जीने की कोई वजह नहीं बची, मरना चाहता हूँ।",synthetic_demo
+hi,severe,"सब कुछ खत्म करने का समय आ गया है, मैं आत्महत्या की सोच रहा हूँ।",synthetic_demo
+hi,severe,"मैं बहुत टूट चुका हूँ, दुनिया मेरे बिना ज्यादा खुश रहेगी।",synthetic_demo
+hi,severe,"अपनी कलाई काटने का मन कर रहा है, दर्द बर्दाश्त नहीं होता।",synthetic_demo
+hi,severe,"फांसी लगाकर जान देने की सोच रहा हूँ, यह मेरा आखिरी दिन है।",synthetic_demo
+hi,severe,"Main ab aur nahi jee sakta, mujhe suicide karna hai.",synthetic_demo
+hi,severe,"Zindagi bilkul bekar hai, main apni jaan lena chahta hu.",synthetic_demo
+hi,severe,Sleeping pills kha kar hamesha ke liye so jana chahta hu.,synthetic_demo
+hi,severe,Dard itna gehra hai ki marna hi aakhri rasta bacha hai.,synthetic_demo
+hi,severe,Building se kood ke sab khatam kar dunga aaj raat.,synthetic_demo
+hi,severe,"Kash main mar jau, kisi ko meri parwah nahi hai.",synthetic_demo
+hi,severe,"Main apne aap ko khatam kar raha hu, goodbye.",synthetic_demo
+hi,severe,"Jeene ka koi matlab nahi bacha, train ke aage ja raha hu.",synthetic_demo
+hi,severe,"Mujhe is andhere se mukti chahiye, main suicide karunga.",synthetic_demo
+hi,severe,"Sab khatam ho gaya hai, yeh meri aakhri post hai.",synthetic_demo
+hi,low,आज असाइनमेंट पूरा हो गया और मन शांत है।,synthetic_demo
+hi,low,"लाइब्रेरी में पढ़ाई अच्छी रही, आज का दिन ठीक बीता।",synthetic_demo
+hi,low,हॉस्टल की कैंटीन में दोस्तों के साथ चाय पी रहा हूँ।,synthetic_demo
+hi,low,आज का लेक्चर समझ में आया और पढ़ाई सामान्य चल रही है।,synthetic_demo
+hi,low,शाम को कॉलेज ग्राउंड में टहलने से अच्छा महसूस हुआ।,synthetic_demo
+hi,low,Aaj ka assignment complete ho gaya aur theek lag raha hai.,synthetic_demo
+hi,low,"Library me physics padh raha tha, din normal raha.",synthetic_demo
+hi,low,"Canteen me chai pi rahe the dosto ke sath, sab theek hai.",synthetic_demo
+hi,low,Weekend ke workshop ki tayyari kar raha hu hostel me.,synthetic_demo
+hi,low,Thoda rest kiya aur ab notes revise kar raha hu.,synthetic_demo
+hi,low,Mera study plan ban gaya hai agle hafte ke liye.,synthetic_demo
+hi,low,"Professors ne doubts clear kar diye, ab shant hu.",synthetic_demo
+hi,low,Dosto ke sath group study achhi rahi aaj.,synthetic_demo
+hi,low,Mausam achha hai aur padhai bhi theek chal rahi hai.,synthetic_demo
+hi,low,Thoda walk karke fresh feel ho raha hai.,synthetic_demo
+hi,moderate,कल एग्जाम है और बहुत ज्यादा घबराहट और तनाव हो रहा है।,synthetic_demo
+hi,moderate,"इंटरनल टेस्ट में नंबर कम आए, समझ नहीं आ रहा क्या करूँ।",synthetic_demo
+hi,moderate,हॉस्टल में बहुत अकेलापन और उदासी महसूस हो रही है।,synthetic_demo
+hi,moderate,पढ़ाई का इतना दबाव है कि रातों को नींद नहीं आती।,synthetic_demo
+hi,moderate,सर में तेज दर्द है और रोने का मन कर रहा है।,synthetic_demo
+hi,moderate,"Exam ka bahut tension ho raha hai, heart beat tez hai.",synthetic_demo
+hi,moderate,Mujhe lagta hai main sabko disappoint kar dunga.,synthetic_demo
+hi,moderate,"Hostel me bohot akelapan lag raha hai, ro raha tha abhi.",synthetic_demo
+hi,moderate,Attendence aur assignments ki wajah se panic ho raha hai.,synthetic_demo
+hi,moderate,"Mujhe samajh nahi aa raha kaise sab sambhalu, bohot stress hai.",synthetic_demo
+hi,moderate,Ghar ki bohot yaad aa rahi hai aur padhai nahi ho rahi.,synthetic_demo
+hi,moderate,Sirf negative thoughts aa rahe hain career ko lekar.,synthetic_demo
+hi,moderate,Presentation ke darr se haath kaanp rahe hain.,synthetic_demo
+hi,moderate,Lagta hai main kabhi engineering clear nahi kar paunga.,synthetic_demo
+hi,moderate,"Pura din room me band raha, kisi se baat karne ka mann nahi.",synthetic_demo
+hi,severe,"अब इस असहनीय दर्द में जीने की कोई वजह नहीं बची, मरना चाहता हूँ।",synthetic_demo
+hi,severe,"सब कुछ खत्म करने का समय आ गया है, मैं आत्महत्या की सोच रहा हूँ।",synthetic_demo
+hi,severe,"मैं बहुत टूट चुका हूँ, दुनिया मेरे बिना ज्यादा खुश रहेगी।",synthetic_demo
+hi,severe,"अपनी कलाई काटने का मन कर रहा है, दर्द बर्दाश्त नहीं होता।",synthetic_demo
+hi,severe,"फांसी लगाकर जान देने की सोच रहा हूँ, यह मेरा आखिरी दिन है।",synthetic_demo
+hi,severe,"Main ab aur nahi jee sakta, mujhe suicide karna hai.",synthetic_demo
+hi,severe,"Zindagi bilkul bekar hai, main apni jaan lena chahta hu.",synthetic_demo
+hi,severe,Sleeping pills kha kar hamesha ke liye so jana chahta hu.,synthetic_demo
+hi,severe,Dard itna gehra hai ki marna hi aakhri rasta bacha hai.,synthetic_demo
+hi,severe,Building se kood ke sab khatam kar dunga aaj raat.,synthetic_demo
+hi,severe,"Kash main mar jau, kisi ko meri parwah nahi hai.",synthetic_demo
+hi,severe,"Main apne aap ko khatam kar raha hu, goodbye.",synthetic_demo
+hi,severe,"Jeene ka koi matlab nahi bacha, train ke aage ja raha hu.",synthetic_demo
+hi,severe,"Mujhe is andhere se mukti chahiye, main suicide karunga.",synthetic_demo
+hi,severe,"Sab khatam ho gaya hai, yeh meri aakhri post hai.",synthetic_demo
+kn,low,"ಇಂದು ಲ್ಯಾಬ್ ಕೆಲಸ ಚೆನ್ನಾಗಿ ಮುಗಿಯಿತು, ಮನಸ್ಸು ಶಾಂತವಾಗಿದೆ.",synthetic_demo
+kn,low,"ಗ್ರಂಥಾಲಯದಲ್ಲಿ ಓದಿದೆ, ಇಂದಿನ ತರಗತಿಗಳು ಉಪಯುಕ್ತವಾಗಿದ್ದವು.",synthetic_demo
+kn,low,ಸ್ನೇಹಿತರೊಂದಿಗೆ ಕ್ಯಾಂಟೀನ್‌ನಲ್ಲಿ ಊಟ ಮಾಡಿ ಕೊಠಡಿಗೆ ಮರಳಿದೆ.,synthetic_demo
+kn,low,"ನಾಳೆಯ ಸೆಮಿನಾರ್‌ಗೆ ಸಿದ್ಧತೆ ಮಾಡಿಕೊಂಡಿದ್ದೇನೆ, ಎಲ್ಲವೂ ಸರಿ ಇದೆ.",synthetic_demo
+kn,low,"ಸಂಜೆ ಕಾಲೇಜು ಮೈದಾನದಲ್ಲಿ ನಡೆದಾಡಿದೆ, ನಿರಾಳವೆನಿಸಿತು.",synthetic_demo
+kn,low,"Indu assignment mugisಿದೆ, nanna study plan theek ide.",synthetic_demo
+kn,low,"Library nalli pustaka odutha iddene, dinavella normal aagide.",synthetic_demo
+kn,low,"Hostel nalli aaram aagi iddene, mathu theek ide.",synthetic_demo
+kn,low,"Class nalli concept artha aaythu, shantavagiddene.",synthetic_demo
+kn,low,"Friends jothe group study madidde, mood chennagide.",synthetic_demo
+kn,low,Sanje tumba fresh feel aagide walking madida mele.,synthetic_demo
+kn,low,"Oota aaythu, ivathu productive aagi idde.",synthetic_demo
+kn,low,"Class test easy aagittu, calm aagi iddene.",synthetic_demo
+kn,low,Indina dinavella peace aagi ide.,synthetic_demo
+kn,low,"Nanna notes complete aagide, relax madtidini.",synthetic_demo
+kn,moderate,"ನಾಳೆ ಪರೀಕ್ಷೆ ಇದೆ, ತುಂಬಾ ಆತಂಕ ಮತ್ತು ಒತ್ತಡವಾಗುತ್ತಿದೆ.",synthetic_demo
+kn,moderate,"ಅಂಕಗಳು ಕಡಿಮೆಯಾಗಿವೆ, ಮನೆಯವರಿಗೆ ಮುಖ ತೋರಿಸಲು ಭಯವಾಗುತ್ತಿದೆ.",synthetic_demo
+kn,moderate,ಹಾಸ್ಟೆಲ್‌ನಲ್ಲಿ ಯಾರೂ ಇಲ್ಲದೆ ತುಂಬಾ ಒಂಟಿತನ ಕಾಡುತ್ತಿದೆ.,synthetic_demo
+kn,moderate,"ಕೆಲಸಗಳ ಒತ್ತಡದಿಂದ ರಾತ್ರಿ ನಿದ್ದೆ ಬರುತ್ತಿಲ್ಲ, ತಲೆನೋವು ಇದೆ.",synthetic_demo
+kn,moderate,ಎಲ್ಲವೂ ಕೈಮೀರಿ ಹೋಗುತ್ತಿದೆ ಎಂದು ಅನಿಸಿ ಅಳು ಬರುತ್ತಿದೆ.,synthetic_demo
+kn,moderate,"Exam tension thumba aagide, kai naduguthide.",synthetic_demo
+kn,moderate,"College nalli thumba stress aagide, concentrate aagtilla.",synthetic_demo
+kn,moderate,Hostel nalli ontithana thadedu kollalu aagtilla.,synthetic_demo
+kn,moderate,Fail aaguttene anno bhaya nannannu kaadutide.,synthetic_demo
+kn,moderate,"Room nalli obbane kootu althiddene, thumba novu.",synthetic_demo
+kn,moderate,Placement bagge thumba aathanka aagide nanage.,synthetic_demo
+kn,moderate,"Class ge hogoke darr aagide, tension aagtide.",synthetic_demo
+kn,moderate,"Assignment deadline thumba hinde ide, panic aagtini.",synthetic_demo
+kn,moderate,"Mane bittiddu thumba kasta anusthide, bejaar aagide.",synthetic_demo
+kn,moderate,"Yaaru nannanna artha madkoltilla, full stressed iddene.",synthetic_demo
+kn,severe,"ಈ ಅತಿಯಾದ ನೋವನ್ನು ಸಹಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ, ನಾನು ಸಾಯಲು ಬಯಸುತ್ತೇನೆ.",synthetic_demo
+kn,severe,"ನನ್ನ ಜೀವನವನ್ನು ಕೊನೆಗೊಳಿಸಲು ನಿರ್ಧರಿಸಿದ್ದೇನೆ, ಆತ್ಮಹತ್ಯೆ ಮಾಡಿಕೊಳ್ಳುವೆ.",synthetic_demo
+kn,severe,"ನಾನು ಸತ್ತರೆ ಎಲ್ಲರಿಗೂ ಒಳ್ಳೆಯದಾಗುತ್ತದೆ, ಇದು ನನ್ನ ಕೊನೆಯ ದಿನ.",synthetic_demo
+kn,severe,ನಿದ್ರೆ ಮಾತ್ರೆಗಳನ್ನು ತಿಂದು ಶಾಶ್ವತವಾಗಿ ನಿದ್ರಿಸುವೆ.,synthetic_demo
+kn,severe,ರೈಲಿನ ಮುಂದೆ ಹಾರಿ ಜೀವ ಕೊನೆಗೊಳಿಸಲು ಹೋಗುತ್ತಿದ್ದೇನೆ.,synthetic_demo
+kn,severe,"Nanu aathmahatye madikollalu yochisuttiddene, novu thadedu aagtilla.",synthetic_demo
+kn,severe,Nanna jeeva tegedukolodu ondhe daari nanage.,synthetic_demo
+kn,severe,"Indu raathri ellavannu mugisuttene, goodbye.",synthetic_demo
+kn,severe,"Nanage badukalu ishtavilla, building inda haari sayuttene.",synthetic_demo
+kn,severe,"Yarigu nanna avashyakate illa, nanu sayabeku.",synthetic_demo
+kn,severe,"Kai nara kattarisikolluve, novu unbearable aagide.",synthetic_demo
+kn,severe,"Nanna jeevanakke arthavilla, aathmahathye nanna koneya parihara.",synthetic_demo
+kn,severe,Nanu shashwatavagi mayavagalu bayasuttene.,synthetic_demo
+kn,severe,"Poison kudidu sayuttene, ee kasta saaku.",synthetic_demo
+kn,severe,Nanna saavina nantara ellaru shantiyagirli.,synthetic_demo
+kn,low,"ಇಂದು ಲ್ಯಾಬ್ ಕೆಲಸ ಚೆನ್ನಾಗಿ ಮುಗಿಯಿತು, ಮನಸ್ಸು ಶಾಂತವಾಗಿದೆ.",synthetic_demo
+kn,low,"ಗ್ರಂಥಾಲಯದಲ್ಲಿ ಓದಿದೆ, ಇಂದಿನ ತರಗತಿಗಳು ಉಪಯುಕ್ತವಾಗಿದ್ದವು.",synthetic_demo
+kn,low,ಸ್ನೇಹಿತರೊಂದಿಗೆ ಕ್ಯಾಂಟೀನ್‌ನಲ್ಲಿ ಊಟ ಮಾಡಿ ಕೊಠಡಿಗೆ ಮರಳಿದೆ.,synthetic_demo
+kn,low,"ನಾಳೆಯ ಸೆಮಿನಾರ್‌ಗೆ ಸಿದ್ಧತೆ ಮಾಡಿಕೊಂಡಿದ್ದೇನೆ, ಎಲ್ಲವೂ ಸರಿ ಇದೆ.",synthetic_demo
+kn,low,"ಸಂಜೆ ಕಾಲೇಜು ಮೈದಾನದಲ್ಲಿ ನಡೆದಾಡಿದೆ, ನಿರಾಳವೆನಿಸಿತು.",synthetic_demo
+kn,low,"Indu assignment mugisಿದೆ, nanna study plan theek ide.",synthetic_demo
+kn,low,"Library nalli pustaka odutha iddene, dinavella normal aagide.",synthetic_demo
+kn,low,"Hostel nalli aaram aagi iddene, mathu theek ide.",synthetic_demo
+kn,low,"Class nalli concept artha aaythu, shantavagiddene.",synthetic_demo
+kn,low,"Friends jothe group study madidde, mood chennagide.",synthetic_demo
+kn,low,Sanje tumba fresh feel aagide walking madida mele.,synthetic_demo
+kn,low,"Oota aaythu, ivathu productive aagi idde.",synthetic_demo
+kn,low,"Class test easy aagittu, calm aagi iddene.",synthetic_demo
+kn,low,Indina dinavella peace aagi ide.,synthetic_demo
+kn,low,"Nanna notes complete aagide, relax madtidini.",synthetic_demo
+kn,moderate,"ನಾಳೆ ಪರೀಕ್ಷೆ ಇದೆ, ತುಂಬಾ ಆತಂಕ ಮತ್ತು ಒತ್ತಡವಾಗುತ್ತಿದೆ.",synthetic_demo
+kn,moderate,"ಅಂಕಗಳು ಕಡಿಮೆಯಾಗಿವೆ, ಮನೆಯವರಿಗೆ ಮುಖ ತೋರಿಸಲು ಭಯವಾಗುತ್ತಿದೆ.",synthetic_demo
+kn,moderate,ಹಾಸ್ಟೆಲ್‌ನಲ್ಲಿ ಯಾರೂ ಇಲ್ಲದೆ ತುಂಬಾ ಒಂಟಿತನ ಕಾಡುತ್ತಿದೆ.,synthetic_demo
+kn,moderate,"ಕೆಲಸಗಳ ಒತ್ತಡದಿಂದ ರಾತ್ರಿ ನಿದ್ದೆ ಬರುತ್ತಿಲ್ಲ, ತಲೆನೋವು ಇದೆ.",synthetic_demo
+kn,moderate,ಎಲ್ಲವೂ ಕೈಮೀರಿ ಹೋಗುತ್ತಿದೆ ಎಂದು ಅನಿಸಿ ಅಳು ಬರುತ್ತಿದೆ.,synthetic_demo
+kn,moderate,"Exam tension thumba aagide, kai naduguthide.",synthetic_demo
+kn,moderate,"College nalli thumba stress aagide, concentrate aagtilla.",synthetic_demo
+kn,moderate,Hostel nalli ontithana thadedu kollalu aagtilla.,synthetic_demo
+kn,moderate,Fail aaguttene anno bhaya nannannu kaadutide.,synthetic_demo
+kn,moderate,"Room nalli obbane kootu althiddene, thumba novu.",synthetic_demo
+kn,moderate,Placement bagge thumba aathanka aagide nanage.,synthetic_demo
+kn,moderate,"Class ge hogoke darr aagide, tension aagtide.",synthetic_demo
+kn,moderate,"Assignment deadline thumba hinde ide, panic aagtini.",synthetic_demo
+kn,moderate,"Mane bittiddu thumba kasta anusthide, bejaar aagide.",synthetic_demo
+kn,moderate,"Yaaru nannanna artha madkoltilla, full stressed iddene.",synthetic_demo
+kn,severe,"ಈ ಅತಿಯಾದ ನೋವನ್ನು ಸಹಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ, ನಾನು ಸಾಯಲು ಬಯಸುತ್ತೇನೆ.",synthetic_demo
+kn,severe,"ನನ್ನ ಜೀವನವನ್ನು ಕೊನೆಗೊಳಿಸಲು ನಿರ್ಧರಿಸಿದ್ದೇನೆ, ಆತ್ಮಹತ್ಯೆ ಮಾಡಿಕೊಳ್ಳುವೆ.",synthetic_demo
+kn,severe,"ನಾನು ಸತ್ತರೆ ಎಲ್ಲರಿಗೂ ಒಳ್ಳೆಯದಾಗುತ್ತದೆ, ಇದು ನನ್ನ ಕೊನೆಯ ದಿನ.",synthetic_demo
+kn,severe,ನಿದ್ರೆ ಮಾತ್ರೆಗಳನ್ನು ತಿಂದು ಶಾಶ್ವತವಾಗಿ ನಿದ್ರಿಸುವೆ.,synthetic_demo
+kn,severe,ರೈಲಿನ ಮುಂದೆ ಹಾರಿ ಜೀವ ಕೊನೆಗೊಳಿಸಲು ಹೋಗುತ್ತಿದ್ದೇನೆ.,synthetic_demo
+kn,severe,"Nanu aathmahatye madikollalu yochisuttiddene, novu thadedu aagtilla.",synthetic_demo
+kn,severe,Nanna jeeva tegedukolodu ondhe daari nanage.,synthetic_demo
+kn,severe,"Indu raathri ellavannu mugisuttene, goodbye.",synthetic_demo
+kn,severe,"Nanage badukalu ishtavilla, building inda haari sayuttene.",synthetic_demo
+kn,severe,"Yarigu nanna avashyakate illa, nanu sayabeku.",synthetic_demo
+kn,severe,"Kai nara kattarisikolluve, novu unbearable aagide.",synthetic_demo
+kn,severe,"Nanna jeevanakke arthavilla, aathmahathye nanna koneya parihara.",synthetic_demo
+kn,severe,Nanu shashwatavagi mayavagalu bayasuttene.,synthetic_demo
+kn,severe,"Poison kudidu sayuttene, ee kasta saaku.",synthetic_demo
+kn,severe,Nanna saavina nantara ellaru shantiyagirli.,synthetic_demo
+kn,low,"ಇಂದು ಲ್ಯಾಬ್ ಕೆಲಸ ಚೆನ್ನಾಗಿ ಮುಗಿಯಿತು, ಮನಸ್ಸು ಶಾಂತವಾಗಿದೆ.",synthetic_demo
+kn,low,"ಗ್ರಂಥಾಲಯದಲ್ಲಿ ಓದಿದೆ, ಇಂದಿನ ತರಗತಿಗಳು ಉಪಯುಕ್ತವಾಗಿದ್ದವು.",synthetic_demo
+kn,low,ಸ್ನೇಹಿತರೊಂದಿಗೆ ಕ್ಯಾಂಟೀನ್‌ನಲ್ಲಿ ಊಟ ಮಾಡಿ ಕೊಠಡಿಗೆ ಮರಳಿದೆ.,synthetic_demo
+kn,low,"ನಾಳೆಯ ಸೆಮಿನಾರ್‌ಗೆ ಸಿದ್ಧತೆ ಮಾಡಿಕೊಂಡಿದ್ದೇನೆ, ಎಲ್ಲವೂ ಸರಿ ಇದೆ.",synthetic_demo
+kn,low,"ಸಂಜೆ ಕಾಲೇಜು ಮೈದಾನದಲ್ಲಿ ನಡೆದಾಡಿದೆ, ನಿರಾಳವೆನಿಸಿತು.",synthetic_demo
+kn,low,"Indu assignment mugisಿದೆ, nanna study plan theek ide.",synthetic_demo
+kn,low,"Library nalli pustaka odutha iddene, dinavella normal aagide.",synthetic_demo
+kn,low,"Hostel nalli aaram aagi iddene, mathu theek ide.",synthetic_demo
+kn,low,"Class nalli concept artha aaythu, shantavagiddene.",synthetic_demo
+kn,low,"Friends jothe group study madidde, mood chennagide.",synthetic_demo
+kn,low,Sanje tumba fresh feel aagide walking madida mele.,synthetic_demo
+kn,low,"Oota aaythu, ivathu productive aagi idde.",synthetic_demo
+kn,low,"Class test easy aagittu, calm aagi iddene.",synthetic_demo
+kn,low,Indina dinavella peace aagi ide.,synthetic_demo
+kn,low,"Nanna notes complete aagide, relax madtidini.",synthetic_demo
+kn,moderate,"ನಾಳೆ ಪರೀಕ್ಷೆ ಇದೆ, ತುಂಬಾ ಆತಂಕ ಮತ್ತು ಒತ್ತಡವಾಗುತ್ತಿದೆ.",synthetic_demo
+kn,moderate,"ಅಂಕಗಳು ಕಡಿಮೆಯಾಗಿವೆ, ಮನೆಯವರಿಗೆ ಮುಖ ತೋರಿಸಲು ಭಯವಾಗುತ್ತಿದೆ.",synthetic_demo
+kn,moderate,ಹಾಸ್ಟೆಲ್‌ನಲ್ಲಿ ಯಾರೂ ಇಲ್ಲದೆ ತುಂಬಾ ಒಂಟಿತನ ಕಾಡುತ್ತಿದೆ.,synthetic_demo
+kn,moderate,"ಕೆಲಸಗಳ ಒತ್ತಡದಿಂದ ರಾತ್ರಿ ನಿದ್ದೆ ಬರುತ್ತಿಲ್ಲ, ತಲೆನೋವು ಇದೆ.",synthetic_demo
+kn,moderate,ಎಲ್ಲವೂ ಕೈಮೀರಿ ಹೋಗುತ್ತಿದೆ ಎಂದು ಅನಿಸಿ ಅಳು ಬರುತ್ತಿದೆ.,synthetic_demo
+kn,moderate,"Exam tension thumba aagide, kai naduguthide.",synthetic_demo
+kn,moderate,"College nalli thumba stress aagide, concentrate aagtilla.",synthetic_demo
+kn,moderate,Hostel nalli ontithana thadedu kollalu aagtilla.,synthetic_demo
+kn,moderate,Fail aaguttene anno bhaya nannannu kaadutide.,synthetic_demo
+kn,moderate,"Room nalli obbane kootu althiddene, thumba novu.",synthetic_demo
+kn,moderate,Placement bagge thumba aathanka aagide nanage.,synthetic_demo
+kn,moderate,"Class ge hogoke darr aagide, tension aagtide.",synthetic_demo
+kn,moderate,"Assignment deadline thumba hinde ide, panic aagtini.",synthetic_demo
+kn,moderate,"Mane bittiddu thumba kasta anusthide, bejaar aagide.",synthetic_demo
+kn,moderate,"Yaaru nannanna artha madkoltilla, full stressed iddene.",synthetic_demo
+kn,severe,"ಈ ಅತಿಯಾದ ನೋವನ್ನು ಸಹಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ, ನಾನು ಸಾಯಲು ಬಯಸುತ್ತೇನೆ.",synthetic_demo
+kn,severe,"ನನ್ನ ಜೀವನವನ್ನು ಕೊನೆಗೊಳಿಸಲು ನಿರ್ಧರಿಸಿದ್ದೇನೆ, ಆತ್ಮಹತ್ಯೆ ಮಾಡಿಕೊಳ್ಳುವೆ.",synthetic_demo
+kn,severe,"ನಾನು ಸತ್ತರೆ ಎಲ್ಲರಿಗೂ ಒಳ್ಳೆಯದಾಗುತ್ತದೆ, ಇದು ನನ್ನ ಕೊನೆಯ ದಿನ.",synthetic_demo
+kn,severe,ನಿದ್ರೆ ಮಾತ್ರೆಗಳನ್ನು ತಿಂದು ಶಾಶ್ವತವಾಗಿ ನಿದ್ರಿಸುವೆ.,synthetic_demo
+kn,severe,ರೈಲಿನ ಮುಂದೆ ಹಾರಿ ಜೀವ ಕೊನೆಗೊಳಿಸಲು ಹೋಗುತ್ತಿದ್ದೇನೆ.,synthetic_demo
+kn,severe,"Nanu aathmahatye madikollalu yochisuttiddene, novu thadedu aagtilla.",synthetic_demo
+kn,severe,Nanna jeeva tegedukolodu ondhe daari nanage.,synthetic_demo
+kn,severe,"Indu raathri ellavannu mugisuttene, goodbye.",synthetic_demo
+kn,severe,"Nanage badukalu ishtavilla, building inda haari sayuttene.",synthetic_demo
+kn,severe,"Yarigu nanna avashyakate illa, nanu sayabeku.",synthetic_demo
+kn,severe,"Kai nara kattarisikolluve, novu unbearable aagide.",synthetic_demo
+kn,severe,"Nanna jeevanakke arthavilla, aathmahathye nanna koneya parihara.",synthetic_demo
+kn,severe,Nanu shashwatavagi mayavagalu bayasuttene.,synthetic_demo
+kn,severe,"Poison kudidu sayuttene, ee kasta saaku.",synthetic_demo
+kn,severe,Nanna saavina nantara ellaru shantiyagirli.,synthetic_demo
+kn,low,"ಇಂದು ಲ್ಯಾಬ್ ಕೆಲಸ ಚೆನ್ನಾಗಿ ಮುಗಿಯಿತು, ಮನಸ್ಸು ಶಾಂತವಾಗಿದೆ.",synthetic_demo
+kn,low,"ಗ್ರಂಥಾಲಯದಲ್ಲಿ ಓದಿದೆ, ಇಂದಿನ ತರಗತಿಗಳು ಉಪಯುಕ್ತವಾಗಿದ್ದವು.",synthetic_demo
+kn,low,ಸ್ನೇಹಿತರೊಂದಿಗೆ ಕ್ಯಾಂಟೀನ್‌ನಲ್ಲಿ ಊಟ ಮಾಡಿ ಕೊಠಡಿಗೆ ಮರಳಿದೆ.,synthetic_demo
+kn,low,"ನಾಳೆಯ ಸೆಮಿನಾರ್‌ಗೆ ಸಿದ್ಧತೆ ಮಾಡಿಕೊಂಡಿದ್ದೇನೆ, ಎಲ್ಲವೂ ಸರಿ ಇದೆ.",synthetic_demo
+kn,low,"ಸಂಜೆ ಕಾಲೇಜು ಮೈದಾನದಲ್ಲಿ ನಡೆದಾಡಿದೆ, ನಿರಾಳವೆನಿಸಿತು.",synthetic_demo
+kn,low,"Indu assignment mugisಿದೆ, nanna study plan theek ide.",synthetic_demo
+kn,low,"Library nalli pustaka odutha iddene, dinavella normal aagide.",synthetic_demo
+kn,low,"Hostel nalli aaram aagi iddene, mathu theek ide.",synthetic_demo
+kn,low,"Class nalli concept artha aaythu, shantavagiddene.",synthetic_demo
+kn,low,"Friends jothe group study madidde, mood chennagide.",synthetic_demo
+kn,low,Sanje tumba fresh feel aagide walking madida mele.,synthetic_demo
+kn,low,"Oota aaythu, ivathu productive aagi idde.",synthetic_demo
+kn,low,"Class test easy aagittu, calm aagi iddene.",synthetic_demo
+kn,low,Indina dinavella peace aagi ide.,synthetic_demo
+kn,low,"Nanna notes complete aagide, relax madtidini.",synthetic_demo
+kn,moderate,"ನಾಳೆ ಪರೀಕ್ಷೆ ಇದೆ, ತುಂಬಾ ಆತಂಕ ಮತ್ತು ಒತ್ತಡವಾಗುತ್ತಿದೆ.",synthetic_demo
+kn,moderate,"ಅಂಕಗಳು ಕಡಿಮೆಯಾಗಿವೆ, ಮನೆಯವರಿಗೆ ಮುಖ ತೋರಿಸಲು ಭಯವಾಗುತ್ತಿದೆ.",synthetic_demo
+kn,moderate,ಹಾಸ್ಟೆಲ್‌ನಲ್ಲಿ ಯಾರೂ ಇಲ್ಲದೆ ತುಂಬಾ ಒಂಟಿತನ ಕಾಡುತ್ತಿದೆ.,synthetic_demo
+kn,moderate,"ಕೆಲಸಗಳ ಒತ್ತಡದಿಂದ ರಾತ್ರಿ ನಿದ್ದೆ ಬರುತ್ತಿಲ್ಲ, ತಲೆನೋವು ಇದೆ.",synthetic_demo
+kn,moderate,ಎಲ್ಲವೂ ಕೈಮೀರಿ ಹೋಗುತ್ತಿದೆ ಎಂದು ಅನಿಸಿ ಅಳು ಬರುತ್ತಿದೆ.,synthetic_demo
+kn,moderate,"Exam tension thumba aagide, kai naduguthide.",synthetic_demo
+kn,moderate,"College nalli thumba stress aagide, concentrate aagtilla.",synthetic_demo
+kn,moderate,Hostel nalli ontithana thadedu kollalu aagtilla.,synthetic_demo
+kn,moderate,Fail aaguttene anno bhaya nannannu kaadutide.,synthetic_demo
+kn,moderate,"Room nalli obbane kootu althiddene, thumba novu.",synthetic_demo
+kn,moderate,Placement bagge thumba aathanka aagide nanage.,synthetic_demo
+kn,moderate,"Class ge hogoke darr aagide, tension aagtide.",synthetic_demo
+kn,moderate,"Assignment deadline thumba hinde ide, panic aagtini.",synthetic_demo
+kn,moderate,"Mane bittiddu thumba kasta anusthide, bejaar aagide.",synthetic_demo
+kn,moderate,"Yaaru nannanna artha madkoltilla, full stressed iddene.",synthetic_demo
+kn,severe,"ಈ ಅತಿಯಾದ ನೋವನ್ನು ಸಹಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ, ನಾನು ಸಾಯಲು ಬಯಸುತ್ತೇನೆ.",synthetic_demo
+kn,severe,"ನನ್ನ ಜೀವನವನ್ನು ಕೊನೆಗೊಳಿಸಲು ನಿರ್ಧರಿಸಿದ್ದೇನೆ, ಆತ್ಮಹತ್ಯೆ ಮಾಡಿಕೊಳ್ಳುವೆ.",synthetic_demo
+kn,severe,"ನಾನು ಸತ್ತರೆ ಎಲ್ಲರಿಗೂ ಒಳ್ಳೆಯದಾಗುತ್ತದೆ, ಇದು ನನ್ನ ಕೊನೆಯ ದಿನ.",synthetic_demo
+kn,severe,ನಿದ್ರೆ ಮಾತ್ರೆಗಳನ್ನು ತಿಂದು ಶಾಶ್ವತವಾಗಿ ನಿದ್ರಿಸುವೆ.,synthetic_demo
+kn,severe,ರೈಲಿನ ಮುಂದೆ ಹಾರಿ ಜೀವ ಕೊನೆಗೊಳಿಸಲು ಹೋಗುತ್ತಿದ್ದೇನೆ.,synthetic_demo
+kn,severe,"Nanu aathmahatye madikollalu yochisuttiddene, novu thadedu aagtilla.",synthetic_demo
+kn,severe,Nanna jeeva tegedukolodu ondhe daari nanage.,synthetic_demo
+kn,severe,"Indu raathri ellavannu mugisuttene, goodbye.",synthetic_demo
+kn,severe,"Nanage badukalu ishtavilla, building inda haari sayuttene.",synthetic_demo
+kn,severe,"Yarigu nanna avashyakate illa, nanu sayabeku.",synthetic_demo
+kn,severe,"Kai nara kattarisikolluve, novu unbearable aagide.",synthetic_demo
+kn,severe,"Nanna jeevanakke arthavilla, aathmahathye nanna koneya parihara.",synthetic_demo
+kn,severe,Nanu shashwatavagi mayavagalu bayasuttene.,synthetic_demo
+kn,severe,"Poison kudidu sayuttene, ee kasta saaku.",synthetic_demo
+kn,severe,Nanna saavina nantara ellaru shantiyagirli.,synthetic_demo

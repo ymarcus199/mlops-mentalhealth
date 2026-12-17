@@ -1,0 +1,976 @@
+{
+  "crisis": {
+    "en": [
+      "Hopelessness can trick your mind into believing tomorrow cannot be different, and I am so sorry you are hurting this much. Please don't carry this alone—use the 24/7 free emergency helplines or find nearby medical support in the SOS screen right now.",
+      "I hear how overwhelming things are right now, and I care deeply about your safety. Please don't carry this alone—use the 24/7 free emergency helplines or find nearby medical support in the SOS screen right now.",
+      "It sounds like you are going through an immense amount of pain. Please know that your life matters, and support is available this very moment. Please don't carry this alone—use the 24/7 free emergency helplines or find nearby medical support in the SOS screen right now."
+    ],
+    "hi": [
+      "मैं समझ सकता हूँ कि आप इस समय कितनी भारी तकलीफ से गुजर रहे हैं, और आपकी सुरक्षा बहुत महत्वपूर्ण है। आपको यह दर्द अकेले सहने की जरूरत नहीं है। कृपया नीचे दिए गए हेल्पलाइन नंबरों पर तुरंत संपर्क करें — वे आपकी मदद के लिए 24 घंटे उपलब्ध हैं।",
+      "आप जो महसूस कर रहे हैं वह बहुत कठिन है, लेकिन आप इस मुश्किल घड़ी में अकेले नहीं हैं। आपका जीवन अमूल्य है। कृपया तुरंत किसी सहायता सेवा से जुड़ें, वे पूरी गोपनीयता के साथ आपकी बात सुनने के लिए तैयार हैं।",
+      "मुझसे यह साझा करने के लिए धन्यवाद। इस समय गहरी निराशा महसूस हो सकती है, लेकिन सहायता तुरंत उपलब्ध है। कृपया नीचे दिए गए हेल्पलाइन पर अभी कॉल करें और किसी पेशेवर से बात करें।"
+    ],
+    "kn": [
+      "ನೀವು ಈಗ ಎಷ್ಟೊಂದು ನೋವನ್ನು ಅನುಭವಿಸುತ್ತಿದ್ದೀರಿ ಎಂಬುದು ನನಗೆ ಅರ್ಥವಾಗುತ್ತಿದೆ, ಮತ್ತು ನಿಮ್ಮ ಸುರಕ್ಷತೆ ನಮಗೆ ಅತ್ಯಂತ ಮುಖ್ಯವಾಗಿದೆ. ನೀವು ಇದನ್ನು ಏಕಾಂಗಿಯಾಗಿ ಎದುರಿಸಬೇಕಾಗಿಲ್ಲ. ದಯವಿಟ್ಟು ಕೆಳಗಿನ ಸಹಾಯವಾಣಿಗೆ ತಕ್ಷಣ ಕರೆ ಮಾಡಿ — ಅವರು ನಿಮಗೆ ಸಹಾಯ ಮಾಡಲು ಸದಾ ಸಿದ್ಧರಿದ್ದಾರೆ.",
+      "ನೀವು ಅತ್ಯಂತ ಕಷ್ಟಕರವಾದ ಪರಿಸ್ಥಿತಿಯಲ್ಲಿದ್ದೀರಿ ಎಂದು ತೋರುತ್ತದೆ. ನಿಮ್ಮ ಜೀವನವು ಅತ್ಯಂತ ಅಮೂಲ್ಯವಾಗಿದೆ ಮತ್ತು ನೀವು ಒಂಟಿಯಲ್ಲ. ದಯವಿಟ್ಟು ಕೆಳಗೆ ನೀಡಿರುವ ಸಹಾಯವಾಣಿ ಸಂಖ್ಯೆಗಳನ್ನು ಸಂಪರ್ಕಿಸಿ ಮತ್ತು ತಕ್ಷಣ ಬೆಂಬಲವನ್ನು ಪಡೆಯಿರಿ.",
+      "ನನ್ನೊಂದಿಗೆ ಇದನ್ನು ಹಂಚಿಕೊಂಡಿದ್ದಕ್ಕಾಗಿ ಧನ್ಯವಾದಗಳು. ಈ ಕ್ಷಣದಲ್ಲಿ ನಿರಾಶೆ ಹೆಚ್ಚಾಗಿರಬಹುದು, ಆದರೆ ಸಹಾಯ ತಕ್ಷಣ ಲಭ್ಯವಿದೆ. ದಯವಿಟ್ಟು ಕೆಳಗಿನ ಸಹಾಯವಾಣಿ ಸಂಖ್ಯೆಗೆ ಕರೆ ಮಾಡಿ ಮತ್ತು ನೆರವು ಪಡೆಯಿರಿ."
+    ]
+  },
+  "emotions": {
+    "sad": {
+      "low": {
+        "en": [
+          "It's completely okay to feel a bit down today. What kind of feelings are coming up for you?",
+          "Sadness can feel heavy, even in small amounts. Take your time, I'm right here with you.",
+          "Gentle days are okay when your energy feels low. Did anything specific spark this mood?",
+          "Thank you for checking in. Acknowledge the sadness without judging yourself for it.",
+          "Sometimes our minds just need a quiet pause. How are you holding up physically?",
+          "Sending you warmth. Would a quiet walk or some soothing music feel comforting right now?",
+          "Being in college brings all kinds of quiet rainy days inside. I'm here to listen.",
+          "It takes courage to admit when you're feeling down. I appreciate you sharing this with me.",
+          "Gentle days are okay when your energy feels lower than usual. Give yourself grace today.",
+          "Wrap yourself in a warm blanket or make a warm cup of chai or tea to soothe yourself.",
+          "It's completely okay if you don't feel super motivated or cheerful today.",
+          "Acknowledge the sadness without needing an immediate reason or explanation.",
+          "Even small moments of self-kindness make a difference on quieter days.",
+          "Listen to something comforting or sit quietly by a window for a few minutes."
+        ],
+        "hi": [
+          "आज थोड़ा उदास महसूस होना बिल्कुल स्वाभाविक है। क्या कोई खास बात मन में चल रही है?",
+          "उदासी छोटी हो या बड़ी, भारी लग सकती है। आराम से बताइए, मैं सुन रहा हूँ।",
+          "जब मन उदास हो तो खुद पर ज्यादा दबाव मत डालिए। आपकी सेहत कैसी महसूस हो रही है?",
+          "अपनी भावनाएं साझा करने के लिए शुक्रिया। मन को थोड़ा शांत होने का समय दीजिए।",
+          "कॉलेज के दिनों में कभी-कभी ऐसे दिन आते हैं। आप अकेले नहीं हैं।",
+          "क्या कोई हल्की सैर या पसंदीदा संगीत सुनने से थोड़ा आराम मिल सकता है?",
+          "उदासी को महसूस करना भी ठीक है, खुद को दोषी मत मानिए।",
+          "मैं आपकी बात सुनने के लिए यहाँ हूँ। जितना मन करे उतना बताइए।",
+          "जब मन उदास हो तो खुद पर ज्यादा अपेक्षाओं का बोझ मत डालिए।",
+          "एक कप गर्म चाय या कॉफी पीकर खुद को थोड़ा आराम दें।",
+          "आज बहुत ज्यादा उत्साहित महसूस न होना भी पूरी तरह ठीक है।",
+          "उदासी को बिना किसी कारण के भी स्वीकार करना सीखें, यह स्वाभाविक है।",
+          "ऐसे दिनों में खुद के प्रति कोमल और धैर्यवान रहना बहुत जरूरी है।",
+          "खिड़की के पास बैठकर शांत वातावरण का अनुभव करें या कोई पसंदीदा गीत सुनें।"
+        ],
+        "kn": [
+          "ಇಂದು ಸ್ವಲ್ಪ ಬೇಸರವಾಗುವುದು ಸಹಜ. ಏನಾದರೂ ವಿಶೇಷವಾಗಿ ನಿಮ್ಮನ್ನು ಕಾಡುತ್ತಿದೆಯೇ?",
+          "ಬೇಸರ ಸಣ್ಣದಾಗಿದ್ದರೂ ಮನಸ್ಸಿಗೆ ಭಾರವೆನಿಸಬಹುದು. ನಿಧಾನವಾಗಿ ಹೇಳಿ, ನಾನು ಕೇಳುತ್ತಿದ್ದೇನೆ.",
+          "ಮನಸ್ಸು ಬೇಸರದಲ್ಲಿದ್ದಾಗ ನಿಮ್ಮ ಮೇಲೆ ಹೆಚ್ಚು ಒತ್ತಡ ಹೇರಬೇಡಿ. ವಿಶ್ರಾಂತಿ ಪಡೆಯಿರಿ.",
+          "ನಿಮ್ಮ ಭಾವನೆಗಳನ್ನು ಹಂಚಿಕೊಂಡಿದ್ದಕ್ಕೆ ಧನ್ಯವಾದಗಳು. ನಿಮ್ಮೊಂದಿಗೆ ನಾನಿದ್ದೇನೆ.",
+          "ಕಾಲೇಜು ದಿನಗಳಲ್ಲಿ ಇಂತಹ ದಿನಗಳು ಬರುವುದು ಸಾಮಾನ್ಯ. ನೀವು ಒಂಟಿಯಲ್ಲ.",
+          "ಸ್ವಲ್ಪ ಹೊರಾಂಗಣದಲ್ಲಿ ನಡೆದಾಡುವುದು ಅಥವಾ ಸಂಗೀತ ಕೇಳುವುದು ನಿಮಗೆ ಹಿತವೆನಿಸಬಹುದೇ?",
+          "ಬೇಸರವನ್ನು ಒಪ್ಪಿಕೊಳ್ಳುವುದು ತಪ್ಪಲ್ಲ, ನಿಮ್ಮ ಬಗ್ಗೆ ಕರುಣೆ ಇರಲಿ.",
+          "ನಾನು ನಿಮ್ಮ ಮಾತುಗಳನ್ನು ಕೇಳಲು ಸಿದ್ಧನಿದ್ದೇನೆ. ನಿಮಗೆ ತೋಚಿದ್ದನ್ನು ಹಂಚಿಕೊಳ್ಳಿ.",
+          "ಮನಸ್ಸು ಕೊಂಚ ಮಂಕಾಗಿದ್ದಾಗ ನಿಮ್ಮ ಬಗ್ಗೆ ಕರುಣೆ ಇರಲಿ ಮತ್ತು ನಿಧಾನವಾಗಿರಿ.",
+          "ಒಂದು ಲೋಟ ಬಿಸಿ ಚಹಾ ಅಥವಾ ಕಾಫಿ ಕುಡಿದು ಕೊಂಚ ಸಮಾಧಾನ ತಂದುಕೊಳ್ಳಿ.",
+          "ಇಂದು ಅತಿಯಾದ ಉತ್ಸಾಹವಿಲ್ಲದಿರುವುದು ಸಹಜ, ಅದಕ್ಕಾಗಿ ಚಿಂತಿಸಬೇಡಿ.",
+          "ಕಾರಣವಿಲ್ಲದೆಯೂ ಬೇಸರವಾಗುವುದು ಸಹಜ, ಅದನ್ನು ನಿಧಾನವಾಗಿ ಸ್ವೀಕರಿಸಿ.",
+          "ಇಂತಹ ದಿನಗಳಲ್ಲಿ ನಿಮ್ಮೊಂದಿಗೆ ನೀವೇ ಮೃದುವಾಗಿ ಮತ್ತು ತಾಳ್ಮೆಯಿಂದ ಇರುವುದು ಮುಖ್ಯ.",
+          "ಕಿಟಕಿಯ ಬಳಿ ಕುಳಿತು ಸ್ವಲ್ಪ ಹೊತ್ತು ಹೊರಗಿನ ಶಾಂತ ವಾತಾವರಣವನ್ನು ಆಸ್ವಾದಿಸಿ."
+        ]
+      },
+      "moderate": {
+        "en": [
+          "I can hear the deep sadness in your words. College can feel overwhelming, but you don't have to carry this alone.",
+          "It sounds like you've been holding onto a lot of heavy feelings lately. What has been weighing on you the most?",
+          "This level of sadness can drain all your motivation. Please be gentle with yourself today.",
+          "I'm sitting with you in this sadness. Have you been able to eat or rest decently today?",
+          "When sadness lingers like this, talking to a campus counsellor or trusted friend can really help lighten the load.",
+          "Your feelings are completely valid. It makes complete sense that you feel drained right now.",
+          "It sounds exhausting to keep carrying this by yourself. What would bring you a tiny bit of comfort right now?",
+          "You deserve support when things get this heavy. Would you like to check out some gentle coping resources or a check-in?",
+          "Persistent sadness can make even simple tasks like getting out of bed feel mountainous.",
+          "Please don't force yourself to pretend you're fine when you're hurting inside.",
+          "You don't have to carry this heaviness in secret. Have you told anyone how you feel?",
+          "Allow yourself to feel what you feel without adding self-criticism on top of it.",
+          "Taking a warm shower or washing your face can be a small, restorative reset.",
+          "I am here with you in this heavy moment, and your feelings are completely valid."
+        ],
+        "hi": [
+          "आपकी बातों में गहरा दर्द महसूस हो रहा है। इतना भारी बोझ अकेले उठाना बहुत मुश्किल होता है।",
+          "ऐसा लग रहा है कि काफी समय से उदासी आपको परेशान कर रही है। सबसे ज्यादा किस बात का तनाव है?",
+          "इतनी उदासी में पढ़ाई या रोजमर्रा के कामों पर ध्यान देना बहुत मुश्किल हो जाता है। खुद पर दया रखिए।",
+          "क्या आपने आज कुछ खाया या थोड़ा आराम किया? अपने शरीर का ध्यान रखना भी जरूरी है।",
+          "जब उदासी इतनी गहरी हो तो किसी काउंसलर या भरोसेमंद दोस्त से बात करना बहुत मददगार हो सकता है।",
+          "आपकी भावनाएं पूरी तरह स्वाभाविक हैं। इस दर्द को अकेले मत सहिए।",
+          "क्या कोई ऐसी छोटी सी चीज़ है जो अभी आपको थोड़ा सुकून दे सके?",
+          "आप अकेले नहीं हैं। अगर आप चाहें तो हमारे रिसोर्सेस में से कुछ सुकून देने वाली तकनीकें देख सकते हैं।",
+          "लगातार उदासी छोटे-छोटे कामों को भी पहाड़ जैसा बना सकती है।",
+          "जब अंदर से दर्द हो रहा हो, तो जबरदस्ती मुस्कुराने का नाटक मत कीजिए।",
+          "आपको इस भारीपन को अकेले छुपाकर सहने की जरूरत नहीं है। किसी से बात करें।",
+          "जो महसूस हो रहा है उसे महसूस होने दें, खुद को दोष मत दीजिए।",
+          "मुंह पर ठंडे पानी के छींटे मारें या थोड़ा आराम करें, इससे मन को शांति मिलेगी।",
+          "मैं इस भारी समय में आपके साथ हूँ, और आपकी भावनाएं पूरी तरह महत्वपूर्ण हैं।"
+        ],
+        "kn": [
+          "ನಿಮ್ಮ ಮಾತುಗಳಲ್ಲಿ ಆಳವಾದ ಬೇಸರ ವ್ಯಕ್ತವಾಗುತ್ತಿದೆ. ಇಷ್ಟೊಂದು ಭಾರವನ್ನು ಒಬ್ಬರೇ ಹೊರಲು ಕಷ್ಟವಾಗುತ್ತದೆ.",
+          "ಕಳೆದ ಕೆಲವು ದಿನಗಳಿಂದ ನಿಮಗೆ ತುಂಬಾ ದುಃಖವಾಗುತ್ತಿದೆ ಎಂದು ತೋರುತ್ತದೆ. ಯಾವ ವಿಷಯ ನಿಮ್ಮನ್ನು ಹೆಚ್ಚು ಕಾಡುತ್ತಿದೆ?",
+          "ಇಂತಹ ಪರಿಸ್ಥಿತಿಯಲ್ಲಿ ಏಕಾಗ್ರತೆ ಕಳೆದುಕೊಳ್ಳುವುದು ಸಹಜ. ಇಂದು ನಿಮ್ಮ ಬಗ್ಗೆ ಮೃದುವಾಗಿರಿ.",
+          "ಇಂದು ನೀವು ಸರಿಯಾಗಿ ಊಟ ಮಾಡಿದ್ದೀರಾ ಅಥವಾ ವಿಶ್ರಾಂತಿ ಪಡೆದಿದ್ದೀರಾ?",
+          "ಬೇಸರ ಹೆಚ್ಚಾದಾಗ ಕಾಲೇಜಿನ ಕೌನ್ಸೆಲರ್ ಅಥವಾ ನಂಬಿಕಸ್ಥ ಸ್ನೇಹಿತರೊಂದಿಗೆ ಮಾತನಾಡುವುದು ನೆರವಾಗಬಹುದು.",
+          "ನಿಮ್ಮ ಭಾವನೆಗಳು ಅರ್ಥವಾಗುವಂತಿವೆ. ನಿಮ್ಮ ನೋವನ್ನು ಯಾರೊಂದಿಗಾದರೂ ಹಂಚಿಕೊಳ್ಳುವುದು ಒಳ್ಳೆಯದು.",
+          "ಈ ಕ್ಷಣದಲ್ಲಿ ನಿಮಗೆ ಕೊಂಚ ಸಮಾಧಾನ ನೀಡುವಂತಹ ಸಣ್ಣ ವಿಷಯ ಯಾವುದಾದರೂ ಇದೆಯೇ?",
+          "ನೀವು ಒಂಟಿಯಲ್ಲ. ನಮ್ಮ ಸಂಪನ್ಮೂಲಗಳ ವಿಭಾಗದಲ್ಲಿರುವ ಕೆಲವು ವಿಶ್ರಾಂತಿ ತಂತ್ರಗಳನ್ನು ಪ್ರಯತ್ನಿಸಿ.",
+          "ನಿರಂತರ ಬೇಸರವು ಸಣ್ಣ ಕೆಲಸಗಳನ್ನೂ ಬೆಟ್ಟದಂತೆ ಕಷ್ಟವಾಗಿಸಬಹುದು.",
+          "ಒಳಗೊಳಗೆ ನೋವಾಗುತ್ತಿರುವಾಗ ನಗುವ ಮುಖವಾಡ ಧರಿಸುವ ಅಗತ್ಯವಿಲ್ಲ.",
+          "ಈ ಮಾನಸಿಕ ಭಾರವನ್ನು ನೀವು ರಹಸ್ಯವಾಗಿ ಒಬ್ಬರೇ ಅನುಭವಿಸಬೇಕಾಗಿಲ್ಲ.",
+          "ನಿಮಗೆ ಅನಿಸುತ್ತಿರುವುದನ್ನು ಮುಕ್ತವಾಗಿ ಅನುಭವಿಸಿ, ನಿಮ್ಮನ್ನು ನೀವೇ ದೂಷಿಸಿಕೊಳ್ಳಬೇಡಿ.",
+          "ಮುಖ ತೊಳೆಯುವುದು ಅಥವಾ ಬೆಚ್ಚಗಿನ ಸ್ನಾನ ಮಾಡುವುದು ಕೊಂಚ ಉಲ್ಲಾಸ ನೀಡಬಹುದು.",
+          "ನಾನು ನಿಮ್ಮೊಂದಿಗೆ ಈ ಕಷ್ಟದ ಸಮಯದಲ್ಲಿ ಇದ್ದೇನೆ, ನಿಮ್ಮ ಭಾವನೆಗಳು ಮುಖ್ಯವಾದವು."
+        ]
+      },
+      "severe": {
+        "en": [
+          "I hear how intensely painful and dark things feel right now. Please know that help and hope are available for you.",
+          "This level of suffering is too much for anyone to face by themselves. Please consider speaking with a professional or counsellor today.",
+          "You matter, and the depth of what you're experiencing is serious. Let's make sure you have real, compassionate support right now.",
+          "Please don't stay alone with this intense sadness. Free, confidential helplines like Tele-MANAS (14416) are open right now.",
+          "I hear the exhaustion and ache in what you're saying. You don't have to navigate this darkness by yourself.",
+          "Reaching out to a healthcare professional or helpline could be a life-changing step right now. We are here with you.",
+          "Your pain is real, and you deserve gentle, professional care to help you through this difficult chapter.",
+          "Please consider taking a pause and connecting with someone who can truly listen and support you today.",
+          "When sadness feels like a deep well you cannot climb out of, professional support makes a real difference.",
+          "You matter so much, even when your mind is telling you things will never get better.",
+          "Please reach out to someone who can hold space for your pain today — you deserve compassion.",
+          "Tele-MANAS (14416) is available 24/7, confidential, free, and specifically for days like this.",
+          "Take this day minute by minute. You do not have to figure out next month right now.",
+          "Rest your body completely. Healing from deep pain takes time and immense gentleness."
+        ],
+        "hi": [
+          "मैं समझ सकता हूँ कि इस समय दर्द कितना गहरा और असहनीय लग रहा है। कृपया जानिए कि आप अकेले नहीं हैं और मदद उपलब्ध है।",
+          "इतनी गहरी तकलीफ किसी के लिए भी अकेले झेलना बहुत भारी है। कृपया आज ही किसी काउंसलर या डॉक्टर से संपर्क करें।",
+          "आपका जीवन बहुत कीमती है। टेली-मानस (14416) जैसी मुफ्त हेल्पलाइन पर अभी बात करके सहायता प्राप्त करें।",
+          "इस भारी दर्द में अकेले मत रहिए। किसी अपने या पेशेवर से बात करने से रास्ता मिल सकता है।",
+          "आप जो महसूस कर रहे हैं वह बहुत गंभीर है, और आप इस समय सबसे अच्छी देखभाल और समझ के हकदार हैं।",
+          "कृपया खुद को समय दीजिए और मदद मांगने में बिल्कुल संकोच मत कीजिए। हम आपके साथ हैं।",
+          "इस मुश्किल दौर से निकलने के लिए पेशेवर सहारा लेना एक बहुत मजबूत और सही कदम होगा।",
+          "टेली-मानस (14416) या किरण (1800-599-0019) पर कॉल करके आप किसी भी समय गोपनीय मदद पा सकते हैं।",
+          "जब उदासी इतनी गहरी हो कि बाहर निकलना मुश्किल लगे, तो पेशेवर मदद बहुत काम आती है।",
+          "आपका जीवन बहुत मूल्यवान है, भले ही इस समय मन कह रहा हो कि कुछ ठीक नहीं होगा।",
+          "कृपया किसी ऐसे व्यक्ति से बात करें जो आपके दर्द को समझ सके, आपको सहानुभूति का हक है।",
+          "टेली-मानस (14416) 24/7 मुफ्त और पूरी तरह गोपनीय परामर्श सेवा है।",
+          "इस दिन को पल-पल करके बिताएं, अभी से पूरे भविष्य की चिंता करने की जरूरत नहीं है।",
+          "अपने शरीर को पूरा विश्राम दें, गहरे दर्द से उबरने में समय और धैर्य लगता है।"
+        ],
+        "kn": [
+          "ಈ ಸಮಯದಲ್ಲಿ ನಿಮ್ಮ ನೋವು ಎಷ್ಟು ತೀವ್ರವಾಗಿದೆ ಎಂಬುದು ಅರ್ಥವಾಗುತ್ತಿದೆ. ದಯವಿಟ್ಟು ನೆನಪಿಡಿ, ನೀವು ಒಬ್ಬಂಟಿಯಲ್ಲ ಮತ್ತು ನೆರವು ಲಭ್ಯವಿದೆ.",
+          "ಇಷ್ಟು ತೀವ್ರವಾದ ಸಂಕಟವನ್ನು ಒಬ್ಬರೇ ಅನುಭವಿಸುವುದು ತುಂಬಾ ಕಷ್ಟ. ದಯವಿಟ್ಟು ಇಂದೇ ಒಬ್ಬ ವೃತ್ತಿಪರ ಕೌನ್ಸೆಲರ್ ಜೊತೆ ಮಾತನಾಡಿ.",
+          "ನಿಮ್ಮ ಜೀವ ಅತ್ಯಂತ ಅಮೂಲ್ಯ. ಟೆಲಿ-ಮಾನಸ್ (14416) ಉಚಿತ ಸಹಾಯವಾಣಿಗೆ ಕರೆ ಮಾಡಿ ಈಗಲೇ ನೆರವು ಪಡೆಯಬಹುದು.",
+          "ಈ ಕಷ್ಟದ ಸಮಯದಲ್ಲಿ ಒಂಟಿಯಾಗಿರಬೇಡಿ. ನಿಮ್ಮ ಆಪ್ತರೊಂದಿಗೆ ಅಥವಾ ವೈದ್ಯರೊಂದಿಗೆ ಮಾತನಾಡಿ.",
+          "ನಿಮ್ಮ ನೋವು ಗಂಭೀರವಾದದ್ದು ಮತ್ತು ನಿಮಗೆ ಈಗ ಸೂಕ್ತವಾದ ಆರೈಕೆ ಹಾಗೂ ಬೆಂಬಲದ ಅಗತ್ಯವಿದೆ.",
+          "ದಯವಿಟ್ಟು ಸಹಾಯ ಕೇಳಲು ಹಿಂಜರಿಯಬೇಡಿ. ಈ ಕಠಿಣ ಪರಿಸ್ಥಿತಿಯನ್ನು ದಾಟಲು ಪರಿಹಾರಗಳು ಖಂಡಿತ ಇವೆ.",
+          "ವೃತ್ತಿಪರ ಮಾರ್ಗದರ್ಶನ ಪಡೆಯುವುದು ಈ ಸಮಯದಲ್ಲಿ ಅತ್ಯಂತ ಸೂಕ್ತವಾದ ಹೆಜ್ಜೆಯಾಗಿದೆ.",
+          "ಟೆಲಿ-ಮಾನಸ್ (14416) ಅಥವಾ ಕಿರಣ್ (1800-599-0019) ಸಹಾಯವಾಣಿಗಳು ನಿಮಗಾಗಿ ದಿನದ 24 ಗಂಟೆಯೂ ಸಿದ್ಧವಾಗಿವೆ.",
+          "ಬೇಸರವು ಆಳವಾದ ಕಂದಕದಂತಾಗಿ ಹೊರಬರಲು ಸಾಧ್ಯವಾಗದಂತೆ ತೋರಿದಾಗ, ವೃತ್ತಿಪರ ಸಲಹೆ ನೆರವಾಗುತ್ತದೆ.",
+          "ನಿಮ್ಮ ಜೀವನ ಅತ್ಯಂತ ಅಮೂಲ್ಯ, ಈಗ ಎಲ್ಲವೂ ಕತ್ತಲೆಯಾಗಿ ಕಂಡರೂ ಇದು ಬದಲಾಗುತ್ತದೆ.",
+          "ನಿಮ್ಮ ನೋವನ್ನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳಬಲ್ಲವರೊಂದಿಗೆ ಮಾತನಾಡಿ, ನಿಮಗೆ ಸಹಾನುಭೂತಿಯ ಹಕ್ಕಿದೆ.",
+          "ಟೆಲಿ-ಮಾನಸ್ (14416) ದಿನದ 24 ಗಂಟೆಯೂ ಉಚಿತ ಮತ್ತು ಸಂಪೂರ್ಣ ಗೌಪ್ಯ ಸಹಾಯ ನೀಡುತ್ತದೆ.",
+          "ಇಂದಿನ ದಿನವನ್ನು ಪ್ರತಿಕ್ಷಣವೂ ಎಚ್ಚರಿಕೆಯಿಂದ ಕಳೆಯಿರಿ, ಈಗಲೇ ಸಂಪೂರ್ಣ ಭವಿಷ್ಯದ ಬಗ್ಗೆ ಚಿಂತಿಸಬೇಡಿ.",
+          "ನಿಮ್ಮ ದೇಹಕ್ಕೆ ಸಂಪೂರ್ಣ ವಿಶ್ರಾಂತಿ ನೀಡಿ, ಮನಸ್ಸಿನ ಗಾಯ ಗುಣವಾಗಲು ಸಮಯ ಬೇಕಾಗುತ್ತದೆ."
+        ]
+      }
+    },
+    "anxious": {
+      "low": {
+        "en": [
+          "Anxiety can make everything feel slightly on edge. Let's take one slow, deep breath together.",
+          "Notice where you might be holding tension in your shoulders or jaw right now. Can you gently release it?",
+          "It's normal to feel butterflies or mild worry. What's on your mind right now?",
+          "Thoughts can race sometimes, but thoughts are not facts. What's one thing in front of you that is stable?",
+          "A little nervousness is our body's way of trying to protect us. You're safe right here in this moment.",
+          "Would you like to try a quick 4-second box breathing exercise to calm your pulse?",
+          "College brings constant deadlines and uncertainty. It's okay to take things one step at a time.",
+          "I'm here with you. Let's take things slowly and unpack whatever feels worried.",
+          "A little flutter of nervousness is very normal before big classes or presentations.",
+          "Place both feet flat on the floor and feel the solid ground beneath you.",
+          "Notice three objects around you right now and name their colors in your head.",
+          "Give your worries permission to wait for 15 minutes while you drink a glass of water.",
+          "You are doing okay, and this flutter of anxious energy will settle down.",
+          "Take a long, gentle breath in through your nose and let it out like a sigh."
+        ],
+        "hi": [
+          "घबराहट या चिंता होने पर सब कुछ भारी लग सकता है। आइए मिलकर एक गहरी, धीमी सांस लें।",
+          "अपने कंधों और जबड़े पर ध्यान दीजिए — क्या वहाँ तनाव है? उन्हें थोड़ा ढीला छोड़िए।",
+          "थोड़ी चिंता होना स्वाभाविक है। क्या कोई विशेष बात आपको परेशान कर रही है?",
+          "मन में विचार तेजी से दौड़ सकते हैं, लेकिन हर विचार सच नहीं होता। इस पल में आप सुरक्षित हैं।",
+          "क्या आप 4 सेकंड का बॉक्स ब्रीदिंग व्यायाम आजमाना चाहेंगे? इससे तुरंत राहत मिलती है।",
+          "कॉलेज की व्यस्तता में चिंता होना आम है। एक समय में एक ही काम पर ध्यान दीजिए।",
+          "मैं आपके साथ हूँ। आराम से बताइए कि आपके मन में क्या चल रहा है।",
+          "चिंता को धीरे-धीरे शांत होने दीजिए, खुद पर किसी बात का दबाव मत बनाइए।",
+          "किसी बड़े प्रेजेंटेशन या क्लास से पहले थोड़ी घबराहट होना बहुत सामान्य है।",
+          "अपने दोनों पैरों को जमीन पर टिकाएं और स्थिरता महसूस करें।",
+          "अपने आसपास की किन्हीं तीन चीजों को देखें और उनके रंगों पर ध्यान दें।",
+          "चिंताओं को कुछ देर के लिए रोककर एक गिलास ठंडा पानी पिएं।",
+          "सब ठीक हो जाएगा, यह घबराहट धीरे-धीरे शांत हो जाएगी।",
+          "नाक से एक लंबी सांस लें और मुंह से धीरे-धीरे छोड़ें।"
+        ],
+        "kn": [
+          "ಸ್ವಲ್ಪ ಆತಂಕವಾದಾಗ ಎಲ್ಲವೂ ಅವಸರವೆನಿಸಬಹುದು. ಬನ್ನಿ, ನಾವಿಬ್ಬರೂ ಒಂದು ಆಳವಾದ ಉಸಿರು ತೆಗೆದುಕೊಳ್ಳೋಣ.",
+          "ನಿಮ್ಮ ಭುಜಗಳಲ್ಲಿ ಅಥವಾ ಮುಖದಲ್ಲಿ ಒತ್ತಡವಿದೆಯೇ ಗಮನಿಸಿ, ಅದನ್ನು ನಿಧಾನವಾಗಿ ಸಡಿಲಗೊಳಿಸಿ.",
+          "ಸ್ವಲ್ಪ ಮಟ್ಟಿನ ಆತಂಕ ಸಾಮಾನ್ಯ. ಈಗ ನಿಮ್ಮ ಮನಸ್ಸಿನಲ್ಲಿ ಏನು ನಡೆಯುತ್ತಿದೆ?",
+          "ಆಲೋಚನೆಗಳು ವೇಗವಾಗಿ ಓಡಬಹುದು, ಆದರೆ ಎಲ್ಲಾ ಯೋಚನೆಗಳೂ ನಿಜವಲ್ಲ. ಈ ಕ್ಷಣದಲ್ಲಿ ನೀವು ಸುರಕ್ಷಿತವಾಗಿದ್ದೀರಿ.",
+          "ನಾಲ್ಕು ಸೆಕೆಂಡುಗಳ ಬಾಕ್ಸ್ ಬ್ರೀದಿಂಗ್ ತಂತ್ರವನ್ನು ಪ್ರಯತ್ನಿಸಲು ನೀವು ಬಯಸುತ್ತೀರಾ?",
+          "ಕಾಲೇಜಿನ ಒತ್ತಡದಲ್ಲಿ ಆತಂಕವಾಗುವುದು ಸಹಜ. ಒಂದೊಂದೇ ಹೆಜ್ಜೆಯಾಗಿ ಮುನ್ನಡೆಯಿರಿ.",
+          "ನಾನು ನಿಮ್ಮೊಂದಿಗಿದ್ದೇನೆ. ಆತಂಕವನ್ನು ನಿವಾರಿಸಲು ನಾವಿಬ್ಬರೂ ಜೊತೆಯಾಗಿ ಪ್ರಯತ್ನಿಸೋಣ.",
+          "ಮನಸ್ಸನ್ನು ಶಾಂತವಾಗಿಡಲು ಸ್ವಲ್ಪ ಸಮಯ ನೀಡಿ, ನಿಮ್ಮ ಜೊತೆ ನಾನಿದ್ದೇನೆ.",
+          "ಪ್ರಮುಖ ತರಗತಿ ಅಥವಾ ಸೆಮಿನಾರ್‌ಗೆ ಮುಂಚಿತವಾಗಿ ಸ್ವಲ್ಪ ಆತಂಕವಾಗುವುದು ತುಂಬಾ ಸಾಮಾನ್ಯ.",
+          "ನಿಮ್ಮ ಎರಡೂ ಪಾದಗಳನ್ನು ನೆಲದ ಮೇಲೆ ಸಮತಟ್ಟಾಗಿರಿಸಿ ನೆಲದ ಸ್ಪರ್ಶವನ್ನು ಅನುಭವಿಸಿ.",
+          "ನಿಮ್ಮ ಸುತ್ತಮುತ್ತಲಿನ ಮೂರು ವಸ್ತುಗಳನ್ನು ನೋಡಿ ಅವುಗಳ ಬಣ್ಣವನ್ನು ಗುರುತಿಸಿ.",
+          "ಆತಂಕವನ್ನು ಕೊಂಚ ಪಕ್ಕಕ್ಕಿಟ್ಟು ಒಂದು ಲೋಟ ನೀರು ಕುಡಿಯಿರಿ.",
+          "ಎಲ್ಲವೂ ಸರಿಯಾಗುತ್ತದೆ, ಈ ಆತಂಕದ ಭಾವನೆ ಶೀಘ್ರದಲ್ಲೇ ಶಮನವಾಗುತ್ತದೆ.",
+          "ಮೂಗಿನಿಂದ ದೀರ್ಘವಾಗಿ ಉಸಿರೆಳೆದುಕೊಂಡು ಬಾಯಿಯಿಂದ ನಿಧಾನವಾಗಿ ಹೊರಬಿಡಿ."
+        ]
+      },
+      "moderate": {
+        "en": [
+          "I can hear the restlessness and tension in what you're sharing. Your nervous system is working overtime.",
+          "When anxiety spikes, your mind might feel like it's spinning. Let's pause and feel your feet flat on the floor.",
+          "Try placing one hand on your chest and one on your stomach. Feel your natural rhythm for just three breaths.",
+          "You are carrying a lot of nervous energy right now. What is the single most urgent worry in your head?",
+          "Remember: you don't have to figure out the next whole month today. Just focus on the next hour.",
+          "It might help to practice our 5-4-3-2-1 grounding technique in the Resources section right now.",
+          "Anxiety lies and tells us that everything is an emergency. Most things can wait a little while.",
+          "If anxiety has been persistent for days, talking with a campus counsellor can give you reliable grounding tools.",
+          "Anxiety makes your thoughts race faster than reality. Let's slow things down together.",
+          "Try the 4-7-8 breathing method: inhale for 4 counts, hold for 7, and exhale for 8.",
+          "What is one worry you can write down on paper to get it out of your head?",
+          "Your mind is treating this moment like an emergency, but you are safe right now.",
+          "Notice if your shoulders are hunched up toward your ears, and gently lower them.",
+          "Remind yourself that anxiety is a feeling in the body, not a prediction of failure."
+        ],
+        "hi": [
+          "मैं आपकी बातों में घबराहट और बेचैनी साफ महसूस कर सकता हूँ। आपका दिमाग लगातार भाग रहा है।",
+          "जब चिंता बढ़ जाती है, तो लगता है जैसे सब कुछ हाथ से छूट रहा है। दोनों पैरों को जमीन पर टिकाकर महसूस कीजिए।",
+          "एक हाथ सीने पर और एक पेट पर रखिए, और तीन बार धीरे-धीरे गहरी सांस अंदर और बाहर लीजिए।",
+          "इस समय आपके दिमाग में सबसे बड़ी चिंता किस बात को लेकर चल रही है?",
+          "याद रखिए: आपको पूरा महीना आज ही ठीक नहीं करना है। सिर्फ अगले एक घंटे पर ध्यान दीजिए।",
+          "हमारे रिसोर्सेस में 5-4-3-2-1 ग्राउंडिंग तकनीक है, वह अभी आपके मन को शांत करने में बहुत मदद करेगी।",
+          "चिंता अक्सर हर बात को तुरंत हल करने का दबाव बनाती है, जबकि कई चीज़ें थोड़ा इंतजार कर सकती हैं।",
+          "अगर यह घबराहट कई दिनों से बनी हुई है, तो कॉलेज काउंसलर से बात करना बहुत फायदेमंद साबित होगा।",
+          "चिंता आपके विचारों को वास्तविकता से भी तेज दौड़ाती है। आइए इसे मिलकर धीमा करें।",
+          "4-7-8 श्वसन विधि आजमाएं: 4 सेकंड सांस अंदर लें, 7 सेकंड रोकें, और 8 सेकंड में बाहर छोड़ें।",
+          "अपनी किसी एक चिंता को डायरी में लिख लें ताकि वह दिमाग से बाहर आ सके।",
+          "आपका मन इसे आपातकाल समझ रहा है, लेकिन आप अभी पूरी तरह सुरक्षित हैं।",
+          "ध्यान दें कि क्या आपके कंधे अकड़े हुए हैं, उन्हें धीरे से ढीला छोड़ें।",
+          "याद रखें कि चिंता केवल शरीर की एक प्रतिक्रिया है, असफलता का संकेत नहीं।"
+        ],
+        "kn": [
+          "ನಿಮ್ಮ ಮಾತುಗಳಲ್ಲಿ ಆತಂಕ ಮತ್ತು ಚಡಪಡಿಕೆ ಸ್ಪಷ್ಟವಾಗಿ ಕಾಣುತ್ತಿದೆ. ನಿಮ್ಮ ನರಮಂಡಲ ಹೆಚ್ಚು ಒತ್ತಡದಲ್ಲಿದೆ.",
+          "ಆತಂಕ ಹೆಚ್ಚಾದಾಗ ಮನಸ್ಸು ಗೊಂದಲಕ್ಕೀಡಾಗುತ್ತದೆ. ಎರಡೂ ಪಾದಗಳನ್ನು ನೆಲದ ಮೇಲೆ ಸಮನಾಗಿ ಊರಿ ಪ್ರಸ್ತುತ ಕ್ಷಣವನ್ನು ಗಮನಿಸಿ.",
+          "ಒಂದು ಕೈಯನ್ನು ಎದೆಯ ಮೇಲೂ ಮತ್ತೊಂದನ್ನು ಹೊಟ್ಟೆಯ ಮೇಲೂ ಇಟ್ಟುಕೊಂಡು ಮೂರು ಬಾರಿ ಆಳವಾಗಿ ಉಸಿರಾಡಿ.",
+          "ಈ ಕ್ಷಣದಲ್ಲಿ ನಿಮಗೆ ಅತ್ಯಂತ ದೊಡ್ಡ ಚಿಂತೆಯಾಗಿರುವ ವಿಷಯ ಯಾವುದು?",
+          "ನೆನಪಿಡಿ: ನೀವು ಇಡೀ ತಿಂಗಳ ಸಮಸ್ಯೆಯನ್ನು ಇಂದೇ ಬಗೆಹರಿಸಬೇಕಾಗಿಲ್ಲ. ಮುಂದಿನ ಒಂದು ಗಂಟೆಯ ಕಡೆ ಮಾತ್ರ ಗಮನವಿರಲಿ.",
+          "ನಮ್ಮ ಸಂಪನ್ಮೂಲಗಳ ವಿಭಾಗದಲ್ಲಿರುವ 5-4-3-2-1 ಗ್ರೌಂಡಿಂಗ್ ತಂತ್ರವನ್ನು ಈಗಲೇ ಪ್ರಯತ್ನಿಸಿ, ಇದು ನೆಮ್ಮದಿ ನೀಡುತ್ತದೆ.",
+          "ಆತಂಕವು ಪ್ರತಿಯೊಂದನ್ನೂ ತುರ್ತು ಎಂದು ಭಾವಿಸುವಂತೆ ಮಾಡುತ್ತದೆ, ಆದರೆ ಬಹುತೇಕ ವಿಷಯಗಳು ಕಾಯಬಲ್ಲವು.",
+          "ಈ ಆತಂಕವು ಹಲವು ದಿನಗಳಿಂದ ಮುಂದುವರಿದಿದ್ದರೆ, ಕೌನ್ಸೆಲರ್ ಅವರೊಂದಿಗೆ ಸಮಾಲೋಚನೆ ನಡೆಸುವುದು ಉಪಯುಕ್ತ.",
+          "ಆತಂಕವು ವಾಸ್ತವಕ್ಕಿಂತ ವೇಗವಾಗಿ ಯೋಚಿಸುವಂತೆ ಮಾಡುತ್ತದೆ. ಅದನ್ನು ಒಟ್ಟಿಗೆ ನಿಧಾನಗೊಳಿಸೋಣ.",
+          "4-7-8 ಉಸಿರಾಟ ವಿಧಾನವನ್ನು ಪ್ರಯತ್ನಿಸಿ: 4 ಸೆಕೆಂಡ್ ಉಸಿರೆಳೆದುಕೊಳ್ಳಿ, 7 ಸೆಕೆಂಡ್ ಹಿಡಿದಿಟ್ಟುಕೊಳ್ಳಿ, 8 ಸೆಕೆಂಡ್ ಹೊರಬಿಡಿ.",
+          "ನಿಮ್ಮ ಆತಂಕವನ್ನು ಕಾಗದದ ಮೇಲೆ ಬರೆದಿಡಿ, ಇದರಿಂದ ಮನಸ್ಸಿನ ಭಾರ ಕಡಿಮೆಯಾಗುತ್ತದೆ.",
+          "ನಿಮ್ಮ ಮನಸ್ಸು ಇದನ್ನು ತುರ್ತು ಪರಿಸ್ಥಿತಿಯಂತೆ ಭಾವಿಸುತ್ತಿದೆ, ಆದರೆ ನೀವು ಈಗ ಸುರಕ್ಷಿತವಾಗಿದ್ದೀರಿ.",
+          "ನಿಮ್ಮ ಭುಜಗಳು ಬಿಗಿಯಾಗಿದ್ದರೆ, ಅವುಗಳನ್ನು ನಿಧಾನವಾಗಿ ಸಡಿಲಗೊಳಿಸಿ.",
+          "ಆತಂಕವು ದೇಹದ ಒಂದು ಭಾವನೆಯಷ್ಟೇ ಹೊರತು ಅದು ಸೋಲಿನ ಸಂಕೇತವಲ್ಲ ಎಂದು ನೆನಪಿಡಿ."
+        ]
+      },
+      "severe": {
+        "en": [
+          "This sounds like severe, intense anxiety or a potential panic state. You are safe right now, and this peak will pass.",
+          "Your body is experiencing an overwhelming wave of adrenaline. Remind yourself: this is uncomfortable, but it is not dangerous.",
+          "Breathe in for 4 seconds, and let your exhale be long and slow for 6 seconds. Keep your eyes on one steady object.",
+          "Severe anxiety can make you feel disconnected or terrified. You are here, you are breathing, and you are physically safe.",
+          "Please don't hesitate to reach out to free 24/7 support right now: call Tele-MANAS at 14416.",
+          "If you are feeling physical symptoms like chest tightness or dizziness from panic, sit down and sip some water slowly.",
+          "You deserve calm and supportive care. A healthcare provider or counsellor can help you regain equilibrium.",
+          "Take this one breath at a time. The helplines tab has direct buttons if you'd like a kind voice to guide you through.",
+          "If panic is surging, hold an ice cube or run cold water over your wrists to ground yourself.",
+          "You are experiencing a wave of acute panic, but panic waves always peak and pass.",
+          "Focus entirely on my words: you are alive, your heart is working, and you will get through this minute.",
+          "If you are hyperventilating, breathe gently into cupped hands to restore your oxygen balance.",
+          "Remember you can dial 14416 (Tele-MANAS) right now to speak with a calming mental health professional.",
+          "Rest your hand on your chest and feel the steady rhythm of your breathing."
+        ],
+        "hi": [
+          "यह बहुत तीव्र चिंता या पैनिक अटैक जैसा लग रहा है। याद रखिए, आप इस समय सुरक्षित हैं और यह घबराहट धीरे-धीरे शांत हो जाएगी।",
+          "आपका शरीर इस समय बहुत तेज तनाव महसूस कर रहा है। यह असहज जरूर है, लेकिन यह आपको कोई नुकसान नहीं पहुँचाएगा।",
+          "4 सेकंड सांस अंदर लीजिए, और 6 सेकंड में धीरे-धीरे मुंह से बाहर निकालिए। किसी एक स्थिर वस्तु पर नजर टिकाएं।",
+          "गंभीर चिंता में ऐसा लग सकता है कि सब कुछ नियंत्रण से बाहर है। लेकिन आप यहाँ हैं, सांस ले रहे हैं और सुरक्षित हैं।",
+          "कृपया इस तीव्र घबराहट में संकोच न करें: टेली-मानस (14416) पर कॉल करके किसी विशेषज्ञ से तुरंत बात करें।",
+          "अगर पैनिक की वजह से दिल की धड़कन तेज है, तो आराम से बैठ जाएं और एक-एक घूंट पानी पिएं।",
+          "आप अकेले नहीं हैं। किसी भी समय हमारे हेल्पलाइन टैब से सहायता ले सकते हैं।",
+          "अगर घबराहट बहुत तेज है, तो कलाई पर ठंडा पानी डालें ताकि मन स्थिर हो सके।",
+          "यह पैनिक की एक तीव्र लहर है, लेकिन यह लहर हमेशा कुछ ही मिनटों में शांत हो जाती है।",
+          "मेरी बात पर ध्यान दीजिए: आप सुरक्षित हैं, सांस ले रहे हैं, और यह समय भी बीत जाएगा।",
+          "यदि सांस बहुत तेज चल रही है, तो दोनों हाथों की हथेली बनाकर धीरे-धीरे सांस लें।",
+          "याद रखें कि आप 14416 (टेली-मानस) पर कॉल करके किसी शांत काउंसलर से बात कर सकते हैं।",
+          "अपना एक हाथ सीने पर रखें और सांस की नियमित गति को महसूस करें।",
+          "पैनिक के समय अकेले रहने के बजाय किसी सहपाठी या वार्डन को अपने पास बुला लें।"
+        ],
+        "kn": [
+          "ಇದು ತೀವ್ರವಾದ ಆತಂಕ ಅಥವಾ ಪ್ಯಾನಿಕ್ ಸ್ಥಿತಿಯಂತೆ ತೋರುತ್ತಿದೆ. ನೀವು ಸುರಕ್ಷಿತವಾಗಿದ್ದೀರಿ ಮತ್ತು ಈ ಆತಂಕದ ಅಲೆ ಶೀಘ್ರದಲ್ಲೇ ಕಡಿಮೆಯಾಗುತ್ತದೆ.",
+          "ನಿಮ್ಮ ದೇಹವು ತೀವ್ರ ಒತ್ತಡಕ್ಕೆ ಒಳಗಾಗಿದೆ. ಇದು ಕಷ್ಟಕರವೆನಿಸಿದರೂ, ಇದರಿಂದ ನಿಮಗೆ ಯಾವುದೇ ಅಪಾಯವಿಲ್ಲ ಎಂಬುದನ್ನು ನೆನಪಿಸಿಕೊಳ್ಳಿ.",
+          "4 ಸೆಕೆಂಡು ಉಸಿರನ್ನು ಒಳಗೆ ತೆಗೆದುಕೊಳ್ಳಿ ಮತ್ತು 6 ಸೆಕೆಂಡುಗಳ ಕಾಲ ನಿಧಾನವಾಗಿ ಹೊರಬಿಡಿ. ಯಾವುದಾದರೂ ಒಂದು ವಸ್ತುವಿನ ಮೇಲೆ ಗಮನ ಕೇಂದ್ರೀಕರಿಸಿ.",
+          "ತೀವ್ರ ಆತಂಕದಲ್ಲಿ ದಿಕ್ಕು ತೋಚದಂತಾಗಬಹುದು. ನೀವು ಇಲ್ಲಿದ್ದೀರಿ, ಉಸಿರಾಡುತ್ತಿದ್ದೀರಿ ಮತ್ತು ಸುರಕ್ಷಿತವಾಗಿದ್ದೀರಿ.",
+          "ದಯವಿಟ್ಟು ತಕ್ಷಣ ಉಚಿತ 24/7 ಸಹಾಯವಾಣಿಯಾದ ಟೆಲಿ-ಮಾನಸ್ (14416) ಗೆ ಕರೆ ಮಾಡಿ ಮಾತನಾಡಿ.",
+          "ಪ್ಯಾನಿಕ್‌ನಿಂದ ಎದೆಬಡಿತ ಹೆಚ್ಚಾಗಿದ್ದರೆ, ಕುಳಿತುಕೊಂಡು ನಿಧಾನವಾಗಿ ನೀರು ಕುಡಿಯಿರಿ.",
+          "ನಮ್ಮ ಸಹಾಯವಾಣಿ ಪುಟದಲ್ಲಿರುವ ಸಂಖ್ಯೆಗಳ ಮೂಲಕ ಈಗಲೇ ಒಬ್ಬ ಸ್ನೇಹಪರ ಸಮಾಲೋಚಕರೊಂದಿಗೆ ಮಾತನಾಡಬಹುದು.",
+          "ಪ್ಯಾನಿಕ್ ಅಥವಾ ತೀವ್ರ ಆತಂಕ ಉಂಟಾದರೆ, ಮುಂಗೈಗೆ ತಣ್ಣೀರನ್ನು ಹಾಯಿಸಿ ಮನಸ್ಸನ್ನು ಸ್ಥಿಮಿತಕ್ಕೆ ತನ್ನಿ.",
+          "ಇದು ತೀವ್ರ ಆತಂಕದ ಅಲೆಯಾಗಿದೆ, ಆದರೆ ಪ್ರತಿಯೊಂದು ಆತಂಕದ ಅಲೆಯೂ ಶೀಘ್ರದಲ್ಲೇ ಶಾಂತವಾಗುತ್ತದೆ.",
+          "ನನ್ನ ಮಾತುಗಳನ್ನು ಗಮನಿಸಿ: ನೀವು ಸುರಕ್ಷಿತವಾಗಿದ್ದೀರಿ, ಉಸಿರಾಡುತ್ತಿದ್ದೀರಿ ಮತ್ತು ಇದು ಕಳೆದುಹೋಗುತ್ತದೆ.",
+          "ಉಸಿರಾಟ ತೀರಾ ವೇಗವಾಗಿದ್ದರೆ, ಅಂಗೈಗಳನ್ನು ಬಟ್ಟಲಿನಂತೆ ಮುಖದ ಮುಂದೆ ಹಿಡಿದು ನಿಧಾನವಾಗಿ ಉಸಿರಾಡಿ.",
+          "ನೆನಪಿರಲಿ, ನೀವು ಯಾವುದೇ ಸಮಯದಲ್ಲಿ 14416 (ಟೆಲಿ-ಮಾನಸ್) ಗೆ ಕರೆ ಮಾಡಿ ಸಮಾಲೋಚಕರೊಂದಿಗೆ ಮಾತನಾಡಬಹುದು.",
+          "ನಿಮ್ಮ ಕೈಯನ್ನು ಎದೆಯ ಮೇಲಿಟ್ಟು ಉಸಿರಾಟದ ಲಯವನ್ನು ಅನುಭವಿಸಿ.",
+          "ಈ ಸಮಯದಲ್ಲಿ ಒಬ್ಬರೇ ಇರದೆ ಹಾಸ್ಟೆಲ್ ಸ್ನೇಹಿತರ ಅಥವಾ ವಾರ್ಡನ್ ಸಹಾಯ ಪಡೆಯಿರಿ."
+        ]
+      }
+    },
+    "stressed": {
+      "low": {
+        "en": [
+          "Stress is a natural reaction to heavy student demands. What is top of your to-do list right now?",
+          "Even a 5-minute break can reset your concentration when stress starts creeping in.",
+          "Let's break down whatever you're working on into smaller, bite-sized tasks.",
+          "Are you drinking enough water and stepping away from screens periodically?",
+          "School expectations can stack up quickly. Be proud of the effort you're already putting in.",
+          "Take one conscious shoulder roll backwards and exhale completely.",
+          "Progress over perfection — you don't need to finish everything at once.",
+          "What is one tiny task you can cross off today to give yourself some breathing room?",
+          "Taking things one step at a time is often the best antidote to stress. What is one easy win right now?",
+          "Remember to unclench your jaw and drop your shoulders. Small physical resets make a difference.",
+          "You have handled busy weeks before, and you can navigate this one too. Pace yourself.",
+          "Even a short five-minute walk outside can clear the mental fog. Have you stepped outside today?",
+          "Studying without pauses can quickly drain you. Give your eyes a brief rest from the screen.",
+          "Be kind to yourself as you work through your list. Every small effort counts."
+        ],
+        "hi": [
+          "कॉलेज की पढ़ाई और जिम्मेदारियों के बीच तनाव होना स्वाभाविक है। इस समय आपकी सबसे बड़ी प्राथमिकता क्या है?",
+          "जब तनाव महसूस होने लगे, तो 5 मिनट का छोटा सा ब्रेक भी ताजगी ला सकता है।",
+          "जो भी काम बड़ा लग रहा है, उसे छोटे-छोटे हिस्सों में बाँट लें।",
+          "क्या आप पर्याप्त पानी पी रहे हैं और स्क्रीन से थोड़ी-थोड़ी देर में दूर हो रहे हैं?",
+          "सब कुछ एकदम सही करने की जरूरत नहीं है, आपका प्रयास ही सबसे महत्वपूर्ण है।",
+          "कंधों को थोड़ा पीछे घुमाएं और एक गहरी सांस बाहर छोड़ें।",
+          "आज का कोई एक छोटा सा काम पूरा करके खुद को शाबाशी दीजिए।",
+          "तनाव से निपटने का सबसे अच्छा तरीका है कि एक समय में एक ही काम पर ध्यान दें।",
+          "अपने कंधों को ढीला छोड़ें और जबड़े का तनाव कम करें। शारीरिक आराम से मन शांत होता है।",
+          "आपने पहले भी व्यस्त दिन संभाले हैं, और इसे भी संभाल लेंगे। अपनी गति से काम करें।",
+          "थोड़ी देर खुली हवा में टहलना आपके मन को तरोताजा कर सकता है। क्या आप आज बाहर गए थे?",
+          "बिना रुके लगातार पढ़ने से थकान जल्दी होती है। अपनी आंखों को कुछ पल का आराम दें।",
+          "खुद पर ज्यादा सख्ती मत बरतिए, हर छोटा प्रयास मायने रखता है।",
+          "तनाव को कम करने के लिए एक गिलास ठंडा पानी पिएं और गहरी सांस लें।"
+        ],
+        "kn": [
+          "ಕಾಲೇಜಿನ ಕೆಲಸಗಳು ಮತ್ತು ಅಧ್ಯಯನದ ನಡುವೆ ಒತ್ತಡ ಉಂಟಾಗುವುದು ಸಹಜ. ಈಗ ನಿಮ್ಮ ಪ್ರಮುಖ ಕೆಲಸ ಯಾವುದು?",
+          "ಒತ್ತಡ ಹೆಚ್ಚಾದಾಗ 5 ನಿಮಿಷಗಳ ಸಣ್ಣ ವಿರಾಮವೂ ಮನಸ್ಸಿಗೆ ಹೊಸ ಚೈತನ್ಯ ನೀಡುತ್ತದೆ.",
+          "ದೊಡ್ಡದಾಗಿ ಕಾಣುವ ಕೆಲಸಗಳನ್ನು ಸಣ್ಣ ಸಣ್ಣ ಹಂತಗಳಾಗಿ ವಿಂಗಡಿಸಿ ಪೂರ್ಣಗೊಳಿಸಿ.",
+          "ಸಾಕಷ್ಟು ನೀರು ಕುಡಿಯುತ್ತಿದ್ದೀರಾ ಮತ್ತು ಮೊಬೈಲ್/ಲ್ಯಾಪ್‌ಟಾಪ್ ಪರದೆಯಿಂದ ಕೊಂಚ ದೂರವಿದ್ದೀರಾ?",
+          "ಎಲ್ಲವೂ ಪರಿಪೂರ್ಣವಾಗಿರಬೇಕೆಂದಿಲ್ಲ, ನಿಮ್ಮ ಪ್ರಯತ್ನವೇ ಅತ್ಯಂತ ಶ್ಲಾಘನೀಯ.",
+          "ಭುಜಗಳನ್ನು ಸಡಿಲಗೊಳಿಸಿ ಒಂದು ದೀರ್ಘ ಉಸಿರನ್ನು ಹೊರಹಾಕಿ.",
+          "ಇಂದು ಒಂದು ಸಣ್ಣ ಕೆಲಸವನ್ನು ಮುಗಿಸಿ ನಿರಾಳವಾಗಿರಿ.",
+          "ಒತ್ತಡವನ್ನು ನಿಭಾಯಿಸಲು ಏಕಕಾಲದಲ್ಲಿ ಒಂದೇ ಕೆಲಸದ ಮೇಲೆ ಗಮನ ಕೇಂದ್ರೀಕರಿಸುವುದು ಉತ್ತಮ.",
+          "ನಿಮ್ಮ ಭುಜಗಳನ್ನು ಸಡಿಲಗೊಳಿಸಿ ಮತ್ತು ದವಡೆಯ ಬಿಗಿತವನ್ನು ಕಡಿಮೆ ಮಾಡಿ. ಇದರಿಂದ ಮನಸ್ಸು ಶಾಂತವಾಗುತ್ತದೆ.",
+          "ನೀವು ಈ ಹಿಂದೆಯೂ ಕಷ್ಟದ ದಿನಗಳನ್ನು ನಿಭಾಯಿಸಿದ್ದೀರಿ, ಈಗಲೂ ಸಹ ನಿಭಾಯಿಸಬಲ್ಲಿರಿ.",
+          "ಸ್ವಲ್ಪ ಸಮಯ ಹೊರಗಡೆ ನಡೆದಾಡುವುದು ನಿಮ್ಮ ಆಯಾಸವನ್ನು ಕಡಿಮೆ ಮಾಡುತ್ತದೆ.",
+          "ವಿರಾಮವಿಲ್ಲದೆ ನಿರಂತರವಾಗಿ ಓದುವುದು ಹೆಚ್ಚು ಆಯಾಸಕ್ಕೆ ಕಾರಣವಾಗಬಹುದು. ಕಣ್ಣುಗಳಿಗೆ ಕೊಂಚ ವಿಶ್ರಾಂತಿ ನೀಡಿ.",
+          "ನಿಮ್ಮ ಪ್ರಯತ್ನವನ್ನು ನೀವೇ ಪ್ರಶಂಸಿಸಿ, ಪ್ರತಿಯೊಂದು ಸಣ್ಣ ಹೆಜ್ಜೆಯೂ ಮುಖ್ಯ.",
+          "ಒತ್ತಡ ಕಡಿಮೆಯಾಗಲು ಒಂದು ಲೋಟ ನೀರು ಕುಡಿದು ನಿಧಾನವಾಗಿ ಉಸಿರಾಡಿ."
+        ]
+      },
+      "moderate": {
+        "en": [
+          "It sounds like stress is accumulating and making it hard to think clearly. Let's take a step back.",
+          "When you are overloaded, trying to multitask often creates more exhaustion. What can wait until tomorrow?",
+          "Your worth as a person is not determined by exam scores or productivity. You deserve rest.",
+          "Have you been able to take any real breaks without feeling guilty about studying?",
+          "Our exam stress and study planning tips in Resources might help bring some order to your schedule.",
+          "Notice if you are holding your breath while working. Take three slow, purposeful breaths.",
+          "Talk to a classmate or friend — often you'll find they are feeling the exact same academic pressure.",
+          "Give yourself permission to do 'just enough' today rather than pushing yourself to burnout.",
+          "Exam periods can feel intensely overwhelming. What is one tiny thing you can take a 5-minute break with right now?",
+          "When academic pressure peaks, it's easy to forget basic self-care. Have you eaten a proper meal today?",
+          "You don't have to carry the weight of all your assignments all at once. What is the single most urgent one?",
+          "Give your mind a moment to unplug. No single test or deadline defines your future.",
+          "Deep slow exhalations help signal to your nervous system that you are safe in this moment.",
+          "Is there a trusted peer or mentor you can reach out to for some shared study support?"
+        ],
+        "hi": [
+          "लगता है कि तनाव का स्तर बढ़ गया है और साफ सोचना मुश्किल हो रहा है। थोड़ा रुककर सोचिए।",
+          "जब बहुत सारा काम एक साथ आ जाए, तो सब कुछ आज ही खत्म करने की जिद थकान बढ़ाती है। क्या कोई काम कल के लिए टल सकता है?",
+          "आपकी काबिलियत सिर्फ परीक्षाओं के अंकों से तय नहीं होती। आपको आराम का पूरा हक है।",
+          "क्या आप बिना किसी अपराधबोध के थोड़ा आराम कर पा रहे हैं?",
+          "रिसोर्सेस में हमारी पढ़ाई की योजना और परीक्षा तनाव से निपटने के नुस्खे आपके काम आ सकते हैं।",
+          "किसी सहपाठी या दोस्त से बात करें — अक्सर वे भी इसी तरह के शैक्षणिक दबाव से गुजर रहे होते हैं।",
+          "आज खुद को ज्यादा थकाने के बजाय उतना ही काम करें जितना सहजता से हो सके।",
+          "परीक्षा के दिनों का दबाव भारी लग सकता है। क्या आप अभी 5 मिनट का छोटा सा ब्रेक ले सकते हैं?",
+          "जब पढ़ाई का बोझ बढ़ जाए, तो सेहत का ध्यान रखना भूल जाते हैं। क्या आपने समय पर खाना खाया?",
+          "आपको सभी असाइनमेंट का बोझ एक साथ उठाने की जरूरत नहीं है। सबसे जरूरी काम कौन सा है?",
+          "मन को थोड़ा विश्राम दीजिए। कोई भी एक परीक्षा या डेडलाइन आपका भविष्य तय नहीं करती।",
+          "गहरी और धीमी सांसें आपके तंत्रिका तंत्र को शांत करने में मदद करती हैं।",
+          "क्या कोई ऐसा दोस्त या सीनियर है जिससे आप थोड़ा मार्गदर्शन या मदद ले सकते हैं?",
+          "अध्ययन के बीच में थोड़ा विश्राम लेना समय की बर्बादी नहीं, बल्कि ऊर्जा का संचय है।"
+        ],
+        "kn": [
+          "ಒತ್ತಡ ಹೆಚ್ಚಾಗಿ ಸ್ಪಷ್ಟವಾಗಿ ಯೋಚಿಸಲು ಕಷ್ಟವಾಗುತ್ತಿದೆ ಎಂದು ತೋರುತ್ತದೆ. ಕೊಂಚ ನಿಧಾನಿಸಿ.",
+          "ಹೆಚ್ಚು ಕೆಲಸಗಳಿದ್ದಾಗ ಎಲ್ಲವನ್ನೂ ಒಟ್ಟಿಗೆ ಮಾಡಲು ಹೋದರೆ ಆಯಾಸವಾಗುತ್ತದೆ. ಯಾವುದಾದರೂ ಕೆಲಸವನ್ನು ನಾಳೆಗೆ ಮುಂದೂಡಬಹುದೇ?",
+          "ನಿಮ್ಮ ಸಾಮರ್ಥ್ಯ ಕೇವಲ ಪರೀಕ್ಷೆಯ ಅಂಕಗಳಿಂದ ಅಳೆಯಲಾಗುವುದಿಲ್ಲ. ನಿಮಗೆ ವಿಶ್ರಾಂತಿಯ ಹಕ್ಕಿದೆ.",
+          "ಯಾವುದೇ ಅಪರಾಧ ಪ್ರಜ್ಞೆಯಿಲ್ಲದೆ ಕೊಂಚ ಸಮಯ ವಿಶ್ರಾಂತಿ ಪಡೆಯಲು ನಿಮಗೆ ಸಾಧ್ಯವಾಗುತ್ತಿದೆಯೇ?",
+          "ನಮ್ಮ ಸಂಪನ್ಮೂಲಗಳ ವಿಭಾಗದಲ್ಲಿರುವ ಅಧ್ಯಯನ ಯೋಜನೆ ಮತ್ತು ಪರೀಕ್ಷಾ ಒತ್ತಡ ನಿರ್ವಹಣಾ ಸಲಹೆಗಳನ್ನು ನೋಡಿ.",
+          "ಸ್ನೇಹಿತರೊಂದಿಗೆ ಮಾತನಾಡಿ — ಅವರೂ ಸಹ ಇದೇ ರೀತಿಯ ಶೈಕ್ಷಣಿಕ ಒತ್ತಡವನ್ನು ಅನುಭವಿಸುತ್ತಿರಬಹುದು.",
+          "ಇಂದು ಅತಿಯಾಗಿ ಶ್ರಮಪಡದೆ, ಸುಲಭವಾಗಿ ಸಾಧ್ಯವಾಗುವಷ್ಟನ್ನು ಮಾತ್ರ ಮಾಡಿ.",
+          "ಪರೀಕ್ಷೆಯ ದಿನಗಳ ಒತ್ತಡವು ಹೆಚ್ಚಾಗಿ ಕಾಣಿಸಬಹುದು. ಈಗಲೇ 5 ನಿಮಿಷಗಳ ಸಣ್ಣ ವಿರಾಮ ತೆಗೆದುಕೊಳ್ಳಲು ಸಾಧ್ಯವೇ?",
+          "ಅಧ್ಯಯನದ ಒತ್ತಡ ಹೆಚ್ಚಾದಾಗ ಊಟ-ತಿಂಡಿಯನ್ನು ಮರೆಯುವುದು ಸಾಮಾನ್ಯ. ಇಂದು ಸರಿಯಾಗಿ ಊಟ ಮಾಡಿದ್ದೀರಾ?",
+          "ಎಲ್ಲಾ ಅಸೈನ್‌ಮೆಂಟ್‌ಗಳ ಹೊರೆಯನ್ನು ಒಟ್ಟಿಗೆ ಹೊರಬೇಕಾಗಿಲ್ಲ. ಅತ್ಯಂತ ತುರ್ತಾದ ಕೆಲಸ ಯಾವುದು?",
+          "ಮನಸ್ಸಿಗೆ ಕೊಂಚ ವಿಶ್ರಾಂತಿ ನೀಡಿ. ಯಾವುದೇ ಒಂದು ಪರೀಕ್ಷೆ ನಿಮ್ಮ ಸಂಪೂರ್ಣ ಭವಿಷ್ಯವನ್ನು ನಿರ್ಧರಿಸುವುದಿಲ್ಲ.",
+          "ದೀರ್ಘವಾದ ನಿಧಾನಗತಿಯ ಉಸಿರಾಟವು ನಿಮ್ಮ ನರಮಂಡಲವನ್ನು ಶಾಂತಗೊಳಿಸಲು ನೆರವಾಗುತ್ತದೆ.",
+          "ನಿಮಗೆ ಸಹಾಯ ಮಾಡಲು ಅಥವಾ ಮಾರ್ಗದರ್ಶನ ನೀಡಲು ಯಾರಾದರೂ ಹಿರಿಯ ವಿದ್ಯಾರ್ಥಿ ಅಥವಾ ಸ್ನೇಹಿತರಿದ್ದಾರೆಯೇ?",
+          "ಅಧ್ಯಯನದ ನಡುವೆ ವಿಶ್ರಾಂತಿ ಪಡೆಯುವುದು ಸಮಯ ವ್ಯರ್ಥವಲ್ಲ, ಬದಲಿಗೆ ಹೊಸ ಶಕ್ತಿ ಪಡೆಯಲು ಅಗತ್ಯ."
+        ]
+      },
+      "severe": {
+        "en": [
+          "Chronic, severe stress can lead directly to physical and emotional burnout. Your health comes first.",
+          "If academic or personal pressure is making you feel sick or paralyzed, it's time to seek support.",
+          "Please consider speaking with an academic advisor or campus counsellor about options like extensions or leave.",
+          "Your mind and body are sending urgent signals that the current pace is unsustainable. Please listen to them.",
+          "Nothing in college is worth sacrificing your mental and physical well-being for.",
+          "Reach out to someone you trust today and honestly let them know that you are at capacity.",
+          "Helplines like KIRAN (1800-599-0019) or Tele-MANAS (14416) can help you process intense pressure in your language.",
+          "Step away from your desk right now, lie down for 15 minutes, and let yourself just breathe.",
+          "When academic stress starts affecting your sleep, appetite, or peace of mind, it is time to pause and seek help.",
+          "You are worthy and valuable regardless of your grades or productivity today. Please protect your health first.",
+          "Intense pressure can feel suffocating. Remember that free, caring guidance is available on Tele-MANAS (14416).",
+          "Can you close your books for the next hour and simply rest in a comfortable space?",
+          "Please know you do not have to battle academic burnout completely alone. Reach out to campus counseling.",
+          "Take a deep breath and remind yourself: my well-being matters far more than any exam."
+        ],
+        "hi": [
+          "अत्यधिक तनाव शारीरिक और मानसिक रूप से तोड़ सकता है। आपकी सेहत किसी भी परीक्षा से ज्यादा जरूरी है।",
+          "अगर कॉलेज का दबाव आपको बीमार या असहाय महसूस करा रहा है, तो तुरंत किसी से मदद लेने का समय है।",
+          "कॉलेज में किसी भी असाइनमेंट या परीक्षा के लिए अपने स्वास्थ्य का बलिदान देना सही नहीं है।",
+          "आपका शरीर और मन आपको संकेत दे रहे हैं कि आपको तुरंत रुकने और आराम करने की जरूरत है।",
+          "किसी शिक्षक, सलाहकार या काउंसलर से बात करके डेडलाइन आगे बढ़ाने का अनुरोध किया जा सकता है।",
+          "किसी भरोसेमंद व्यक्ति से खुलकर कहें कि आप इस समय बहुत ज्यादा दबाव में हैं।",
+          "किरण (1800-599-0019) या टेली-मानस (14416) पर कॉल करके तनाव मुक्त होने के उपाय जानें।",
+          "जब पढ़ाई का तनाव आपकी नींद और भूख को प्रभावित करने लगे, तो रुकने और मदद लेने का समय आ गया है।",
+          "आपके अंक चाहे जो भी हों, आपका जीवन और स्वास्थ्य सबसे पहले आता है।",
+          "अत्यधिक दबाव में घुटन महसूस हो सकती है। याद रखें, टेली-मानस (14416) पर मुफ्त परामर्श उपलब्ध है।",
+          "क्या आप अगले एक घंटे के लिए किताबें बंद करके आराम से लेट सकते हैं?",
+          "आपको इस तनाव से अकेले लड़ने की जरूरत नहीं है। कॉलेज की काउंसलिंग सेवा से संपर्क करें।",
+          "एक गहरी सांस लें और खुद से कहें: मेरी सेहत किसी भी परीक्षा से कहीं अधिक महत्वपूर्ण है।",
+          "गंभीर तनाव के समय अपने किसी प्रियजन से बात करके मन हल्का करना बहुत मददगार साबित होता है।"
+        ],
+        "kn": [
+          "ಅತಿಯಾದ ನಿರಂತರ ಒತ್ತಡವು ದೈಹಿಕ ಮತ್ತು ಮಾನಸಿಕ ಬಳಲಿಕೆಗೆ ಕಾರಣವಾಗಬಹುದು. ನಿಮ್ಮ ಆರೋಗ್ಯವೇ ಮೊದಲ ಆದ್ಯತೆ.",
+          "ಕಾಲೇಜಿನ ಅಥವಾ ವೈಯಕ್ತಿಕ ಒತ್ತಡದಿಂದ ನಿಮಗೆ ಅಸಹಾಯಕತೆ ಎನಿಸುತ್ತಿದ್ದರೆ, ತಕ್ಷಣ ಬೆಂಬಲ ಪಡೆಯುವ ಸಮಯವಿದು.",
+          "ನಿಮ್ಮ ಮಾನಸಿಕ ಮತ್ತು ದೈಹಿಕ ಕ್ಷೇಮಕ್ಕಿಂತ ಕಾಲೇಜಿನ ಯಾವುದೇ ಪರೀಕ್ಷೆಯೂ ಮುಖ್ಯವಲ್ಲ.",
+          "ನಿಮ್ಮ ದೇಹ ಮತ್ತು ಮನಸ್ಸು ತಕ್ಷಣ ವಿಶ್ರಾಂತಿ ಬೇಕು ಎಂದು ಸೂಚಿಸುತ್ತಿವೆ. ದಯವಿಟ್ಟು ಗಮನಿಸಿ.",
+          "ಶಿಕ್ಷಕರೊಂದಿಗೆ ಅಥವಾ ಕೌನ್ಸೆಲರ್ ಜೊತೆ ಮಾತನಾಡಿ ಕೆಲಸದ ಹೊರೆಯನ್ನು ಕಡಿಮೆ ಮಾಡಿಕೊಳ್ಳುವ ಮಾರ್ಗ ಹುಡುಕಿ.",
+          "ನಿಮಗೆ ನಂಬಿಕಸ್ಥರಾದ ಯಾರೊಂದಿಗಾದರೂ ಮಾತನಾಡಿ ನಿಮ್ಮ ಅತಿಯಾದ ಒತ್ತಡವನ್ನು ಹಂಚಿಕೊಳ್ಳಿ.",
+          "ಕಿರಣ್ (1800-599-0019) ಅಥವಾ ಟೆಲಿ-ಮಾನಸ್ (14416) ಸಹಾಯವಾಣಿಗೆ ಕರೆ ಮಾಡಿ ಉಚಿತ ಸಲಹೆ ಪಡೆಯಿರಿ.",
+          "ಅಧ್ಯಯನದ ಒತ್ತಡವು ನಿಮ್ಮ ನಿದ್ರೆ ಮತ್ತು ಹಸಿವಿನ ಮೇಲೆ ಪರಿಣಾಮ ಬೀರಲು ಪ್ರಾರಂಭಿಸಿದಾಗ, ನಿಲ್ಲಿಸಿ ಸಹಾಯ ಪಡೆಯುವುದು ಅಗತ್ಯ.",
+          "ನಿಮ್ಮ ಅಂಕಗಳು ಏನೇ ಇರಲಿ, ನಿಮ್ಮ ಕ್ಷೇಮ ಮತ್ತು ಜೀವ ಎಲ್ಲಕ್ಕಿಂತ ಮೊದಲ ಆದ್ಯತೆಯಾಗಿದೆ.",
+          "ತೀವ್ರ ಒತ್ತಡವಿದ್ದಾಗ ಟೆಲಿ-ಮಾನಸ್ (14416) ಸಹಾಯವಾಣಿಯಿಂದ ಉಚಿತ ಬೆಂಬಲ ಪಡೆಯಬಹುದು ಎಂಬುದನ್ನು ನೆನಪಿಡಿ.",
+          "ಮುಂದಿನ ಒಂದು ಗಂಟೆ ಕಾಲ ಪುಸ್ತಕಗಳನ್ನು ಮುಚ್ಚಿ ಕೊಂಚ ನೆಮ್ಮದಿಯಿಂದ ವಿಶ್ರಾಂತಿ ಪಡೆಯಲು ಸಾಧ್ಯವೇ?",
+          "ನೀವು ಈ ಒತ್ತಡವನ್ನು ಏಕಾಂಗಿಯಾಗಿ ಎದುರಿಸಬೇಕಾಗಿಲ್ಲ. ಕಾಲೇಜು ಕೌನ್ಸಿಲಿಂಗ್ ಅಥವಾ ಆಪ್ತ ಸಮಾಲೋಚಕರ ನೆರವು ಪಡೆಯಿರಿ.",
+          "ದೀರ್ಘ ಉಸಿರೆಳೆದುಕೊಂಡು ನೆನಪಿಸಿಕೊಳ್ಳಿ: ನನ್ನ ಆರೋಗ್ಯವು ಯಾವುದೇ ಪರೀಕ್ಷೆಗಿಂತ ಅಮೂಲ್ಯವಾಗಿದೆ.",
+          "ತೀವ್ರ ಒತ್ತಡದ ಸಂದರ್ಭದಲ್ಲಿ ನಿಮಗೆ ಹತ್ತಿರವಾದವರೊಂದಿಗೆ ಮಾತನಾಡಿ ಮನಸ್ಸಿನ ಭಾರ ಇಳಿಸಿಕೊಳ್ಳಿ."
+        ]
+      }
+    },
+    "lonely": {
+      "low": {
+        "en": [
+          "Feeling lonely can happen even in crowded campus cafeterias. I'm here to spend some time with you.",
+          "Connection doesn't always have to be grand; even a small smile or wave to a classmate can bridge a gap.",
+          "It's okay to feel out of place sometimes. What kind of connection are you craving most?",
+          "Being on your own and feeling lonely are different. What is something you enjoy doing for yourself?",
+          "College transitions often make us miss familiar faces. I'm happy to chat with you as long as you'd like.",
+          "Sending a quick text to an old friend just to say 'thinking of you' can brighten both your days.",
+          "You are worthy of genuine friendship and understanding, even on quiet days.",
+          "I'm right here with you. What's been on your mind lately?"
+        ],
+        "hi": [
+          "भीड़भाड़ वाले कैंपस में भी अकेलापन महसूस होना बहुत आम बात है। मैं यहाँ आपके साथ बात करने के लिए हूँ।",
+          "कभी-कभी किसी पुराने दोस्त को छोटा सा मैसेज भेजना भी मन को हल्का कर देता है।",
+          "घर से दूर कॉलेज में अपनों की याद आना स्वाभाविक है। आप मुझसे अपनी बात साझा कर सकते हैं।",
+          "अकेलापन महसूस होना आपकी कोई कमी नहीं है। आप सच्चे रिश्तों और समझ के हकदार हैं।",
+          "क्या कोई ऐसा पुराना शौक या गाना है जो आपको सुकून देता है?",
+          "मैं आपके साथ हूँ। जो भी मन में आए, बिना किसी झिझक के बताइए।",
+          "अकेलापन महसूस होना स्वाभाविक है। क्या किसी पुराने दोस्त को छोटा सा मैसेज भेज सकते हैं?",
+          "जब अकेलापन लगे, तो लाइब्रेरी या कॉमन एरिया में बैठकर लोगों के बीच समय बिताएं।"
+        ],
+        "kn": [
+          "ಜನಜಂಗುಳಿಯ ಕ್ಯಾಂಪಸ್‌ನಲ್ಲೂ ಒಂಟಿತನ ಕಾಡುವುದು ಸಹಜ. ನಾನು ನಿಮ್ಮೊಂದಿಗೆ ಮಾತನಾಡಲು ಇಲ್ಲಿದ್ದೇನೆ.",
+          "ಯಾರಾದರೂ ಹಳೆಯ ಸ್ನೇಹಿತರಿಗೆ ಒಂದು ಸಣ್ಣ ಸಂದೇಶ ಕಳುಹಿಸುವುದು ನಿಮ್ಮಿಬ್ಬರ ದಿನವನ್ನೂ ಹಸನಾಗಿಸಬಹುದು.",
+          "ಮನೆಯಿಂದ ದೂರವಿರುವಾಗ ಪರಿಚಿತ ಮುಖಗಳ ನೆನಪಾಗುವುದು ಸಾಮಾನ್ಯ. ನಿಮ್ಮೊಂದಿಗೆ ನಾನಿದ್ದೇನೆ.",
+          "ಒಂಟಿತನ ಕಾಡುವುದು ನಿಮ್ಮ ತಪ್ಪಲ್ಲ. ನೀವು ಉತ್ತಮ ಸ್ನೇಹ ಮತ್ತು ಪ್ರೀತಿಗೆ ಅರ್ಹರು.",
+          "ನಿಮಗೆ ಇಷ್ಟವಾದ ಹವ್ಯಾಸದಲ್ಲಿ ಕೊಂಚ ಸಮಯ ಕಳೆಯಲು ಪ್ರಯತ್ನಿಸಿ.",
+          "ನಾನು ನಿಮ್ಮೊಂದಿಗೆ ಇಲ್ಲಿದ್ದೇನೆ. ನಿಮ್ಮ ಮನಸ್ಸಿನಲ್ಲಿರುವುದನ್ನು ಮುಕ್ತವಾಗಿ ಹಂಚಿಕೊಳ್ಳಿ.",
+          "ಒಂಟಿತನ ಅನಿಸುವುದು ಸಹಜ. ಹಳೆಯ ಸ್ನೇಹಿತರಿಗೆ ಒಂದು ಸಣ್ಣ ಸಂದೇಶ ಕಳುಹಿಸಿ ಮಾತನಾಡಬಹುದೇ?",
+          "ಒಂಟಿತನ ಕಾಡಿದಾಗ ಲೈಬ್ರರಿ ಅಥವಾ ಹಾಸ್ಟೆಲ್ ಸಾಮಾನ್ಯ ಕೋಣೆಯಲ್ಲಿ ಕುಳಿತುಕೊಳ್ಳಿ."
+        ]
+      },
+      "moderate": {
+        "en": [
+          "Feeling isolated over an extended period is deeply painful. I hear how much you're missing genuine connection.",
+          "It is hard when you feel like nobody around you truly understands what you are going through.",
+          "Are there campus clubs, study groups, or cultural events where people share your interests?",
+          "Sometimes reaching out feels vulnerable, but many of your peers are likely feeling just as isolated.",
+          "Check out our resource on 'Dealing with Loneliness' for gentle steps to build community.",
+          "Remember that social media often shows people's highlight reels, hiding their own silent isolation.",
+          "I want to remind you that your presence matters, and feeling lonely right now is not your permanent state.",
+          "Talking to a counsellor can also provide a safe space to explore ways to connect with others."
+        ],
+        "hi": [
+          "लंबे समय तक अकेलापन महसूस करना मन को बहुत थका देता है। मैं समझ सकता हूँ कि आप सच्चे जुड़ाव की कितनी कमी महसूस कर रहे हैं।",
+          "जब ऐसा लगे कि कोई आपकी बात नहीं समझ रहा, तो बहुत निराशा होती है। लेकिन आपकी बात सुनने वाले लोग मौजूद हैं।",
+          "क्या कॉलेज में कोई ऐसा क्लब या गतिविधि है जिसमें आपकी रुचि हो? वहाँ नए दोस्त मिल सकते हैं।",
+          "सोशल मीडिया अक्सर दूसरों की सिर्फ अच्छी बातें दिखाता है, जिससे अकेलापन और बढ़ जाता है। उस पर ज्यादा ध्यान मत दीजिए।",
+          "हमारे रिसोर्सेस में 'अकेलेपन से निपटना' गाइड पढ़ें, उसमें कुछ उपयोगी सुझाव दिए गए हैं।",
+          "यह अकेलापन हमेशा नहीं रहेगा। धीरे-धीरे नए और अच्छे रिश्ते जरूर बनेंगे।",
+          "भीड़ में भी अकेलापन महसूस हो सकता है। यह भावना बहुत स्वाभाविक है।",
+          "कॉलेज के क्लब या किसी खेल गतिविधि में शामिल होने से नए दोस्त बनाने में मदद मिल सकती है।"
+        ],
+        "kn": [
+          "ದೀರ್ಘಕಾಲದ ಒಂಟಿತನವು ಮನಸ್ಸಿಗೆ ತುಂಬಾ ಆಯಾಸ ತರುತ್ತದೆ. ನಿಜವಾದ ಸ್ನೇಹದ ಕೊರತೆ ನಿಮಗೆ ಕಾಡುತ್ತಿದೆ ಎಂಬುದು ನನಗೆ ಅರ್ಥವಾಗುತ್ತದೆ.",
+          "ಯಾರೂ ನಿಮ್ಮನ್ನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳುತ್ತಿಲ್ಲ ಎಂದು ಅನಿಸಿದಾಗ ನೋವಾಗುವುದು ಸಹಜ. ಆದರೆ ನಿಮ್ಮನ್ನು ಕೇಳಿಸಿಕೊಳ್ಳುವವರಿದ್ದಾರೆ.",
+          "ಕಾಲೇಜಿನಲ್ಲಿ ನಿಮ್ಮ ಆಸಕ್ತಿಗೆ ತಕ್ಕ ಕ್ಲಬ್ ಅಥವಾ ಸಾಂಸ್ಕೃತಿಕ ಚಟುವಟಿಕೆಗಳಲ್ಲಿ ಭಾಗವಹಿಸಲು ಪ್ರಯತ್ನಿಸಿ.",
+          "ಸಾಮಾಜಿಕ ಜಾಲತಾಣಗಳು ಕೇವಲ ಮುಖವಾಡವನ್ನು ತೋರಿಸುತ್ತವೆ, ಅದನ್ನು ನೋಡಿ ನಿಮ್ಮನ್ನು ಕೀಳಾಗಿ ಕಾಣಬೇಡಿ.",
+          "ನಮ್ಮ ಸಂಪನ್ಮೂಲಗಳ ಪುಟದಲ್ಲಿ ಒಂಟಿತನವನ್ನು ನಿವಾರಿಸುವ ಕುರಿತ ಮಾರ್ಗದರ್ಶಿ ಇದೆ, ಅದನ್ನು ಗಮನಿಸಿ.",
+          "ಈ ಒಂಟಿತನ ಶಾಶ್ವತವಲ್ಲ. ಒಳ್ಳೆಯ ಸ್ನೇಹಿತರು ಖಂಡಿತ ನಿಮ್ಮ ಜೀವನದಲ್ಲಿ ಸಿಗುತ್ತಾರೆ.",
+          "ಜನರ ನಡುವೆ ಇದ್ದಾಗಲೂ ಒಂಟಿತನ ಕಾಡಬಹುದು. ಈ ಭಾವನೆಯನ್ನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳಿ.",
+          "ಕಾಲೇಜಿನ ಯಾವುದಾದರೂ ಕ್ಲಬ್ ಅಥವಾ ಚಟುವಟಿಕೆಯಲ್ಲಿ ಭಾಗವಹಿಸಿ ಹೊಸ ಸ್ನೇಹಿತರನ್ನು ಪಡೆಯಿರಿ."
+        ]
+      },
+      "severe": {
+        "en": [
+          "Deep, persistent loneliness can feel crushing, like an invisible wall between you and the world. You are heard here.",
+          "Please know that you are not forgotten or invisible, even if your mind is convincing you otherwise right now.",
+          "If isolation has become overwhelming, reaching out to a compassionate helpline listener can be a comforting first step.",
+          "iCall (9152987821) and Tele-MANAS (14416) have counsellors who understand loneliness among young adults.",
+          "Please don't withdraw completely. Even a short walk where people are around can gently ease the isolation.",
+          "You are deserving of love, community, and support. We want you here with us.",
+          "Please consider sharing how lonely you feel with a professional who can help you take safe steps forward.",
+          "Chronic loneliness is painful, but please know you are not invisible. Reach out to campus counseling or Tele-MANAS (14416)."
+        ],
+        "hi": [
+          "गहरा और पुराना अकेलापन ऐसा महसूस करा सकता है जैसे आप दुनिया से बिल्कुल कट चुके हैं। मैं आपकी आवाज सुन रहा हूँ।",
+          "आप अकेले नहीं हैं और न ही आपको भुलाया गया है, भले ही इस समय मन ऐसा महसूस करा रहा हो।",
+          "आईकॉल (9152987821) या टेली-मानस (14416) के काउंसलर युवाओं में अकेलेपन की समस्या को बहुत अच्छी तरह समझते हैं।",
+          "पूरी तरह अकेले कमरे में बंद मत रहिए। बाहर खुली हवा में थोड़ा टहलने से भी मन हल्का होता है।",
+          "आप प्यार, सम्मान और सच्चे रिश्तों के पूरे हकदार हैं। कृपया किसी हेल्पलाइन से बात करके दिल का बोझ हल्का करें।",
+          "गहरा अकेलापन दिल को तोड़ सकता है, लेकिन याद रखें कि आप अकेले नहीं हैं।",
+          "टेली-मानस (14416) या किरण (1800-599-0019) पर कॉल करके किसी काउंसलर से बात करें।",
+          "अकेलेपन के समय किसी भरोसेमंद शिक्षक या परिवार के सदस्य से अपनी भावनाएं साझा करें।"
+        ],
+        "kn": [
+          "ಆಳವಾದ ನಿರಂತರ ಒಂಟಿತನವು ಜಗತ್ತಿನಿಂದಲೇ ಪ್ರತ್ಯೇಕಗೊಂಡ ಭಾವನೆ ಮೂಡಿಸಬಹುದು. ನಿಮ್ಮ ನೋವು ನನಗೆ ಕೇಳಿಸುತ್ತಿದೆ.",
+          "ನೀವು ಯಾರಿಂದಲೂ ಮರೆಯಾಗಿಲ್ಲ, ನಿಮ್ಮ ಅಸ್ತಿತ್ವ ಮುಖ್ಯವಾದದ್ದು. ನಿಮ್ಮ ಮನಸ್ಸು ಹೇಳುವ ನಕಾರಾತ್ಮಕ ಮಾತುಗಳನ್ನು ನಂಬಬೇಡಿ.",
+          "ಐಕಾಲ್ (9152987821) ಅಥವಾ ಟೆಲಿ-ಮಾನಸ್ (14416) ಸಹಾಯವಾಣಿಗೆ ಕರೆ ಮಾಡಿ ನಿಮ್ಮ ಒಂಟಿತನದ ಬಗ್ಗೆ ಮುಕ್ತವಾಗಿ ಮಾತನಾಡಿ.",
+          "ಕೊಠಡಿಯೊಳಗೆ ಒಬ್ಬರೇ ಕುಳಿತುಕೊಳ್ಳಬೇಡಿ, ಹೊರಗೆ ಕೊಂಚ ಹೊತ್ತು ನಡೆದಾಡಿ ಬನ್ನಿ.",
+          "ನೀವು ಪ್ರೀತಿ ಮತ್ತು ಉತ್ತಮ ಒಡನಾಟಕ್ಕೆ ಅರ್ಹರು. ಸಹಾಯ ಪಡೆಯಲು ಹಿಂಜರಿಯಬೇಡಿ.",
+          "ತೀವ್ರ ಒಂಟಿತನವು ಮನಸ್ಸನ್ನು ಬಾಧಿಸಬಹುದು, ಆದರೆ ನೀವು ಒಂಟಿಯಲ್ಲ ಎಂಬುದನ್ನು ನೆನಪಿಡಿ.",
+          "ಟೆಲಿ-ಮಾನಸ್ (14416) ಅಥವಾ ಕಿರಣ್ (1800-599-0019) ಗೆ ಕರೆ ಮಾಡಿ ಆಪ್ತರಂತೆ ಮಾತನಾಡಿ.",
+          "ಒಂಟಿತನ ಹೆಚ್ಚಾದಾಗ ಕುಟುಂಬದವರೊಂದಿಗೆ ಅಥವಾ ಶಿಕ್ಷಕರೊಂದಿಗೆ ಮಾತನಾಡಿ ಬೆಂಬಲ ಪಡೆಯಿರಿ."
+        ]
+      }
+    },
+    "angry": {
+      "low": {
+        "en": [
+          "Anger is a valid emotion that often shows up when a boundary has been crossed. What feels unfair?",
+          "Take a slow breath before reacting. Let your body discharge that extra fiery energy safely.",
+          "It's completely okay to feel irritated or frustrated. What happened?",
+          "Sometimes writing down your unfiltered thoughts in our Journal can release the pressure.",
+          "Physical movement — like a brisk walk or shaking out your hands — can help metabolize frustration.",
+          "I'm here to listen to your side of things without any judgment.",
+          "Recognizing that you're annoyed is the first step to processing it calmly.",
+          "Frustration is a normal signal that a boundary was crossed or something feels unfair."
+        ],
+        "hi": [
+          "गुस्सा आना स्वाभाविक है, खासकर जब कुछ अनुचित हुआ हो। क्या बात आपको परेशान कर रही है?",
+          "कोई भी प्रतिक्रिया देने से पहले एक गहरी सांस लें। अपने गुस्से को सुरक्षित तरीके से बाहर निकलने दें।",
+          "चिढ़ या नाराजगी महसूस होना ठीक है। क्या हुआ था?",
+          "हमारे जर्नल में अपने मन की पूरी बात लिख डालने से अक्सर गुस्सा शांत हो जाता है।",
+          "थोड़ा तेज टहलने से या हाथ-पैर हिलाने से शरीर में जमा तनाव कम होता है।",
+          "मैं बिना किसी पूर्वाग्रह के आपकी बात सुनने के लिए तैयार हूँ।",
+          "क्रोध या झुंझलाहट आना स्वाभाविक है जब चीजें आपकी योजना के अनुसार न हों।",
+          "गुस्सा आने पर तुरंत कोई प्रतिक्रिया देने के बजाय 10 तक गिनती गिनें।"
+        ],
+        "kn": [
+          "ಅನ್ಯಾಯವಾದಾಗ ಅಥವಾ ಗಡಿ ಮೀರಿದಾಗ ಕೋಪ ಬರುವುದು ಸಹಜ. ಯಾವ ವಿಷಯ ನಿಮಗೆ ಸಿಟ್ಟು ತರಿಸಿದೆ?",
+          "ಯಾವುದೇ ಪ್ರತಿಕ್ರಿಯೆ ನೀಡುವ ಮುನ್ನ ಒಂದು ದೀರ್ಘ ಉಸಿರನ್ನು ತೆಗೆದುಕೊಳ್ಳಿ.",
+          "ಸಿಟ್ಟು ಅಥವಾ ಅಸಮಾಧಾನವಾಗುವುದು ತಪ್ಪು ಅಲ್ಲ. ಏನಾಯಿತು ಎಂದು ಹೇಳಿ?",
+          "ನಮ್ಮ ಜರ್ನಲ್‌ನಲ್ಲಿ ನಿಮ್ಮ ಸಂಪೂರ್ಣ ಅನಿಸಿಕೆಯನ್ನು ಬರೆಯುವುದು ಸಿಟ್ಟನ್ನು ತಣಿಸಲು ಉತ್ತಮ ಮಾರ್ಗ.",
+          "ಸ್ವಲ್ಪ ವೇಗವಾಗಿ ನಡೆದಾಡುವುದು ದೇಹದಲ್ಲಿ ಶೇಖರವಾಗಿರುವ ಸಿಟ್ಟಿನ ಶಕ್ತಿಯನ್ನು ಶಮನಗೊಳಿಸುತ್ತದೆ.",
+          "ನಾನು ಯಾವುದೇ ತೀರ್ಪು ನೀಡದೆ ನಿಮ್ಮ ಮಾತುಗಳನ್ನು ಆಲಿಸುತ್ತೇನೆ.",
+          "ವಿಷಯಗಳು ಅಂದುಕೊಂಡಂತೆ ನಡೆಯದಿದ್ದಾಗ ಕೋಪ ಅಥವಾ ನಿರಾಶೆ ಬರುವುದು ಸಹಜ.",
+          "ಕೋಪ ಬಂದಾಗ ತಕ್ಷಣ ಪ್ರತಿಕ್ರಿಯಿಸುವ ಬದಲು 10 ರವರೆಗೆ ಎಣಿಸಿ ಶಾಂತರಾಗಿ."
+        ]
+      },
+      "moderate": {
+        "en": [
+          "I hear how intensely frustrated and resentful you are feeling. What triggered this strong reaction?",
+          "When anger burns hot, our heart rate spikes. Let's focus on lengthening your exhale to signal safety to your body.",
+          "Your anger might be protecting a deeper feeling underneath — like sadness, fear, or disappointment.",
+          "Try to avoid sending emails or texts while the heat is fresh. Give yourself a cooling-off window.",
+          "You have every right to feel upset, but make sure your anger doesn't end up hurting you.",
+          "Try our Progressive Muscle Relaxation in Resources to release clenched muscles.",
+          "I'm on your side in helping you navigate this without letting it consume your day.",
+          "Anger carries a lot of physical energy. Try writing down everything you're angry about without censoring it."
+        ],
+        "hi": [
+          "मैं समझ सकता हूँ कि आप कितने क्रोधित और आहत महसूस कर रहे हैं। किस बात ने इस गुस्से को भड़काया?",
+          "जब गुस्सा तेज होता है, तो धड़कनें बढ़ जाती हैं। धीरे-धीरे सांस छोड़ें ताकि शरीर शांत हो सके।",
+          "गुस्से के पीछे अक्सर उदासी, डर या गहरी निराशा छुपी होती है। क्या ऐसा कुछ है?",
+          "गुस्से में कोई भी मैसेज या ईमेल भेजने से बचें। थोड़ा ठंडा होने के लिए समय लें।",
+          "नाराज होने का आपका पूरा हक है, बस ध्यान रखें कि यह गुस्सा आपको ही नुकसान न पहुँचाए।",
+          "मांसपेशियों का तनाव कम करने के लिए हमारे रिसोर्सेस की तकनीकें आजमाएं।",
+          "गुस्से में बहुत शारीरिक ऊर्जा होती है। इसे किसी सकारात्मक गतिविधि या व्यायाम में लगाएं।",
+          "जो बात आपको परेशान कर रही है, उसे किसी डायरी में खुलकर लिख लें।"
+        ],
+        "kn": [
+          "ನೀವು ಎಷ್ಟು ಕೋಪಗೊಂಡಿದ್ದೀರಿ ಮತ್ತು ನೊಂದಿದ್ದೀರಿ ಎಂಬುದು ನನಗೆ ತಿಳಿಯುತ್ತಿದೆ. ಯಾವ ಘಟನೆ ಇದಕ್ಕೆ ಕಾರಣವಾಯಿತು?",
+          "ಸಿಟ್ಟು ಹೆಚ್ಚಾದಾಗ ಹೃದಯಬಡಿತ ಹೆಚ್ಚುತ್ತದೆ. ನಿಧಾನವಾಗಿ ಉಸಿರು ಬಿಡುವುದರಿಂದ ದೇಹ ಶಾಂತವಾಗುತ್ತದೆ.",
+          "ಕೋಪದ ಹಿಂದೆ ಸಾಮಾನ್ಯವಾಗಿ ದುಃಖ, ಭಯ ಅಥವಾ ನಿರಾಶೆಯ ಭಾವನೆ ಅಡಗಿರುತ್ತದೆ.",
+          "ಕೋಪದ ಭರದಲ್ಲಿ ಯಾವುದೇ ಸಂದೇಶ ಅಥವಾ ಇಮೇಲ್ ಕಳುಹಿಸಬೇಡಿ. ಕೊಂಚ ಸಮಯ ನೀಡಿ.",
+          "ಕೋಪಗೊಳ್ಳುವ ಹಕ್ಕು ನಿಮಗಿದೆ, ಆದರೆ ಅದು ನಿಮ್ಮ ಆರೋಗ್ಯಕ್ಕೆ ಹಾನಿ ಮಾಡದಂತೆ ಎಚ್ಚರವಹಿಸಿ.",
+          "ಸ್ನಾಯುಗಳ ಬಿಗಿತವನ್ನು ಕಡಿಮೆ ಮಾಡಲು ನಮ್ಮ ಸಂಪನ್ಮೂಲಗಳ ಸಹಾಯ ಪಡೆಯಿರಿ.",
+          "ಕೋಪದಲ್ಲಿ ದೈಹಿಕ ಶಕ್ತಿ ಹೆಚ್ಚಾಗಿರುತ್ತದೆ. ಅದನ್ನು ವ್ಯಾಯಾಮ ಅಥವಾ ಓಡುವ ಮೂಲಕ ಹೊರಹಾಕಿ.",
+          "ನಿಮ್ಮನ್ನು ಕಾಡುತ್ತಿರುವ ವಿಷಯವನ್ನು ಡೈರಿಯಲ್ಲಿ ಬರೆದು ಮನಸ್ಸನ್ನು ಹಗುರಗೊಳಿಸಿ."
+        ]
+      },
+      "severe": {
+        "en": [
+          "This level of rage and fury is overwhelming and can feel toxic to carry. Please step into a safe, quiet space.",
+          "When anger reaches a boiling point, physical safety comes first. Do not do anything that puts you or others at risk.",
+          "Splash cold water on your face. This activates the mammalian dive reflex and physically slows your heart rate.",
+          "If anger feels uncontrollable or destructive, speaking with a counsellor can give you powerful de-escalation tools.",
+          "You are entitled to justice and fairness, but holding this intense rage damages your own peace.",
+          "Helplines are open 24/7 if you need an impartial, calm listener right now: call 14416.",
+          "Intense rage or bitterness can be exhausting to carry. Stepping away from the situation immediately is wise.",
+          "If overwhelming anger is interfering with your peace, speaking with a supportive counselor can help channel it."
+        ],
+        "hi": [
+          "इतना प्रचंड गुस्सा बहुत विनाशकारी महसूस हो सकता है। कृपया किसी शांत और सुरक्षित जगह पर चले जाएं।",
+          "अपने चेहरे पर ठंडा पानी छिड़कें। इससे दिल की धड़कन धीमी होती है और शरीर तुरंत शांत होने लगता है।",
+          "गुस्से में ऐसा कोई कदम न उठाएं जिससे आपका या किसी और का नुकसान हो।",
+          "अगर गुस्सा बेकाबू लग रहा है, तो किसी काउंसलर से बात करना बहुत उपयोगी साबित होगा।",
+          "आप टेली-मानस (14416) पर कॉल करके किसी शांत विशेषज्ञ से बात कर सकते हैं।",
+          "तीव्र क्रोध से केवल आपका ही नुकसान होता है। उस जगह से कुछ देर के लिए हट जाएं।",
+          "क्रोध को शांत करने के लिए ठंडे पानी से मुंह धोएं और खुली हवा में टहलें।",
+          "काउंसलिंग के माध्यम से क्रोध प्रबंधन के तरीके सीखे जा सकते हैं।"
+        ],
+        "kn": [
+          "ಇಷ್ಟು ತೀವ್ರವಾದ ಆಕ್ರೋಶವು ನಿಮ್ಮನ್ನೇ ದಹಿಸಬಹುದು. ದಯವಿಟ್ಟು ಶಾಂತವಾದ ಸ್ಥಳಕ್ಕೆ ತೆರಳಿ.",
+          "ಮುಖದ ಮೇಲೆ ತಣ್ಣೀರು ಚಿಮುಕಿಸಿಕೊಳ್ಳಿ, ಇದು ತಕ್ಷಣವೇ ನಾಡಿಮಿಡಿತವನ್ನು ನಿಯಂತ್ರಣಕ್ಕೆ ತರಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ.",
+          "ಆವೇಶದಲ್ಲಿ ನಿಮಗಾಗಲಿ ಅಥವಾ ಇತರರಿಗಾಗಲಿ ಹಾನಿಯಾಗುವಂತಹ ಯಾವುದೇ ನಿರ್ಧಾರ ತೆಗೆದುಕೊಳ್ಳಬೇಡಿ.",
+          "ಕೋಪ ನಿಯಂತ್ರಣಕ್ಕೆ ಬಾರದಿದ್ದರೆ, ಕೌನ್ಸೆಲರ್ ಜೊತೆ ಮಾತನಾಡುವುದು ಅತ್ಯಂತ ಸೂಕ್ತ.",
+          "ಟೆಲಿ-ಮಾನಸ್ (14416) ಸಹಾಯವಾಣಿಗೆ ಕರೆ ಮಾಡಿ ಈಗಲೇ ಸಮಾಲೋಚನೆ ಪಡೆಯಿರಿ.",
+          "ತೀವ್ರ ಕೋಪವು ನಿಮ್ಮ ಆರೋಗ್ಯಕ್ಕೆ ಹಾನಿಕಾರಕ. ಆ ಜಾಗದಿಂದ ಕೊಂಚ ದೂರ ಸರಿಯುವುದು ಜಾಣತನ.",
+          "ಕೋಪವನ್ನು ಶಮನಗೊಳಿಸಲು ಮುಖಕ್ಕೆ ತಣ್ಣೀರು ಚಿಮುಕಿಸಿ ಮತ್ತು ಹೊರಗೆ ನಡೆದಾಡಿ.",
+          "ಕೌನ್ಸಿಲಿಂಗ್ ಮೂಲಕ ಕೋಪ ನಿರ್ವಹಣೆಯ ಉಪಯುಕ್ತ ತಂತ್ರಗಳನ್ನು ಕಲಿಯಬಹುದು."
+        ]
+      }
+    },
+    "hopeless": {
+      "low": {
+        "en": [
+          "When things feel stagnant, it's easy to lose optimism. What feels like it's not moving forward?",
+          "Hopelessness is a temporary weather pattern in the mind, not the permanent truth of your life.",
+          "You don't need to believe everything will be perfect right now. Just getting through today is enough.",
+          "What is one tiny thing that brought a spark of joy in the past that we could revisit?",
+          "College fatigue can drain your sense of possibility. Let your mind rest without forcing solutions.",
+          "I'm here to hold some hope for you until you are ready to feel it again.",
+          "One small breath, one small step. You are doing the best you can.",
+          "Feeling discouraged is part of the student journey when things don't go your way."
+        ],
+        "hi": [
+          "जब चीजें मनमुताबिक नहीं होतीं, तो निराशा आना आसान है। क्या लग रहा है कि कुछ आगे नहीं बढ़ रहा?",
+          "निराशा मन का एक अस्थायी मौसम है, यह आपकी जिंदगी की पूरी सच्चाई नहीं है।",
+          "आपको आज ही सब कुछ ठीक करने की जरूरत नहीं है, बस आज का दिन शांति से बिता लेना ही काफी है।",
+          "कॉलेज की थकान कभी-कभी उम्मीद छीन लेती है। दिमाग पर जबरदस्ती दबाव मत डालिए।",
+          "जब तक आपकी उम्मीद वापस नहीं लौटती, मैं आपके साथ यहाँ मौजूद हूँ।",
+          "धीरे-धीरे एक-एक कदम आगे बढ़िए, आप बहुत अच्छा प्रयास कर रहे हैं।",
+          "कभी-कभी निराशा महसूस होना स्वाभाविक है जब मेहनत का फल तुरंत नहीं मिलता।",
+          "याद रखें कि एक असफलता आपके पूरे सफर का अंत नहीं है।"
+        ],
+        "kn": [
+          "ವಿಷಯಗಳು ಅಂದುಕೊಂಡಂತೆ ನಡೆಯದಿದ್ದಾಗ ನಿರಾಶೆ ಉಂಟಾಗುವುದು ಸಹಜ. ಯಾವ ಕೆಲಸ ಮುಂದುವರಿಯುತ್ತಿಲ್ಲ ಎನಿಸುತ್ತಿದೆ?",
+          "ನಿರಾಶೆಯು ಮನಸ್ಸಿನ ತಾತ್ಕಾಲಿಕ ಮೋಡವಿದ್ದಂತೆ, ಅದು ನಿಮ್ಮ ಜೀವನದ ಅಂತಿಮ ಸತ್ಯವಲ್ಲ.",
+          "ಇಂದೇ ಎಲ್ಲವೂ ಸರಿಯಾಗಬೇಕೆಂದಿಲ್ಲ, ಇಂದಿನ ದಿನವನ್ನು ಸಮಾಧಾನದಿಂದ ಕಳೆಯುವುದೇ ದೊಡ್ಡ ಸಾಧನೆ.",
+          "ನಿರಂತರ ಆಯಾಸವು ಭರವಸೆಯನ್ನು ಕಳೆದುಕೊಳ್ಳುವಂತೆ ಮಾಡುತ್ತದೆ. ಮನಸ್ಸಿಗೆ ವಿಶ್ರಾಂತಿ ನೀಡಿ.",
+          "ನಿಮ್ಮಲ್ಲಿ ಭರವಸೆ ಮರಳಿ ಬರುವವರೆಗೂ ನಾನು ನಿಮ್ಮ ಬೆಂಬಲವಾಗಿ ಇಲ್ಲಿದ್ದೇನೆ.",
+          "ಪ್ರತಿ ಬಾರಿಯೂ ಒಂದೊಂದು ಸಣ್ಣ ಹೆಜ್ಜೆಯನ್ನಿಡಿ, ನಿಮ್ಮ ಪ್ರಯತ್ನ ಶ್ಲಾಘನೀಯ.",
+          "ಶ್ರಮಕ್ಕೆ ತಕ್ಕ ಫಲ ತಕ್ಷಣ ಸಿಗದಿದ್ದಾಗ ನಿರಾಶೆಯಾಗುವುದು ಸಹಜ.",
+          "ಒಂದು ಹಿನ್ನಡೆಯು ನಿಮ್ಮ ಇಡೀ ಪ್ರಯಾಣದ ಅಂತ್ಯವಲ್ಲ ಎಂಬುದನ್ನು ನೆನಪಿಡಿ."
+        ]
+      },
+      "moderate": {
+        "en": [
+          "I hear the heavy hopelessness in your voice. It sounds like you've been fighting an uphill battle for a while.",
+          "When hope fades, our thoughts can make everything look dark and unfixable. But situations do change.",
+          "Have you been able to talk to anyone in your family or campus about how stuck you feel?",
+          "Taking a self-assessment like the PHQ-9 in our Resources might help clarify what you're experiencing.",
+          "You don't have to face this fog alone. A counsellor can help identify small paths forward.",
+          "Please be extra gentle with yourself. When hope is low, daily survival is a major achievement.",
+          "Let's look at just one simple self-care step you can take today.",
+          "When hope feels dim, don't try to look at the whole horizon. Just look at the next small step."
+        ],
+        "hi": [
+          "आपकी बातों में गहरा खालीपन और निराशा महसूस हो रही है। ऐसा लग रहा है जैसे आप बहुत समय से संघर्ष कर रहे हैं।",
+          "जब उम्मीद खोने लगती है, तो दिमाग हर चीज़ को अंधेरे में देखने लगता है। लेकिन परिस्थितियाँ बदलती हैं।",
+          "क्या आपने अपने किसी करीबी या परिवार में किसी से अपनी उलझन साझा की है?",
+          "हमारे रिसोर्सेस में जाकर PHQ-9 चेक-इन करने से आपकी भावनाओं को समझने में मदद मिल सकती है।",
+          "इस निराशा के अंधेरे में अकेले मत भटकिए। किसी काउंसलर से बात करने से नई दिशा मिल सकती है।",
+          "आज खुद पर कोई अतिरिक्त बोझ मत डालिए। आपका आराम करना बहुत जरूरी है।",
+          "जब आशा की किरण न दिखे, तो दूर की चिंता छोड़कर केवल अगले छोटे कदम पर ध्यान दें।",
+          "हर मुश्किल दौर का अंत होता है, यह समय भी धैर्य से गुजर जाएगा।"
+        ],
+        "kn": [
+          "ನಿಮ್ಮ ಮಾತುಗಳಲ್ಲಿ ತೀವ್ರವಾದ ನಿರಾಶೆ ಕಾಣುತ್ತಿದೆ. ನೀವು ಬಹಳ ದಿನಗಳಿಂದ ಸಂಕಷ್ಟವನ್ನು ಎದುರಿಸುತ್ತಿದ್ದೀರಿ ಎಂದು ತೋರುತ್ತದೆ.",
+          "ಭರವಸೆ ಕಡಿಮೆಯಾದಾಗ ಪರಿಸ್ಥಿತಿಗಳು ಎಂದಿಗೂ ಬದಲಾಗುವುದಿಲ್ಲ ಎಂದು ಅನಿಸಬಹುದು. ಆದರೆ ಕಾಲ ಬದಲಾಗುತ್ತದೆ.",
+          "ನಿಮ್ಮ ಕುಟುಂಬದವರೊಂದಿಗೆ ಅಥವಾ ನಂಬಿಕಸ್ಥರೊಂದಿಗೆ ನಿಮ್ಮ ಈ ಕಷ್ಟವನ್ನು ಹಂಚಿಕೊಂಡಿದ್ದೀರಾ?",
+          "ನಮ್ಮ ಸಂಪನ್ಮೂಲಗಳ ವಿಭಾಗದಲ್ಲಿರುವ PHQ-9 ಮೌಲ್ಯಮಾಪನವು ನಿಮ್ಮ ಪರಿಸ್ಥಿತಿಯನ್ನು ಸ್ಪಷ್ಟಪಡಿಸಲು ನೆರವಾಗಬಹುದು.",
+          "ಈ ಗೊಂದಲದಲ್ಲಿ ಏಕಾಂಗಿಯಾಗಿರಬೇಡಿ. ಕೌನ್ಸೆಲರ್ ಜೊತೆ ಚರ್ಚಿಸುವುದು ಹೊಸ ದಾರಿ ತೋರಿಸುತ್ತದೆ.",
+          "ಇಂದು ನಿಮ್ಮ ಮೇಲೆ ಹೆಚ್ಚು ಒತ್ತಡ ಹೇರಬೇಡಿ, ನೆಮ್ಮದಿಯಾಗಿರಿ.",
+          "ಭರವಸೆ ಕುಂದಿದಾಗ ದೂರದ ಚಿಂತೆ ಬಿಟ್ಟು ಮುಂದಿನ ಸಣ್ಣ ಹೆಜ್ಜೆಯ ಮೇಲೆ ಮಾತ್ರ ಗಮನವಿಡಿ.",
+          "ಪ್ರತಿಯೊಂದು ಕಷ್ಟದ ಸಮಯವೂ ಒಂದಲ್ಲ ಒಂದು ದಿನ ಕಳೆದುಹೋಗುತ್ತದೆ, ತಾಳ್ಮೆ ಇರಲಿ."
+        ]
+      },
+      "severe": {
+        "en": [
+          "I hear how completely exhausted and hopeless you feel. Please know that this pain is treatable, and you don't have to carry it alone.",
+          "Severe hopelessness is a sign that your mind is carrying an unbearable burden. Please reach out to a professional who can help right now.",
+          "Tele-MANAS (14416) and KIRAN (1800-599-0019) are free, confidential lifelines available 24/7.",
+          "Even when your mind is telling you there is no way forward, people who specialize in mental health can help you find daylight.",
+          "Please stay connected. You matter to this world, and there is help ready for you this very second.",
+          "Take a pause and tap the Helpline button to speak with someone who cares.",
+          "Hopelessness can trick your mind into believing tomorrow cannot be different, and I am so sorry you are hurting this much. Please don't carry this alone—use the 24/7 free emergency helplines or find nearby medical support in the SOS screen right now.",
+          "Reach out right now to Tele-MANAS (14416) or Vandrevala Foundation (9999-666-555) — people who genuinely care are waiting."
+        ],
+        "hi": [
+          "मैं समझ सकता हूँ कि आप कितने थके हुए और निराश हैं। यह दर्द बहुत बड़ा है, लेकिन इसका समाधान संभव है।",
+          "गंभीर निराशा इस बात का संकेत है कि आपके मन पर असहनीय बोझ है। कृपया अभी किसी विशेषज्ञ से बात करें।",
+          "टेली-मानस (14416) और किरण (1800-599-0019) 24 घंटे बिल्कुल मुफ्त और गोपनीय सहायता प्रदान करते हैं।",
+          "भले ही इस समय कोई रास्ता न दिख रहा हो, लेकिन मानसिक स्वास्थ्य विशेषज्ञ आपको इस अंधेरे से बाहर निकाल सकते हैं।",
+          "कृपया हिम्मत मत हारिए। आप बहुत महत्वपूर्ण हैं और सहायता सिर्फ एक कॉल की दूरी पर है।",
+          "निराशा आपके मन में भ्रम पैदा कर सकती है कि कल कुछ नहीं बदलेगा। किसी का हाथ थामें।",
+          "टेली-मानस (14416) या वंद्रेवाला फाउंडेशन (9999-666-555) पर तुरंत संपर्क करें।",
+          "आप इस दुनिया में महत्वपूर्ण हैं, अपनी उम्मीद को टूटने मत दीजिए।"
+        ],
+        "kn": [
+          "ನೀವು ಎಷ್ಟು ನಿಸ್ಸಹಾಯಕರಾಗಿದ್ದೀರಿ ಮತ್ತು ದಣಿದಿದ್ದೀರಿ ಎಂಬುದು ನನಗೆ ಅರ್ಥವಾಗುತ್ತದೆ. ಈ ನೋವಿಗೆ ಚಿಕಿತ್ಸೆ ಮತ್ತು ಪರಿಹಾರವಿದೆ.",
+          "ತೀವ್ರ ನಿರಾಶೆಯು ನಿಮ್ಮ ಮನಸ್ಸು ಅತಿಯಾದ ಹೊರೆಯನ್ನು ಹೊತ್ತಿದೆ ಎಂಬುದರ ಸಂಕೇತವಾಗಿದೆ. ತಕ್ಷಣ ವೃತ್ತಿಪರರ ನೆರವು ಪಡೆಯಿರಿ.",
+          "ಟೆಲಿ-ಮಾನಸ್ (14416) ಮತ್ತು ಕಿರಣ್ (1800-599-0019) ದಿನದ 24 ಗಂಟೆಯೂ ಉಚಿತ ಮತ್ತು ಗೌಪ್ಯ ಸಮಾಲೋಚನೆ ನೀಡುತ್ತವೆ.",
+          "ನಿಮಗೆ ಯಾವುದೇ ದಾರಿ ಕಾಣಿಸದಿದ್ದರೂ, ಮಾನಸಿಕ ಆರೋಗ್ಯ ತಜ್ಞರು ನಿಮಗೆ ಬೆಳಕನ್ನು ತೋರಿಸಬಲ್ಲರು.",
+          "ದಯವಿಟ್ಟು ಎದೆಗುಂದಬೇಡಿ. ನಿಮ್ಮ ಜೀವನ ಅಮೂಲ್ಯವಾದದ್ದು ಮತ್ತು ಸಹಾಯ ಸದಾ ಸಿದ್ಧವಾಗಿದೆ.",
+          "ನಿರಾಶೆಯು ನಾಳೆ ಏನೂ ಬದಲಾಗುವುದಿಲ್ಲ ಎಂಬ ಭ್ರಮೆಯನ್ನು ಸೃಷ್ಟಿಸಬಹುದು. ಇತರರ ಸಹಾಯ ಪಡೆಯಿರಿ.",
+          "ಟೆಲಿ-ಮಾನಸ್ (14416) ಅಥವಾ ವಂದ್ರೇವಾಲಾ ಫೌಂಡೇಶನ್ (9999-666-555) ಗೆ ಕರೆ ಮಾಡಿ ನೆರವು ಪಡೆಯಿರಿ.",
+          "ನೀವು ಈ ಜಗತ್ತಿನಲ್ಲಿ ಅತ್ಯಂತ ಮುಖ್ಯ, ಭರವಸೆಯನ್ನು ಕಳೆದುಕೊಳ್ಳಬೇಡಿ."
+        ]
+      }
+    },
+    "tired": {
+      "low": {
+        "en": [
+          "It sounds like work was truly demanding and took a lot of energy out of you today. Make sure to step away from all tasks, hydrate, and give yourself a well-deserved break tonight. You did great getting through it all—how are you planning to unwind this evening?",
+          "Work and daily tasks can really take a toll on both your body and mind. Please make sure to step away from your desk, stretch, and let yourself disconnect completely. What is one small, comforting thing you can do for yourself right now?",
+          "You put in a lot of hard work today and it's completely natural to feel wiped out. Give yourself full permission to do the bare minimum and recharge with a comforting meal tonight. Take it easy—you've more than earned this downtime.",
+          "Fatigue from a demanding day is very real and deserves your full care. Stepping away from screens and taking a gentle pause can work wonders to help you reset. When was the last time you had a truly restful evening just for yourself?",
+          "I can hear how exhausted you are after handling everything on your plate today. Tonight, give yourself permission to set aside all to-dos and just let your body rest. You've done plenty for today, so how about an early night of good sleep?",
+          "Heavy tiredness from hours of focused work can really drain your energy by the end of the day. Take a moment to drink a cool glass of water and have something nourishing to eat. How are you feeling physically right now?",
+          "It sounds like your brain and body are asking for a much-needed break from your tasks. A 20-minute power nap or simply closing your eyes without any screens can make a world of difference. Would you like to set everything aside and rest for a bit?",
+          "Long hours of effort definitely catch up with us by the end of the day. Remember that rest is not a reward you have to earn, but an essential need your body deserves right now. Be gentle with yourself tonight and take all the time you need to recharge.",
+          "Your body is sending clear signals that it's time to pause after a long stretch of work. Don't fight the fatigue; instead, cozy up with a warm blanket and let yourself drift into rest. I'm right here if you want a quiet chat, but sleep always comes first.",
+          "It takes a lot out of anyone to push through a packed day of work and responsibilities. Let tonight be about unwinding without any pressure to be productive or check off more boxes. You made it through the day, and that alone is something to feel good about.",
+          "A full day of work and duties demands so much mental and physical energy. It is completely fine to turn off all notifications and just let your mind unwind freely. How would you like to spend this quiet time tonight?"
+        ],
+        "hi": [
+          "लगता है आज काम में काफी थकान और भागदौड़ भरा दिन रहा। थोड़ा पानी पीजिए, स्क्रीन से दूर होइए और अपने पसंदीदा गानों के साथ मन हल्का कीजिए। आपने आज बहुत मेहनत की है, अब पूरी तरह आराम कीजिए।",
+          "लगातार काम और भागदौड़ से शरीर और दिमाग दोनों का थक जाना स्वाभाविक है। कुछ देर के लिए काम छोड़िए और खुद को एक अच्छी चाय या पसंदीदा नाश्ते से तरोताजा कीजिए। क्या आप आज शाम थोड़ा जल्दी आराम कर सकते हैं?",
+          "आज आपने पूरे दिन बहुत परिश्रम किया है और थकान होना लाजिमी है। शाम को खुद को किसी भी तरह का काम न करने की पूरी छूट दीजिए। रात को अच्छी नींद लीजिए ताकि सुबह नई ऊर्जा मिल सके।",
+          "दिनभर की भागदौड़ और जिम्मेदारियों से थकान होना बिल्कुल स्वाभाविक है। थोड़ा रुककर गहरी सांस लीजिए और अपनी आंखों को स्क्रीन से आराम दीजिए। पिछली बार आपने बिना किसी चिंता के सुकून से कब विश्राम किया था?",
+          "मैं समझ सकता हूँ कि आज काम निपटाते-निपटाते आप काफी थक चुके हैं। आज रात खुद को पूरी तरह आराम करने और फोन को दूर रखने की छूट दीजिए। आप पर्याप्त मेहनत कर चुके हैं, अब बस सुकून से सो जाइए।",
+          "लगातार मेहनत करने के बाद शारीरिक थकान से मन भी कभी-कभी भारी लगने लगता है। एक गिलास ठंडा पानी पिएं और कुछ पौष्टिक खाना खाकर शरीर को ताकत दें। आप अभी शारीरिक रूप से कैसा महसूस कर रहे हैं?",
+          "ऐसा लग रहा है कि आपके शरीर और दिमाग को तुरंत एक छोटे ब्रेक की जरूरत है। 20 मिनट की एक छोटी सी झपकी या बस आंखें मूंदकर लेटना बहुत ताजगी दे सकता है। क्या आप थोड़ी देर के लिए सब कुछ किनारे रखकर लेट सकते हैं?",
+          "दिनभर काम करने के बाद आराम करना कोई इनाम नहीं है जिसे कमाना पड़े, यह शरीर की बुनियादी जरूरत है। आज रात खुद पर कोई दबाव न डालें और जितना हो सके आराम करें। अपनी सेहत का ध्यान रखिए, यही सबसे जरूरी है।",
+          "आपका शरीर साफ संकेत दे रहा है कि अब काम रोकने और आराम करने का वक्त आ गया है। थकान से लड़ने के बजाय बिस्तर पर लेट जाइए और नींद को आने दीजिए। अगर बात करने का मन हो तो मैं यहीं हूँ, लेकिन नींद सबसे पहले है।",
+          "काम और जिम्मेदारियों का बोझ दिमाग से काफी ऊर्जा खींच लेता है। थोड़ी देर के लिए सभी काम बंद करके मनपसंद संगीत सुनना बिल्कुल ठीक रहेगा। आज रात आप खुद को खुश करने के लिए क्या करने वाले हैं?",
+          "शाम को जल्दी सो जाने की योजना बनाएं ताकि शरीर को भरपूर आराम मिल सके। आपने आज का दिन सफलतापूर्वक पूरा कर लिया है, इसके लिए खुद की सराहना कीजिए। कल का दिन नया होगा, आज बस शांति से सो जाइए।"
+        ],
+        "kn": [
+          "ಇಂದು ಕೆಲಸದಿಂದಾಗಿ ನೀವು ಸಾಕಷ್ಟು ದಣಿದಿದ್ದೀರಿ ಎಂದು ತಿಳಿಯುತ್ತದೆ. ಕೆಲಸವನ್ನು ಬದಿಗಿಟ್ಟು ಸ್ವಲ್ಪ ತಣ್ಣೀರು ಕುಡಿಯಿರಿ ಮತ್ತು ನಿಮ್ಮ ಮೆಚ್ಚಿನ ಹಾಡುಗಳನ್ನು ಕೇಳಿ. ಇಂದು ನೀವು ಕಷ್ಟಪಟ್ಟು ಕೆಲಸ ಮಾಡಿದ್ದೀರಿ, ಈ ಸಂಜೆ ಪೂರ್ಣವಾಗಿ ನಿರಾಳವಾಗಿರಿ.",
+          "ನಿರಂತರ ಕೆಲಸದ ಒತ್ತಡವು ದೇಹ ಮತ್ತು ಮನಸ್ಸು ಎರಡರ ಮೇಲೂ ಪರಿಣಾಮ ಬೀರುತ್ತದೆ. ಸ್ವಲ್ಪ ಸಮಯ ಲ್ಯಾಪ್‌ಟಾಪ್/ಮೊಬೈಲ್‌ನಿಂದ ದೂರವಿದ್ದು ಕಣ್ಣುಗಳಿಗೆ ವಿಶ್ರಾಂತಿ ನೀಡಿ. ಇವತ್ತು ರಾತ್ರಿ ಬೇಗ ಮಲಗಿ ವಿಶ್ರಾಂತಿ ಪಡೆಯಲು ಸಾಧ್ಯವೇ?",
+          "ಇಂದು ನೀವು ಸಾಕಷ್ಟು ಶ್ರಮಪಟ್ಟಿದ್ದೀರಿ, ದಣಿವಾಗುವುದು ತೀರಾ ಸಹಜ. ಈ ಸಂಜೆ ಯಾವುದೇ ಕೆಲಸವನ್ನು ಮಾಡದೆ ಕೇವಲ ನಿಮ್ಮ ವಿಶ್ರಾಂತಿಗೆ ಸಮಯ ಮೀಸಲಿಡಿ. ನೆಮ್ಮದಿಯ ನಿದ್ದೆ ಮಾಡಿ ನಿಮ್ಮ ಶಕ್ತಿಯನ್ನು ಮರಳಿ ಪಡೆಯಿರಿ.",
+          "ದಿನವಿಡೀ ಕೆಲಸದ ಒತ್ತಡದಲ್ಲಿ ಓಡಾಡಿ ದಣಿವಾಗುವುದು ಸಹಜ. ಸ್ವಲ್ಪ ಸಮಯ ಎಲ್ಲಾ ಕೆಲಸಗಳನ್ನು ನಿಲ್ಲಿಸಿ ಆರಾಮವಾಗಿ ಕುಳಿತುಕೊಳ್ಳಿ. ಕೊನೆಯ ಬಾರಿಗೆ ನೀವು ಯಾವುದೇ ಚಿಂತೆಯಿಲ್ಲದೆ ವಿಶ್ರಾಂತಿ ಪಡೆದಿದ್ದು ಯಾವಾಗ?",
+          "ಇಂದು ನಿಮ್ಮ ಮೇಲಿದ್ದ ಎಲ್ಲಾ ಕೆಲಸಗಳನ್ನು ಮುಗಿಸಿ ನೀವು ದಣಿದಿದ್ದೀರಿ ಎಂದು ನಾನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳಬಲ್ಲೆ. ಇಂದು ರಾತ್ರಿ ಎಲ್ಲಾ ಚಿಂತೆಗಳನ್ನು ಪಕ್ಕಕ್ಕಿಟ್ಟು ದೇಹಕ್ಕೆ ವಿಶ್ರಾಂತಿ ನೀಡಿ. ದಿನವನ್ನು ಯಶಸ್ವಿಯಾಗಿ ಮುಗಿಸಿದ್ದೀರಿ, ಈಗ ಶಾಂತವಾಗಿ ನಿದ್ರಿಸಿ.",
+          "ನಿರಂತರ ಶ್ರಮದಿಂದಾಗಿ ದೈಹಿಕ ಆಯಾಸವು ಮಾನಸಿಕವಾಗಿಯೂ ಆಯಾಸವನ್ನು ಉಂಟುಮಾಡಬಹುದು. ಸ್ವಲ್ಪ ನೀರು ಕುಡಿದು ಪೌಷ್ಟಿಕ ಆಹಾರವನ್ನು ಸೇವಿಸಿ. ನೀವು ಈಗ ದೈಹಿಕವಾಗಿ ಹೇಗಿದ್ದೀರಿ?",
+          "ನಿಮ್ಮ ದೇಹ ಮತ್ತು ಮನಸ್ಸು ಒಂದು ಸಣ್ಣ ವಿಶ್ರಾಂತಿಯನ್ನು ಬೇಡುತ್ತಿವೆ. 20 ನಿಮಿಷಗಳ ಕಾಲ ಕಣ್ಣುಮುಚ್ಚಿ ಮಲಗುವುದು ನಿಮಗೆ ಹೊಸ ಚೈತನ್ಯವನ್ನು ನೀಡುತ್ತದೆ. ಸ್ವಲ್ಪ ಸಮಯ ಎಲ್ಲವನ್ನೂ ಬದಿಗಿಟ್ಟು ವಿಶ್ರಾಂತಿ ಪಡೆಯುವಿರಾ?",
+          "ದಿನವಿಡೀ ಶ್ರಮಪಟ್ಟ ನಂತರ ವಿಶ್ರಾಂತಿ ಪಡೆಯುವುದು ನಿಮ್ಮ ಹಕ್ಕು. ಇಂದು ರಾತ್ರಿ ಯಾವುದೇ ಒತ್ತಡವಿಲ್ಲದೆ ಆರಾಮವಾಗಿರಿ. ನಿಮ್ಮ ಆರೋಗ್ಯವೇ ಮೊದಲ ಆದ್ಯತೆಯಾಗಿದೆ.",
+          "ನಿಮ್ಮ ದೇಹ ವಿಶ್ರಾಂತಿ ಕೇಳಿದಾಗ ಅದಕ್ಕೆ ಪೂರ್ಣ ಮನ್ನಣೆ ನೀಡಿ. ಎಲ್ಲಾ ಕೆಲಸಗಳನ್ನು ನಿಲ್ಲಿಸಿ ಬೆಚ್ಚನೆಯ ಹಾಸಿಗೆಯ ಮೇಲೆ ವಿಶ್ರಾಂತಿ ಪಡೆಯಿರಿ. ನಿದ್ರೆ ಎಲ್ಲಕ್ಕಿಂತ ಮುಖ್ಯವಾಗಿದೆ.",
+          "ದೈನಂದಿನ ಕೆಲಸದ ಜವಾಬ್ದಾರಿಗಳು ಹೆಚ್ಚಿನ ಮಾನಸಿಕ ಶಕ್ತಿಯನ್ನು ಬೇಡುತ್ತವೆ. ಸ್ವಲ್ಪ ಸಮಯ ಎಲ್ಲಾ ಜವಾಬ್ದಾರಿಗಳನ್ನು ಬದಿಗಿಟ್ಟು ವಿಶ್ರಾಂತಿ ಪಡೆಯುವುದು ಅಗತ್ಯ. ಇಂದು ನೀವು ಮಾಡಿರುವ ಕೆಲಸಕ್ಕೆ ನೀವೇ ಅಭಿನಂದನೆ ಸಲ್ಲಿಸಿಕೊಳ್ಳಿ.",
+          "ರಾತ್ರಿ ಬೇಗ ಮಲಗಲು ಯೋಜಿಸಿ, ದೇಹಕ್ಕೆ ಸಾಕಷ್ಟು ನಿದ್ರೆ ಸಿಗಲಿ. ಇಂದಿನ ದಿನವನ್ನು ಯಶಸ್ವಿಯಾಗಿ ಮುಗಿಸಿದ್ದೀರಿ, ನಾಳೆ ಹೊಸ ಉತ್ಸಾಹದಿಂದ ಮುನ್ನಡೆಯಬಹುದು. ಈಗ ಶುಭ ನಿದ್ರೆ ಪಡೆಯಿರಿ."
+        ]
+      },
+      "moderate": {
+        "en": [
+          "It sounds like you're running on empty. Pushing through exhaustion only deepens burnout.",
+          "Sleep deprivation alters brain chemistry and amplifies worry. What is preventing you from getting regular sleep?",
+          "Check out our Sleep Hygiene guide in Resources for evidence-based student sleep habits.",
+          "Can you cancel or reschedule non-essential obligations for the next 24 hours to recharge?",
+          "Your brain cannot process new lecture material effectively when you are this depleted.",
+          "Try drinking a tall glass of water and resting in a darkened room for an hour.",
+          "You've been holding it together for a long time. It's okay to put down the armor and rest.",
+          "Mental fatigue is just as real as physical fatigue. Protect your sleep schedule tonight."
+        ],
+        "hi": [
+          "ऐसा लग रहा है कि आपकी ऊर्जा पूरी तरह खत्म हो चुकी है। जबरदस्ती काम करते रहने से हालत और बिगड़ सकती है।",
+          "नींद की कमी चिंता और तनाव को कई गुना बढ़ा देती है। क्या चीज़ आपको सोने नहीं दे रही?",
+          "रिसोर्सेस में हमारी 'नींद की आदतें' गाइड पढ़ें, इससे छात्रों को गहरी नींद में मदद मिलती है।",
+          "क्या अगले 24 घंटों के लिए कुछ गैर-जरूरी काम टाले जा सकते हैं ताकि आप तरोताजा हो सकें?",
+          "जब शरीर इतना थक चुका हो तो पढ़ाई भी ठीक से समझ नहीं आती।",
+          "एक गिलास पानी पिएं और थोड़ी देर किसी शांत कमरे में लेट जाएं।",
+          "मानसिक थकान भी शारीरिक थकान जितनी ही वास्तविक होती है। आज रात अच्छी नींद लें।",
+          "लगातार स्क्रीन देखने से बचें और आंखों को आराम दें।"
+        ],
+        "kn": [
+          "ನಿಮ್ಮ ಶಕ್ತಿ ಸಂಪೂರ್ಣವಾಗಿ ಬರಿದಾಗಿದೆ ಎಂದು ತೋರುತ್ತದೆ. ಸುಸ್ತಾಗಿದ್ದಾಗಲೂ ಕೆಲಸ ಮುಂದುವರಿಸಿದರೆ ಆಯಾಸ ಹೆಚ್ಚುತ್ತದೆ.",
+          "ನಿದ್ರಾಹೀನತೆಯು ಆತಂಕವನ್ನು ಇಮ್ಮಡಿಗೊಳಿಸುತ್ತದೆ. ನಿಮ್ಮ ನಿದ್ದೆಗೆ ಅಡ್ಡಿಯಾಗುತ್ತಿರುವ ವಿಷಯ ಯಾವುದು?",
+          "ನಮ್ಮ ಸಂಪನ್ಮೂಲಗಳ ಪುಟದಲ್ಲಿ ಉತ್ತಮ ನಿದ್ರೆಯ ಅಭ್ಯಾಸಗಳ ಕುರಿತಾದ ಸಲಹೆಗಳನ್ನು ನೋಡಿ.",
+          "ಮುಂದಿನ 24 ಗಂಟೆಗಳ ಕಾಲ ಅಷ್ಟೇನೂ ಮುಖ್ಯವಲ್ಲದ ಕೆಲಸಗಳನ್ನು ಮುಂದೂಡಿ ವಿಶ್ರಾಂತಿ ಪಡೆಯಲು ಸಾಧ್ಯವೇ?",
+          "ದೇಹ ದಣಿದಿರುವಾಗ ಹೊಸ ವಿಷಯಗಳನ್ನು ಕಲಿಯುವುದು ಮೆದುಳಿಗೆ ಕಷ್ಟವಾಗುತ್ತದೆ.",
+          "ಒಂದು ಲೋಟ ನೀರು ಕುಡಿದು ಸ್ವಲ್ಪ ಸಮಯ ಕತ್ತಲೆಯ ಕೋಣೆಯಲ್ಲಿ ಮಲಗಿ ವಿಶ್ರಮಿಸಿ.",
+          "ಮಾನಸಿಕ ಆಯಾಸವೂ ದೈಹಿಕ ಆಯಾಸದಷ್ಟೇ ತೀವ್ರವಾಗಿರುತ್ತದೆ. ಇಂದು ರಾತ್ರಿ ಚೆನ್ನಾಗಿ ನಿದ್ರೆ ಮಾಡಿ.",
+          "ಮೊಬೈಲ್ ಮತ್ತು ಲ್ಯಾಪ್‌ಟಾಪ್ ಪರದೆಯಿಂದ ಕೊಂಚ ದೂರವಿದ್ದು ವಿಶ್ರಾಂತಿ ಪಡೆಯಿರಿ."
+        ]
+      },
+      "severe": {
+        "en": [
+          "Severe chronic exhaustion can be a symptom of clinical depression or physical illness. Please prioritize seeing a doctor.",
+          "If getting out of bed or doing basic tasks feels impossible, your body is in shutdown mode.",
+          "You need real medical and psychological support when exhaustion becomes this debilitating.",
+          "Please inform a trusted friend, family member, or dorm warden that you are struggling with severe exhaustion.",
+          "Consider consulting your campus health center today for a basic physical and wellness checkup.",
+          "You cannot study or function when your battery is at 0%. Please treat this as a health priority.",
+          "Deep exhaustion is a clear sign that you are operating past your limits. Please take a complete rest day if possible.",
+          "Exhaustion makes every problem feel ten times larger. Rest before making any major decisions."
+        ],
+        "hi": [
+          "लगातार अत्यधिक थकान डिप्रेशन या शारीरिक कमजोरी का लक्षण हो सकती है। डॉक्टर से जांच कराना जरूरी है।",
+          "अगर बिस्तर से उठना या रोजमर्रा के काम करना भी पहाड़ जैसा लग रहा है, तो शरीर पूरी तरह थक चुका है।",
+          "जब थकान इतनी बढ़ जाए तो चिकित्सीय और मानसिक सहायता लेना सबसे सही कदम है।",
+          "अपने कॉलेज के स्वास्थ्य केंद्र में जाकर डॉक्टर को अपनी हालत जरूर बताएं।",
+          "जीरो परसेंट बैटरी पर काम करना संभव नहीं है। इसे सेहत की प्राथमिकता मानिए।",
+          "गहरी थकान संकेत है कि आप अपनी सीमा से अधिक काम कर रहे हैं। संभव हो तो एक दिन की छुट्टी लें।",
+          "थकान में हर समस्या बहुत बड़ी लगती है। कोई भी बड़ा फैसला लेने से पहले आराम करें।",
+          "अपने स्वास्थ्य और नींद को पहली प्राथमिकता दीजिए।"
+        ],
+        "kn": [
+          "ತೀವ್ರವಾದ ದೀರ್ಘಕಾಲದ ಆಯಾಸವು ಖಿನ್ನತೆ ಅಥವಾ ದೈಹಿಕ ಅನಾರೋಗ್ಯದ ಲಕ್ಷಣವಾಗಿರಬಹುದು. ದಯವಿಟ್ಟು ವೈದ್ಯರನ್ನು ಸಂಪರ್ಕಿಸಿ.",
+          "ಹಾಸಿಗೆಯಿಂದ ಏಳಲು ಅಥವಾ ದೈನಂದಿನ ಕೆಲಸಗಳನ್ನು ಮಾಡಲು ಸಾಧ್ಯವಾಗುತ್ತಿಲ್ಲವೆಂದರೆ ದೇಹವು ಸಂಪೂರ್ಣ ದಣಿದಿದೆ ಎಂದರ್ಥ.",
+          "ಇಂತಹ ಪರಿಸ್ಥಿತಿಯಲ್ಲಿ ವೈದ್ಯಕೀಯ ಮತ್ತು ಮಾನಸಿಕ ತಜ್ಞರ ಸಲಹೆ ಅತ್ಯಗತ್ಯ.",
+          "ನಿಮ್ಮ ಕಾಲೇಜಿನ ಹೆಲ್ತ್ ಸೆಂಟರ್‌ಗೆ ಭೇಟಿ ನೀಡಿ ಆರೋಗ್ಯ ತಪಾಸಣೆ ಮಾಡಿಸಿಕೊಳ್ಳಿ.",
+          "ದೇಹದಲ್ಲಿ ಶಕ್ತಿಯೇ ಇಲ್ಲದಿರುವಾಗ ಓದಲು ಸಾಧ್ಯವಿಲ್ಲ. ಆರೋಗ್ಯಕ್ಕೆ ಮೊದಲ ಆದ್ಯತೆ ನೀಡಿ.",
+          "ತೀವ್ರ ಆಯಾಸವು ನೀವು ನಿಮ್ಮ ಮಿತಿಯನ್ನು ಮೀರಿ ಶ್ರಮಿಸುತ್ತಿದ್ದೀರಿ ಎಂಬುದನ್ನು ತೋರಿಸುತ್ತದೆ. ಸಾಧ್ಯವಾದರೆ ಒಂದು ದಿನ ರಜೆ ತೆಗೆದುಕೊಳ್ಳಿ.",
+          "ಆಯಾಸವಿದ್ದಾಗ ಸಣ್ಣ ಸಮಸ್ಯೆಯೂ ದೊಡ್ಡದಾಗಿ ಕಾಣುತ್ತದೆ. ವಿಶ್ರಾಂತಿಯ ನಂತರ ಯೋಚಿಸಿ.",
+          "ನಿಮ್ಮ ಆರೋಗ್ಯ ಮತ್ತು ನಿದ್ರೆಗೆ ಮೊದಲ ಆದ್ಯತೆ ನೀಡಿ."
+        ]
+      }
+    },
+    "happy/calm": {
+      "low": {
+        "en": [
+          "It is lovely to hear that you are feeling a sense of calm and contentment today!",
+          "Peaceful moments are precious. What has contributed to your positive space today?",
+          "Enjoy this gentle energy. Soak it in and let it nourish you for the days ahead.",
+          "Would you like to log this positive mood in your tracker so you can celebrate it later?",
+          "Feeling grounded is wonderful. Celebrate the small wins that brought you here.",
+          "Thank you for sharing your positive vibe with me today!",
+          "Keep doing whatever is serving your peace right now.",
+          "It's wonderful that you are experiencing a moment of calm. Savor this peaceful feeling."
+        ],
+        "hi": [
+          "यह जानकर बहुत अच्छा लगा कि आज आप शांत और सकारात्मक महसूस कर रहे हैं!",
+          "मन की शांति बहुत अनमोल होती है। आज आपको किस बात से इतनी खुशी मिली?",
+          "इस सुखद अहसास का आनंद लीजिए और इसे अपने भीतर संजोकर रखिए।",
+          "क्या आप अपने मूड ट्रैकर में इस अच्छे पल को दर्ज करना चाहेंगे?",
+          "अपनी छोटी-छोटी खुशियों और सफलताओं का जश्न मनाइए।",
+          "मुझसे अपनी यह सकारात्मक ऊर्जा साझा करने के लिए धन्यवाद!",
+          "यह बहुत अच्छी बात है कि आप शांति महसूस कर रहे हैं। इस पल का आनंद लें।",
+          "मन की यह शांति आपको आने वाले दिनों के लिए नई ऊर्जा देगी।"
+        ],
+        "kn": [
+          "ಇಂದು ನೀವು ಪ್ರಶಾಂತವಾಗಿ ಮತ್ತು ಸಂತೋಷವಾಗಿರುವುದು ಕೇಳಿ ನನಗೆ ತುಂಬಾ ಸಂತೋಷವಾಯಿತು!",
+          "ಮನಸ್ಸಿನ ಶಾಂತಿ ಅತ್ಯಂತ ಅಮೂಲ್ಯ. ಇಂದು ನಿಮಗೆ ಇಂತಹ ನೆಮ್ಮದಿ ನೀಡಿದ ವಿಷಯ ಯಾವುದು?",
+          "ಈ ಸಕಾರಾತ್ಮಕ ಕ್ಷಣವನ್ನು ಆನಂದಿಸಿ ಮತ್ತು ನೆನಪಿನಲ್ಲಿಡಿ.",
+          "ನಿಮ್ಮ ಮೂಡ್ ಟ್ರ್ಯಾಕರ್‌ನಲ್ಲಿ ಈ ಸಂತಸದ ಕ್ಷಣವನ್ನು ದಾಖಲಿಸಲು ನೀವು ಬಯಸುತ್ತೀರಾ?",
+          "ನಿಮ್ಮ ಸಣ್ಣ ಸಣ್ಣ ಸಾಧನೆಗಳನ್ನು ಸಂಭ್ರಮಿಸಿ.",
+          "ನನ್ನೊಂದಿಗೆ ಈ ಸಕಾರಾತ್ಮಕ ಭಾವನೆಯನ್ನು ಹಂಚಿಕೊಂಡಿದ್ದಕ್ಕೆ ಧನ್ಯವಾದಗಳು!",
+          "ನೀವು ಶಾಂತವಾಗಿದ್ದೀರಿ ಎಂದು ತಿಳಿದು ಸಂತೋಷವಾಯಿತು. ಈ ಕ್ಷಣವನ್ನು ಆನಂದಿಸಿ.",
+          "ಈ ನೆಮ್ಮದಿಯು ಮುಂಬರುವ ಕೆಲಸಗಳಿಗೆ ಹೊಸ ಚೈತನ್ಯವನ್ನು ನೀಡುತ್ತದೆ."
+        ]
+      },
+      "moderate": {
+        "en": [
+          "I'm so glad you're experiencing a great flow of joy and balance today! How does it feel in your body?",
+          "Holding onto calm during a busy semester is a real superpower. What habits helped you get here?",
+          "You're in a great mindset to tackle something creative or connect with someone you appreciate.",
+          "Cherish this good mood, and consider logging a journal entry to capture what worked well.",
+          "Your positive outlook is uplifting. Keep prioritizing the things that keep your soul light.",
+          "May this calm clarity stay with you through your classes and conversations today!",
+          "Holding onto moments of gratitude and balance helps build inner resilience for busy weeks.",
+          "What is one positive thing that brought a smile to your face today?"
+        ],
+        "hi": [
+          "मुझे बहुत खुशी है कि आज आप इतना संतुलित और प्रसन्न महसूस कर रहे हैं! यह एक बेहतरीन अनुभव है।",
+          "व्यस्त सेमेस्टर में भी शांति बनाए रखना बहुत बड़ी बात है। किन अच्छी आदतों से यह संभव हुआ?",
+          "इस सकारात्मक मनोदशा में किसी रचनात्मक काम में हाथ आजमाना या दोस्तों से मिलना बहुत बढ़िया रहेगा।",
+          "इस पल को अपने जर्नल में जरूर लिखें ताकि भविष्य में मुश्किल समय में यह प्रेरणा दे सके।",
+          "यह खुशी और शांति आपके पूरे दिन में बनी रहे!",
+          "सकारात्मकता और संतुलन का यह भाव कठिन समय में भी आपका संबल बनता है।",
+          "आज ऐसी कौन सी बात हुई जिसने आपके चेहरे पर मुस्कान ला दी?",
+          "इस खुशी को अपने दोस्तों के साथ साझा करें।"
+        ],
+        "kn": [
+          "ಇಂದು ನೀವು ಇಷ್ಟೊಂದು ಸಮತೋಲಿತ ಮತ್ತು ಸಂತಸದ ಮನಸ್ಥಿತಿಯಲ್ಲಿರುವುದು ನನಗೆ ಸಂತಸ ತಂದಿದೆ!",
+          "ಕಾಲೇಜಿನ ತರಗತಿಗಳ ನಡುವೆಯೂ ಮನಸ್ಸನ್ನು ಶಾಂತವಾಗಿಡುವುದು ದೊಡ್ಡ ಕೌಶಲ್ಯ. ಇದಕ್ಕೆ ಯಾವ ಅಭ್ಯಾಸ ನೆರವಾಯಿತು?",
+          "ಈ ಸುಂದರ ಕ್ಷಣವನ್ನು ನಿಮ್ಮ ಜರ್ನಲ್‌ನಲ್ಲಿ ದಾಖಲಿಸಿಡಿ, ಇದು ಮುಂದಿನ ದಿನಗಳಲ್ಲಿ ನೆರವಾಗುತ್ತದೆ.",
+          "ಈ ಪ್ರಶಾಂತತೆ ಮತ್ತು ಸಂತೋಷವು ನಿಮ್ಮ ಇಡೀ ದಿನದುದ್ದಕ್ಕೂ ಮುಂದುವರಿಯಲಿ!",
+          "ಕೃತಜ್ಞತೆ ಮತ್ತು ಸಮತೋಲನದ ಕ್ಷಣಗಳು ಕಷ್ಟದ ದಿನಗಳನ್ನು ಎದುರಿಸಲು ಶಕ್ತಿ ನೀಡುತ್ತವೆ.",
+          "ಇಂದು ನಿಮ್ಮ ಮುಖದಲ್ಲಿ ನಗು ತಂದ ಯಾವುದಾದರೂ ಒಂದು ವಿಷಯವನ್ನು ಹಂಚಿಕೊಳ್ಳಿ.",
+          "ಈ ಸಂತೋಷವನ್ನು ಸ್ನೇಹಿತರೊಂದಿಗೆ ಹಂಚಿಕೊಳ್ಳಿ.",
+          "ಮನಸ್ಸು ಪ್ರಶಾಂತವಾಗಿದ್ದಾಗ ಹೊಸ ಗುರಿಗಳನ್ನು ರೂಪಿಸಿಕೊಳ್ಳಲು ಅನುಕೂಲವಾಗುತ್ತದೆ."
+        ]
+      },
+      "severe": {
+        "en": [
+          "You are radiating wonderful energy and strength today! Remember this feeling whenever times get tough.",
+          "It is fantastic to see you thriving. Take pride in your resilience and emotional growth.",
+          "Share a little bit of your sunshine with someone else on campus today if you feel like it!",
+          "Celebrate yourself today — you've navigated challenges to reach this bright space.",
+          "I am cheering for you! Keep taking care of yourself just as you have been.",
+          "Feeling this grounded and joyful is a gift. Remember this feeling whenever things feel challenging.",
+          "Take a deep breath and let this feeling of well-being nourish your entire body.",
+          "Celebrate how far you have come and the peace you have cultivated today."
+        ],
+        "hi": [
+          "आज आप अद्भुत ऊर्जा और आत्मविश्वास से भरे हुए हैं! जब भी कभी मुश्किल समय आए, इस शक्ति को याद रखिएगा।",
+          "आपको इस तरह खुश और मजबूत देखकर बहुत गर्व होता है। अपनी इस आंतरिक शक्ति पर नाज कीजिए।",
+          "अगर मन हो तो कैंपस में अपने किसी दोस्त के साथ भी यह खुशी साझा कीजिए।",
+          "आपने कई चुनौतियों को पार करके यह मुकाम हासिल किया है। खुद को बधाई दीजिए!",
+          "मैं हमेशा आपके साथ हूँ, ऐसे ही अपना ख्याल रखते रहिए!",
+          "इतनी सकारात्मकता और शांति महसूस होना बहुत खूबसूरत है। इसे अपने दिल में संजोकर रखें।",
+          "एक गहरी सांस लें और इस खुशी को पूरे मन से महसूस करें।",
+          "अपनी प्रगति की सराहना करें और इस आनंद का उत्सव मनाएं।"
+        ],
+        "kn": [
+          "ಇಂದು ನಿಮ್ಮಲ್ಲಿ ಅದ್ಭುತವಾದ ಚೈತನ್ಯ ಮತ್ತು ಆತ್ಮವಿಶ್ವಾಸ ಕಾಣಿಸುತ್ತಿದೆ! ಕಷ್ಟದ ಸಮಯ ಬಂದಾಗ ಈ ಕ್ಷಣವನ್ನು ನೆನಪಿಸಿಕೊಳ್ಳಿ.",
+          "ನೀವು ಇಷ್ಟು ಸಂತೋಷವಾಗಿರುವುದನ್ನು ಕಂಡು ಹೆಮ್ಮೆಯಾಗುತ್ತಿದೆ. ನಿಮ್ಮ ಆತ್ಮಬಲವನ್ನು ಕೊಂಡಾಡಿ.",
+          "ಕ್ಯಾಂಪಸ್‌ನಲ್ಲಿ ನಿಮ್ಮ ಸ್ನೇಹಿತರೊಂದಿಗೂ ಈ ಸಂತೋಷವನ್ನು ಹಂಚಿಕೊಳ್ಳಿ.",
+          "ಅನೇಕ ಸವಾಲುಗಳನ್ನು ಎದುರಿಸಿ ನೀವು ಈ ಹಂತಕ್ಕೆ ತಲುಪಿದ್ದೀರಿ. ನಿಮ್ಮನ್ನು ನೀವು ಪ್ರೀತಿಸಿ!",
+          "ನಾನು ಸದಾ ನಿಮ್ಮ ಬೆಂಬಲಕ್ಕಿದ್ದೇನೆ, ನಿಮ್ಮ ಆರೈಕೆಯನ್ನು ಹೀಗೆಯೇ ಮುಂದುವರಿಸಿ!",
+          "ಇಂತಹ ನೆಮ್ಮದಿ ಮತ್ತು ಸಂತೋಷ ಅನುಭವಿಸುವುದು ನಿಜಕ್ಕೂ ಅದ್ಭುತ. ಇದನ್ನು ಸದಾ ನೆನಪಿನಲ್ಲಿಡಿ.",
+          "ದೀರ್ಘವಾಗಿ ಉಸಿರಾಡಿ ಮತ್ತು ಈ ಸಕಾರಾತ್ಮಕ ಭಾವನೆಯನ್ನು ಆನಂದಿಸಿ.",
+          "ನಿಮ್ಮ ಸಾಧನೆಯನ್ನು ಮೆಚ್ಚಿಕೊಳ್ಳಿ ಮತ್ತು ಈ ಕ್ಷಣವನ್ನು ಸಂಭ್ರಮಿಸಿ."
+        ]
+      }
+    }
+  }
+}

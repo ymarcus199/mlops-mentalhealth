@@ -1,0 +1,15 @@
+{
+  "base_model": "google/muril-base-cased",
+  "classifier_name": "MLPClassifier",
+  "max_length": 128,
+  "id2label": {
+    "0": "low",
+    "1": "moderate",
+    "2": "severe"
+  },
+  "label2id": {
+    "low": 0,
+    "moderate": 1,
+    "severe": 2
+  }
+}

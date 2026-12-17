@@ -1,0 +1,63 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+*.egg
+
+# Environment
+.env
+.env.*
+!.env.example
+.venv/
+.venv*/
+venv/
+
+# Reproducibility temp runs & MLflow local store
+backend/models/repro_run*/
+backend/models/mlflow_run*/
+mlruns/
+mlflow.db
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# ML Models
+backend/ml/models/*.joblib
+backend/ml/models/*.pkl
+backend/ml/models/*.pt
+*.pt
+!backend/ml/models/metrics.json
+!backend/ml/models/comparison_table.md
+!backend/ml/models/comparison.png
+!backend/ml/models/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
+frontend/dist/
+
+# Coverage
+htmlcov/
+.coverage
+coverage.xml
+
+# Scratch & Temporary
+scratch/
+*.zip
+scripts/.server_pids.json
+

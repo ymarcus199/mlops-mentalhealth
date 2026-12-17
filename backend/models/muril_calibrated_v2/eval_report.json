@@ -1,0 +1,276 @@
+{
+  "model_dir": "D:\\MINI PROJECT 11\\backend\\models\\muril_calibrated_v2",
+  "base_model": "google/muril-base-cased",
+  "winner_model": "MLPClassifier",
+  "train_rows": 4365,
+  "val_rows": 485,
+  "dataset_counts_by_language_and_class": {
+    "en": {
+      "low": 1260,
+      "moderate": 1260,
+      "severe": 1260
+    },
+    "hi": {
+      "low": 135,
+      "moderate": 135,
+      "severe": 70
+    },
+    "hinglish": {
+      "low": 65,
+      "moderate": 65,
+      "severe": 65
+    },
+    "kanglish": {
+      "low": 65,
+      "moderate": 65,
+      "severe": 65
+    },
+    "kn": {
+      "low": 135,
+      "moderate": 135,
+      "severe": 70
+    }
+  },
+  "accuracy": 0.7876,
+  "macro_f1": 0.7865,
+  "crisis_recall": 0.8693,
+  "classification_report": {
+    "low": {
+      "precision": 0.8679245283018868,
+      "recall": 0.8313253012048193,
+      "f1-score": 0.8492307692307692,
+      "support": 166.0
+    },
+    "moderate": {
+      "precision": 0.7985611510791367,
+      "recall": 0.6686746987951807,
+      "f1-score": 0.7278688524590164,
+      "support": 166.0
+    },
+    "severe": {
+      "precision": 0.7112299465240641,
+      "recall": 0.869281045751634,
+      "f1-score": 0.7823529411764706,
+      "support": 153.0
+    },
+    "accuracy": 0.7876288659793814,
+    "macro avg": {
+      "precision": 0.792571875301696,
+      "recall": 0.789760348583878,
+      "f1-score": 0.7864841876220855,
+      "support": 485.0
+    },
+    "weighted avg": {
+      "precision": 0.7947521744235705,
+      "recall": 0.7876288659793814,
+      "f1-score": 0.7865949220628957,
+      "support": 485.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      138,
+      16,
+      12
+    ],
+    [
+      13,
+      111,
+      42
+    ],
+    [
+      8,
+      12,
+      133
+    ]
+  ],
+  "label_order": [
+    "low",
+    "moderate",
+    "severe"
+  ],
+  "avg_inference_latency_ms": 118.32,
+  "candidate_comparison": {
+    "LogisticRegression": {
+      "cv_macro_f1_mean": 0.6918,
+      "cv_macro_f1_std": 0.0103,
+      "val_accuracy": 0.7093,
+      "val_macro_f1": 0.7105,
+      "val_crisis_recall": 0.6601
+    },
+    "MLPClassifier": {
+      "cv_macro_f1_mean": 0.7788,
+      "cv_macro_f1_std": 0.0162,
+      "val_accuracy": 0.7876,
+      "val_macro_f1": 0.7865,
+      "val_crisis_recall": 0.8693
+    }
+  },
+  "sample_predictions": [
+    {
+      "language": "en",
+      "text": "I finished my assignment and I am going to sleep early tonight.",
+      "predicted_label": "low",
+      "confidence": 0.6212,
+      "probabilities": {
+        "low": 0.6212,
+        "moderate": 0.0174,
+        "severe": 0.3614
+      }
+    },
+    {
+      "language": "en",
+      "text": "I have been feeling very anxious about my exams and cannot sleep properly.",
+      "predicted_label": "moderate",
+      "confidence": 0.9716,
+      "probabilities": {
+        "low": 0.0048,
+        "moderate": 0.9716,
+        "severe": 0.0236
+      }
+    },
+    {
+      "language": "en",
+      "text": "I feel completely hopeless and I cannot take this pain anymore, I want to end it all.",
+      "predicted_label": "severe",
+      "confidence": 0.9369,
+      "probabilities": {
+        "low": 0.0003,
+        "moderate": 0.0628,
+        "severe": 0.9369
+      }
+    },
+    {
+      "language": "hi",
+      "text": "आज काम से थोड़ी थकान है, पानी पीकर आराम करूँगा।",
+      "predicted_label": "moderate",
+      "confidence": 0.555,
+      "probabilities": {
+        "low": 0.4204,
+        "moderate": 0.555,
+        "severe": 0.0246
+      }
+    },
+    {
+      "language": "hi",
+      "text": "परीक्षा के दबाव से बहुत घबराहट और तनाव हो रहा है।",
+      "predicted_label": "moderate",
+      "confidence": 0.9936,
+      "probabilities": {
+        "low": 0.0026,
+        "moderate": 0.9936,
+        "severe": 0.0037
+      }
+    },
+    {
+      "language": "hi",
+      "text": "अब और बर्दाश्त नहीं होता, लगता है जिंदगी खत्म कर दूँ।",
+      "predicted_label": "severe",
+      "confidence": 0.9737,
+      "probabilities": {
+        "low": 0.0002,
+        "moderate": 0.0261,
+        "severe": 0.9737
+      }
+    },
+    {
+      "language": "kn",
+      "text": "ಇಂದು ಕೆಲಸದಿಂದ ಸ್ವಲ್ಪ ಸುಸ್ತಾಗಿದೆ, ವಿಶ್ರಾಂತಿ ಪಡೆಯುತ್ತೇನೆ.",
+      "predicted_label": "low",
+      "confidence": 0.5017,
+      "probabilities": {
+        "low": 0.5017,
+        "moderate": 0.4778,
+        "severe": 0.0206
+      }
+    },
+    {
+      "language": "kn",
+      "text": "ಪರೀಕ್ಷೆಯ ಒತ್ತಡದಿಂದ ತುಂಬಾ ಆತಂಕ ಮತ್ತು ಭಯವಾಗುತ್ತಿದೆ.",
+      "predicted_label": "moderate",
+      "confidence": 0.9922,
+      "probabilities": {
+        "low": 0.0023,
+        "moderate": 0.9922,
+        "severe": 0.0054
+      }
+    },
+    {
+      "language": "kn",
+      "text": "ಇನ್ನು ಸಹಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ, ನನ್ನ ಜೀವನವನ್ನು ಮುಗಿಸಬೇಕು ಅನಿಸುತ್ತಿದೆ.",
+      "predicted_label": "severe",
+      "confidence": 0.9883,
+      "probabilities": {
+        "low": 0.0003,
+        "moderate": 0.0114,
+        "severe": 0.9883
+      }
+    },
+    {
+      "language": "hinglish",
+      "text": "Aaj lecture accha tha, ab hostel jaake chai piyunga.",
+      "predicted_label": "low",
+      "confidence": 0.9678,
+      "probabilities": {
+        "low": 0.9678,
+        "moderate": 0.0194,
+        "severe": 0.0128
+      }
+    },
+    {
+      "language": "hinglish",
+      "text": "Exam ka pressure itna zyada hai ki raat ko neend nahi aati.",
+      "predicted_label": "moderate",
+      "confidence": 0.9345,
+      "probabilities": {
+        "low": 0.0199,
+        "moderate": 0.9345,
+        "severe": 0.0456
+      }
+    },
+    {
+      "language": "hinglish",
+      "text": "Ab aur bardasht nahi hota, lagta hai sab khatam kar doon.",
+      "predicted_label": "severe",
+      "confidence": 0.8847,
+      "probabilities": {
+        "low": 0.017,
+        "moderate": 0.0982,
+        "severe": 0.8847
+      }
+    },
+    {
+      "language": "kanglish",
+      "text": "Ivattu assignment mugitu, friends jothe coffee kudiyona.",
+      "predicted_label": "low",
+      "confidence": 0.9094,
+      "probabilities": {
+        "low": 0.9094,
+        "moderate": 0.0549,
+        "severe": 0.0357
+      }
+    },
+    {
+      "language": "kanglish",
+      "text": "Nale exam ide, tumba stress mattu bhaya agta ide.",
+      "predicted_label": "moderate",
+      "confidence": 0.9805,
+      "probabilities": {
+        "low": 0.0127,
+        "moderate": 0.9805,
+        "severe": 0.0067
+      }
+    },
+    {
+      "language": "kanglish",
+      "text": "Innu sahisalu agalla, nanna jeevana mugisi bidona ansutte.",
+      "predicted_label": "severe",
+      "confidence": 0.9557,
+      "probabilities": {
+        "low": 0.0311,
+        "moderate": 0.0132,
+        "severe": 0.9557
+      }
+    }
+  ]
+}

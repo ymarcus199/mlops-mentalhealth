@@ -1,0 +1,99 @@
+{
+  "type": "phq9",
+  "title": "PHQ-9 (Patient Health Questionnaire)",
+  "description": "Over the last 2 weeks, how often have you been bothered by any of the following problems?",
+  "needs_native_review": false,
+  "questions": [
+    {
+      "index": 1,
+      "text": "Little interest or pleasure in doing things",
+      "options": [
+        {"text": "Not at all", "score": 0},
+        {"text": "Several days", "score": 1},
+        {"text": "More than half the days", "score": 2},
+        {"text": "Nearly every day", "score": 3}
+      ]
+    },
+    {
+      "index": 2,
+      "text": "Feeling down, depressed, or hopeless",
+      "options": [
+        {"text": "Not at all", "score": 0},
+        {"text": "Several days", "score": 1},
+        {"text": "More than half the days", "score": 2},
+        {"text": "Nearly every day", "score": 3}
+      ]
+    },
+    {
+      "index": 3,
+      "text": "Trouble falling or staying asleep, or sleeping too much",
+      "options": [
+        {"text": "Not at all", "score": 0},
+        {"text": "Several days", "score": 1},
+        {"text": "More than half the days", "score": 2},
+        {"text": "Nearly every day", "score": 3}
+      ]
+    },
+    {
+      "index": 4,
+      "text": "Feeling tired or having little energy",
+      "options": [
+        {"text": "Not at all", "score": 0},
+        {"text": "Several days", "score": 1},
+        {"text": "More than half the days", "score": 2},
+        {"text": "Nearly every day", "score": 3}
+      ]
+    },
+    {
+      "index": 5,
+      "text": "Poor appetite or overeating",
+      "options": [
+        {"text": "Not at all", "score": 0},
+        {"text": "Several days", "score": 1},
+        {"text": "More than half the days", "score": 2},
+        {"text": "Nearly every day", "score": 3}
+      ]
+    },
+    {
+      "index": 6,
+      "text": "Feeling bad about yourself — or that you are a failure or have let yourself or your family down",
+      "options": [
+        {"text": "Not at all", "score": 0},
+        {"text": "Several days", "score": 1},
+        {"text": "More than half the days", "score": 2},
+        {"text": "Nearly every day", "score": 3}
+      ]
+    },
+    {
+      "index": 7,
+      "text": "Trouble concentrating on things, such as reading or studying",
+      "options": [
+        {"text": "Not at all", "score": 0},
+        {"text": "Several days", "score": 1},
+        {"text": "More than half the days", "score": 2},
+        {"text": "Nearly every day", "score": 3}
+      ]
+    },
+    {
+      "index": 8,
+      "text": "Moving or speaking so slowly that other people could have noticed, or the opposite — being so fidgety or restless that you have been moving around a lot more than usual",
+      "options": [
+        {"text": "Not at all", "score": 0},
+        {"text": "Several days", "score": 1},
+        {"text": "More than half the days", "score": 2},
+        {"text": "Nearly every day", "score": 3}
+      ]
+    },
+    {
+      "index": 9,
+      "text": "Thoughts that you would be better off dead, or of hurting yourself in some way",
+      "options": [
+        {"text": "Not at all", "score": 0},
+        {"text": "Several days", "score": 1},
+        {"text": "More than half the days", "score": 2},
+        {"text": "Nearly every day", "score": 3}
+      ]
+    }
+  ]
+}
+

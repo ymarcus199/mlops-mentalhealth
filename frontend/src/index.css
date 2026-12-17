@@ -1,0 +1,65 @@
+@import "@fontsource/noto-sans/400.css";
+@import "@fontsource/noto-sans/500.css";
+@import "@fontsource/noto-sans/600.css";
+@import "@fontsource/noto-sans/700.css";
+@import "@fontsource/noto-sans-devanagari/400.css";
+@import "@fontsource/noto-sans-devanagari/600.css";
+@import "@fontsource/noto-sans-kannada/400.css";
+@import "@fontsource/noto-sans-kannada/600.css";
+@import "leaflet/dist/leaflet.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    -webkit-tap-highlight-color: transparent;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
+  body {
+    @apply bg-slate-50 text-slate-800 antialiased min-h-screen selection:bg-brand-100 selection:text-brand-900;
+    font-family: 'Noto Sans', 'Noto Sans Devanagari', 'Noto Sans Kannada', system-ui, -apple-system, sans-serif;
+  }
+
+  /* Accessible focus indicators */
+  :focus-visible {
+    @apply outline-none ring-2 ring-brand-500 ring-offset-2 ring-offset-white;
+  }
+}
+
+/* Minimum 44px tap targets for mobile touch accessibility */
+.touch-target {
+  min-height: 44px;
+  min-width: 44px;
+}
+
+/* Smooth breathing animation keyframes */
+@keyframes breatheIn {
+  0% { transform: scale(1); opacity: 0.7; }
+  100% { transform: scale(1.6); opacity: 1; }
+}
+
+@keyframes breatheHold {
+  0% { transform: scale(1.6); opacity: 1; }
+  100% { transform: scale(1.6); opacity: 0.95; }
+}
+
+@keyframes breatheOut {
+  0% { transform: scale(1.6); opacity: 1; }
+  100% { transform: scale(1); opacity: 0.7; }
+}
+
+.animate-breathe-in {
+  animation: breatheIn 4s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+
+.animate-breathe-hold {
+  animation: breatheHold 4s ease-in-out forwards;
+}
+
+.animate-breathe-out {
+  animation: breatheOut 4s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+

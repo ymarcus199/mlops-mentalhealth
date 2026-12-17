@@ -1,0 +1,202 @@
+[
+  {
+    "id": "box-breathing",
+    "category": "breathing",
+    "title": "Box Breathing (4x4)",
+    "body": "A powerful relaxation technique used by athletes and students to calm the autonomic nervous system quickly during moments of acute stress or panic.",
+    "steps": [
+      "Inhale slowly through your nose for a count of 4.",
+      "Hold your breath gently for a count of 4.",
+      "Exhale smoothly through your mouth for a count of 4.",
+      "Hold your lungs empty for a count of 4 before beginning the next breath.",
+      "Repeat the cycle 4 times."
+    ],
+    "url": null
+  },
+  {
+    "id": "breathing-478",
+    "category": "breathing",
+    "title": "4-7-8 Relaxing Breath",
+    "body": "Developed by Dr. Andrew Weil, this ancient yogic breathing pattern acts as a natural tranquilizer for the nervous system, helping with sleep and acute anxiety.",
+    "steps": [
+      "Empty your lungs completely through your mouth with a whoosh sound.",
+      "Close your mouth and inhale quietly through your nose for 4 seconds.",
+      "Hold your breath for a count of 7 seconds.",
+      "Exhale completely through your mouth with a whoosh sound for 8 seconds.",
+      "Repeat this cycle for 4 full breaths."
+    ],
+    "url": null
+  },
+  {
+    "id": "grounding-54321",
+    "category": "grounding",
+    "title": "5-4-3-2-1 Sensory Grounding",
+    "body": "An evidence-based method to bring your attention back to the present physical moment when racing thoughts or anxiety threaten to overwhelm you.",
+    "steps": [
+      "Acknowledge 5 things you can see around you right now.",
+      "Acknowledge 4 things you can physically touch or feel (your chair, clothing, pen).",
+      "Acknowledge 3 things you can hear (fan, distant traffic, quiet hum).",
+      "Acknowledge 2 things you can smell or enjoy the memory of smelling.",
+      "Acknowledge 1 thing you can taste or take one mindful sip of water."
+    ],
+    "url": null
+  },
+  {
+    "id": "pmr-relaxation",
+    "category": "relaxation",
+    "title": "Progressive Muscle Relaxation (PMR)",
+    "body": "PMR systematically tenses and releases specific muscle groups, teaching your body to recognize the difference between tension and true physical relaxation.",
+    "steps": [
+      "Find a quiet chair or lie flat on your bed in a comfortable posture.",
+      "Tense the muscles in your feet and toes tightly for 5 seconds.",
+      "Release the tension abruptly and notice the warm rush of relaxation for 15 seconds.",
+      "Work your way upwards: calves, thighs, abdomen, chest, shoulders, jaw, and forehead.",
+      "Take 3 deep, effortless breaths once your entire body is released."
+    ],
+    "url": null
+  },
+  {
+    "id": "sleep-hygiene",
+    "category": "sleep",
+    "title": "Healthy Sleep Habits for College Students",
+    "body": "Quality sleep is the biological foundation of emotional resilience, clear cognition, and memory consolidation needed for academic success.",
+    "steps": [
+      "Maintain consistent sleep and wake times, even on weekends and during exams.",
+      "Put phones, laptops, and bright screens away at least 30 minutes before bed.",
+      "Avoid caffeine (tea, coffee, energy drinks) after 4:00 PM.",
+      "Keep your bed exclusively for sleeping — avoid studying or eating on your mattress.",
+      "If you cannot sleep after 20 minutes, get up and do a quiet, screen-free activity until sleepy."
+    ],
+    "url": null
+  },
+  {
+    "id": "exam-stress-study",
+    "category": "study",
+    "title": "Exam Stress Management & Smart Study Planning",
+    "body": "Unmanaged academic stress often stems from vague, overwhelming study goals. Structured planning transforms anxiety into manageable action.",
+    "steps": [
+      "Break broad subjects down into 25-minute Pomodoro study blocks followed by 5-minute breaks.",
+      "Identify the top 3 most important topics to conquer each morning rather than ten.",
+      "Study actively with practice questions and flashcards rather than passive re-reading.",
+      "Schedule non-negotiable breaks for meals, hydration, and short walks.",
+      "Remind yourself that your worth as a human being is not measured by examination scores."
+    ],
+    "url": null
+  },
+  {
+    "id": "coping-with-loneliness",
+    "category": "relationships",
+    "title": "Navigating Loneliness in Campus & Hostel Life",
+    "body": "Moving away from home and living in hostels often brings an unexpected sense of isolation, even when surrounded by hundreds of peers.",
+    "steps": [
+      "Recognize that feeling lonely in college is extremely common and not a personal flaw.",
+      "Make small, low-pressure micro-connections: greet hostel staff, library peers, or classmates.",
+      "Join one student interest club, sports team, or study group based on something you enjoy.",
+      "Schedule regular weekly video or voice calls with trusted childhood friends or family.",
+      "Remember that true friendships take time to grow; focus on consistency over popularity."
+    ],
+    "url": null
+  },
+  {
+    "id": "social-media-comparison",
+    "category": "mindfulness",
+    "title": "Overcoming Social Media Comparison & FOMO",
+    "body": "Constant exposure to curated highlight reels of peers' achievements, internships, and social lives can trigger intense feelings of inadequacy.",
+    "steps": [
+      "Remember that social media feeds display curated highlights, never behind-the-scenes struggles.",
+      "Set app limits of 30 minutes per day for Instagram, LinkedIn, and short-form video apps.",
+      "Unfollow or mute accounts that consistently trigger feelings of self-doubt or inadequacy.",
+      "Practice daily gratitude by writing down 3 small things that went well in your own day.",
+      "Measure your progress against who you were six months ago, not against other people's posts."
+    ],
+    "url": null
+  },
+  {
+    "id": "talking-to-family-friends",
+    "category": "relationships",
+    "title": "Talking to Family & Friends About Mental Health",
+    "body": "Opening up about emotional struggles can feel scary, but honest communication often unlocks crucial support and strengthens relationships.",
+    "steps": [
+      "Pick a calm, unhurried time to talk rather than during a heated argument or family rush.",
+      "Use 'I' statements: 'I have been feeling really overwhelmed lately' rather than blaming.",
+      "Be clear about what you need: specify whether you want advice or simply someone to listen.",
+      "If family members do not fully understand at first, be patient and share written resources.",
+      "If talking to family feels unsafe, reach out to trusted friends, campus mentors, or counsellors."
+    ],
+    "url": null
+  },
+  {
+    "id": "when-to-see-professional",
+    "category": "professional_help",
+    "title": "When to Consult a Mental Health Professional",
+    "body": "Seeking professional guidance is a proactive sign of self-awareness and strength, not weakness. Knowing when to reach out saves months of suffering.",
+    "steps": [
+      "When low mood, anxiety, or numbness persists for more than two consecutive weeks.",
+      "When academic performance, sleep, or daily hygiene are severely impacted.",
+      "When feelings of panic, hopelessness, or uncontrollable worry occur regularly.",
+      "When you find yourself relying on unhealthy coping mechanisms to get through the day.",
+      "Remember: Campus counselling centres and national helplines like Tele-MANAS (14416) are free and confidential."
+    ],
+    "url": null
+  },
+  {
+    "id": "cognitive-reframing",
+    "category": "mindfulness",
+    "title": "Gentle Cognitive Reframing for Negative Thoughts",
+    "body": "Cognitive reframing helps you notice cognitive distortions — such as catastrophizing or black-and-white thinking — and replace them with compassionate realism.",
+    "steps": [
+      "Identify the automatic thought (e.g., 'If I fail this midterm, my career is completely ruined').",
+      "Ask yourself: 'Is this thought 100% true, or am I jumping to the worst possible conclusion?'",
+      "Look for objective counter-evidence: 'I have bounced back from tough tests in the past.'",
+      "Formulate a balanced thought: 'This test is challenging, but doing poorly is a learning opportunity, not a life sentence.'",
+      "Notice how your emotional tension decreases once the thought is balanced."
+    ],
+    "url": null
+  },
+  {
+    "id": "panic-temperature-reset",
+    "category": "grounding",
+    "title": "Cold Water & Temperature Reset for Acute Anxiety",
+    "body": "Part of dialectical behavior therapy's TIPP skills, altering your body temperature triggers the mammalian dive reflex, rapidly lowering your heart rate.",
+    "steps": [
+      "Fill a sink or bowl with cold water (or grab an ice cube wrapped in a cloth).",
+      "Splash cold water over your eyes and cheeks for 15-30 seconds, or hold the ice pack on your face.",
+      "Hold your breath gently while making contact with the cold surface.",
+      "Notice how your nervous system shifts from fight-or-flight to a calmer physiological state.",
+      "Follow up with 5 minutes of slow, diaphragmatic breathing."
+    ],
+    "url": null
+  },
+  {
+    "id": "tele-manas-portal",
+    "category": "useful_links",
+    "title": "Tele-MANAS Official Digital Portal",
+    "body": "Government of India's 24/7 national tele-mental health programme providing free, confidential psychological support across 20+ Indian languages.",
+    "steps": null,
+    "url": "https://telemanas.mohfw.gov.in"
+  },
+  {
+    "id": "nimhans-portal",
+    "category": "useful_links",
+    "title": "NIMHANS Official Institution (Bengaluru)",
+    "body": "National Institute of Mental Health and Neurosciences — premier institution offering clinical guidance, crisis helpline services, and evidence-based mental health resources.",
+    "steps": null,
+    "url": "https://nimhans.ac.in"
+  },
+  {
+    "id": "ncert-manodarpan",
+    "category": "useful_links",
+    "title": "Manodarpan Student Psychosocial Support",
+    "body": "An initiative by the Ministry of Education, Government of India, to provide psychosocial support to students, teachers, and families for mental health and well-being.",
+    "steps": null,
+    "url": "https://manodarpan.education.gov.in"
+  },
+  {
+    "id": "mohfw-mental-health",
+    "category": "useful_links",
+    "title": "Ministry of Health & Family Welfare Mental Health Division",
+    "body": "Official portal of the Ministry of Health and Family Welfare detailing national mental health policies, programs, rights, and authorized healthcare facilities.",
+    "steps": null,
+    "url": "https://www.mohfw.gov.in"
+  }
+]
