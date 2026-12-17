@@ -57,3 +57,19 @@ docker compose restart backend
   - Targeted `pytest` suite (`test_model_safety.py`, `test_companion.py`, `test_crisis.py`, `test_distress_deep.py`) passed locally.
 - **UNVERIFIED (Blocked by Missing Docker Engine):**
   - `docker compose build`, container startup, live `/api/health` & `/api/chat/message` inside Docker, in-container `pytest`, and container restart persistence tests could not be executed in this environment.
+
+## 8. Phase 5.1 Audit & Verification Results
+- **Branch:** `feature/phase5-docker-verification` (branched from `feature/phase5-docker` `eb61577`).
+- **Python 3.12 Dependency Compatibility (PyPI Metadata & Linux Wheel Check):**
+  - `fastapi==0.162.2` (`>=3.10`, `py3-none-any`), `uvicorn==0.54.0` (`>=3.10`, `py3-none-any`), `torch==2.15.0` (`>=3.11`, `cp312` Linux), `transformers==5.27.0` (`>=3.11.0`, `py3-none-any`), `tokenizers==0.23.3` (`>=3.10`, `cp310-abi3-manylinux_2_17_*`), `scikit-learn==1.10.0` (`>=3.12`, `cp312` Linux), `numpy==2.5.4` (`>=3.12`, `cp312` Linux), `pandas==3.1.1` (`>=3.11`, `cp312` Linux), `mlflow==3.18.1` (`>=3.10`, `py3-none-any`) — all verified compatible with `python:3.12-slim` without upgrading any pinned package.
+- **MLflow Persistence Path Audit:**
+  - `mlflow.db` mounted at `/app/mlflow_data/mlflow.db` preserves experiment `Sahhay-MuRIL-Experiments` (ID `1`) and both `FINISHED` runs (`aaea9f1104514937b2728cf303fce30e`, `9dfdc209ee3343129c6f2e22c72a0751`) metadata/metrics/params/tags inside Docker.
+  - **Limitation:** Historical Phase 3 runs were logged on Windows with `artifact_location: file:D:/mlops-mentalhealth/backend/mlruns/1/...`. Inside a Linux container, `D:/...` is not a Linux filesystem path, so artifact downloads for those two historical Windows runs require host access (new runs logged inside Docker will resolve `/app/backend/mlruns/...`).
+- **Model Loading & Offline Cache Verification:**
+  - `load_distress_model(background=False)` loaded `MuRIL-MLPClassifier` (`mode=trained`).
+  - `AutoTokenizer.from_pretrained('google/muril-base-cased', revision='afd9f36c7923d54e97903922ff1b260d091d202f', local_files_only=True)` and `AutoModel.from_pretrained(...)` succeeded offline from local Hugging Face cache.
+  - Verified predictions for `low` (fatigue rule-path), `moderate` (`MuRIL-MLPClassifier` `p_moderate=0.8507`), and `severe` (crisis safety rule-path).
+- **Integrity & Tests:**
+  - `verify_versioning.py` passed (`[OK]` for all 3 datasets, production model SHA-256 `d43bf72b2fc360ab41b467964388c92a606acd63d71fd95c6714bac9e16375a0`, and 2 MLflow runs).
+  - `pytest tests/test_model_safety.py tests/test_companion.py tests/test_crisis.py tests/test_distress_deep.py -q -rs`: **44 passed, 0 failed, 0 skipped** (`76.89s`).
+- **External Blocker:** Docker Desktop / Engine is not installed on the host or WSL2 `Ubuntu`; live Docker build/startup/API/in-container tests remain **UNVERIFIED**.
