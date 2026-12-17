@@ -30,7 +30,7 @@ COPY configs/ ./configs/
 COPY tests/ ./tests/
 
 # Prepare mount points with non-root ownership
-RUN mkdir -p /app/.cache/huggingface /app/mlflow_data /app/data_db /app/models/muril_calibrated_v2 /app/backend/mlruns \
+RUN mkdir -p /app/.cache/huggingface /app/mlflow_data /app/data_db /app/models/muril_calibrated_v2 /app/backend/mlruns /app/mlruns \
     && chown -R sahhay:sahhay /app
 
 USER sahhay

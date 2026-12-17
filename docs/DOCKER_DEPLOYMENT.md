@@ -73,3 +73,23 @@ docker compose restart backend
   - `verify_versioning.py` passed (`[OK]` for all 3 datasets, production model SHA-256 `d43bf72b2fc360ab41b467964388c92a606acd63d71fd95c6714bac9e16375a0`, and 2 MLflow runs).
   - `pytest tests/test_model_safety.py tests/test_companion.py tests/test_crisis.py tests/test_distress_deep.py -q -rs`: **44 passed, 0 failed, 0 skipped** (`76.89s`).
 - **External Blocker:** Docker Desktop / Engine is not installed on the host or WSL2 `Ubuntu`; live Docker build/startup/API/in-container tests remain **UNVERIFIED**.
+
+## 9. Phase 5.2 Corrective Audit & Verification
+- **MLflow SQLite & Linux Artifact Correction:**
+  - `docker-compose.yml` binds `./mlflow.db:/app/mlflow_data/mlflow.db` matching `MLFLOW_TRACKING_URI=sqlite:////app/mlflow_data/mlflow.db`.
+  - Historical Windows artifacts (`./backend/mlruns`) are mounted read-only (`:ro`) to preserve existing runs without modification.
+  - Added named volume `mlflow_artifacts:/app/mlruns`, `MLFLOW_DEFAULT_ARTIFACT_ROOT=file:///app/mlruns`, and `MLFLOW_EXPERIMENT_NAME=${MLFLOW_EXPERIMENT_NAME:-Sahhay-MuRIL-Experiments-Docker}` so new container-based MLflow runs store artifacts under Linux-compatible `/app/mlruns` without colliding with historical Windows `D:/...` URIs.
+  - Updated `backend/Dockerfile` to create and `chown` `/app/mlruns` for non-root user `sahhay`.
+- **MuRIL Offline Availability & First-Start Behavior:**
+  - Fresh container with empty `hf_cache` volume downloads `google/muril-base-cased` (`afd9f36c7923d54e97903922ff1b260d091d202f`) into `/app/.cache/huggingface` on first startup; subsequent restarts load offline from `hf_cache`.
+  - For strictly offline first-start environments, pre-seed `hf_cache` from the host cache (`C:\Users\MARCUS\.cache\huggingface\hub\models--google--muril-base-cased`) or mount it read-only and set `HF_HUB_OFFLINE=1`.
+- **Complete 29-Package Python 3.12 Audit (`requirements.txt` + `requirements-ml.txt`):**
+  - **29 / 29 packages verified compatible with `python:3.12-slim` without upgrading/downgrading:** 27 direct `py3-none-any`/`cp312`/`abi3` Linux wheels + `ruff==0.17.4` (`py3-none-manylinux_2_17_*`) + `langdetect==1.0.9` (pure-Python `.tar.gz` sdist).
+- **PASSED Checks (Phase 5.2):**
+  - Static Docker config audit (`Dockerfile`, `.dockerignore`, `docker-compose.yml`).
+  - Complete 29-package Python 3.12 compatibility check.
+  - `verify_versioning.py` passed (`[OK]` for datasets, production model SHA-256 `d43bf72b2fc360ab41b467964388c92a606acd63d71fd95c6714bac9e16375a0`, and 2 historical MLflow runs).
+  - `pytest tests/test_model_safety.py tests/test_companion.py tests/test_crisis.py tests/test_distress_deep.py -q -rs`: **44 passed, 0 failed, 0 skipped** (`35.56s`).
+- **FAILED Checks:** None.
+- **UNVERIFIED Checks (External Blocker — Missing Docker Engine):**
+  - Live `docker compose build`, container startup, non-root `whoami`, `/api/health`, `/api/chat/message`, in-container `pytest`, and container restart persistence remain unverified until Docker Desktop / Engine is installed.
