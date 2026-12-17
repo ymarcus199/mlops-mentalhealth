@@ -193,6 +193,11 @@ def main() -> None:
     parser.add_argument("--tracking-uri", type=str, default=None)
     parser.add_argument("--experiment-name", type=str, default=None)
     parser.add_argument("--run-name", type=str, default=None)
+    parser.add_argument(
+        "--register-model",
+        action="store_true",
+        help="Register logged model in MLflow Model Registry under 'candidate' alias (never auto-promotes to production)",
+    )
     args = parser.parse_args()
 
     cfg = json.loads(Path(args.config).read_text(encoding="utf-8"))
@@ -475,6 +480,8 @@ def main() -> None:
                 "phase": "Phase-3-MLflow",
                 "winner_model": winner_name,
                 "embedding_dim": "768",
+                "model_artifact_sha256": file_sha256(artifact_path),
+                "git_commit": os.environ.get("GIT_COMMIT", "unknown"),
                 **{f"dep_{k}": v for k, v in dep_versions.items()},
             }
         )
@@ -482,6 +489,26 @@ def main() -> None:
         mlflow.log_artifact(str(config_path), artifact_path="model")
         mlflow.log_artifact(str(report_path), artifact_path="reports")
         logger.info("Logged MLflow run_id=%s", active_run.info.run_id)
+        if args.register_model:
+            import contextlib
+
+            from mlflow.exceptions import MlflowException
+
+            reg_name = cfg.get("mlflow_registered_model", "Sahhay-MuRIL-Classifier")
+            reg_client = mlflow.MlflowClient()
+            with contextlib.suppress(MlflowException):
+                reg_client.create_registered_model(
+                    reg_name,
+                    description="Sahhay calibrated MuRIL-MLPClassifier distress model",
+                )
+            mv = reg_client.create_model_version(
+                name=reg_name,
+                source=f"{active_run.info.artifact_uri}/model",
+                run_id=active_run.info.run_id,
+                tags={"artifact_sha256": file_sha256(artifact_path)},
+            )
+            reg_client.set_registered_model_alias(reg_name, "candidate", mv.version)
+            logger.info("Registered model %s version=%s alias=candidate", reg_name, mv.version)
 
     logger.info("Saved classifier -> %s", artifact_path)
     logger.info("Saved eval_report -> %s", report_path)

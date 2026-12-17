@@ -1,0 +1,43 @@
+# Production Compose overlay for Sahhay behind Caddy TLS reverse proxy.
+# Usage on approved production Linux host:
+#   docker compose -f docker-compose.yml -f deploy/docker-compose.prod.yml config --quiet
+#   docker compose -f docker-compose.yml -f deploy/docker-compose.prod.yml up -d
+
+services:
+  backend:
+    environment:
+      ENVIRONMENT: production
+      CORS_ORIGINS: ${CORS_ORIGINS:?CORS_ORIGINS must be set to exact HTTPS origin(s)}
+      HF_HUB_OFFLINE: ${HF_HUB_OFFLINE:-1}
+    ports:
+      - "127.0.0.1:${BACKEND_PORT:-8000}:8000"
+
+  caddy:
+    image: caddy:2.8-alpine
+    container_name: sahhay-caddy
+    depends_on:
+      backend:
+        condition: service_healthy
+    ports:
+      - "80:80"
+      - "443:443"
+    environment:
+      SAHHAY_DOMAIN: ${SAHHAY_DOMAIN:?SAHHAY_DOMAIN must be set for HTTPS}
+    volumes:
+      - ./deploy/Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    restart: unless-stopped
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    cap_add:
+      - NET_BIND_SERVICE
+    cpus: "0.5"
+    mem_limit: 256m
+    pids_limit: 64
+
+volumes:
+  caddy_data:
+  caddy_config:

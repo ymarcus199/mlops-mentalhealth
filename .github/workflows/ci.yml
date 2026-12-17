@@ -39,6 +39,15 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r backend/requirements.txt -r backend/requirements-ml.txt
 
+      - name: Validate workflow and Compose YAML syntax
+        run: |
+          python -c "
+          import pathlib, yaml
+          for p in [*pathlib.Path('.github').rglob('*.yml'), pathlib.Path('docker-compose.yml'), pathlib.Path('deploy/docker-compose.prod.yml')]:
+              yaml.safe_load(p.read_text(encoding='utf-8'))
+              print('YAML_OK:', p)
+          "
+
       - name: Verify dependency integrity
         run: pip check
 
@@ -82,7 +91,10 @@ jobs:
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
 
       - name: Validate Docker Compose configuration
-        run: docker compose config --quiet
+        run: |
+          docker compose config --quiet
+          CORS_ORIGINS="https://sahaay.example.org" SAHHAY_DOMAIN="sahaay.example.org" \
+            docker compose -f docker-compose.yml -f deploy/docker-compose.prod.yml config --quiet
 
       - name: Build backend Docker image (no registry push)
         run: docker build --file backend/Dockerfile --tag sahhay-backend:ci-test ./backend

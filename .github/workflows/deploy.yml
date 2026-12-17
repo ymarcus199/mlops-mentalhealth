@@ -46,10 +46,17 @@ jobs:
       - name: Validate Docker Compose & build production image
         run: |
           docker compose config --quiet
-          docker build --file backend/Dockerfile --tag sahhay-backend:prod-candidate ./backend
-          docker run --rm sahhay-backend:prod-candidate sh -c "test ! -f /app/.env && id -u | grep -qx 10001"
+          CORS_ORIGINS="https://sahaay.example.org" SAHHAY_DOMAIN="sahaay.example.org" \
+            docker compose -f docker-compose.yml -f deploy/docker-compose.prod.yml config --quiet
+          docker build --file backend/Dockerfile --tag sahhay-backend:sha-${GITHUB_SHA::7} ./backend
+          docker run --rm sahhay-backend:sha-${GITHUB_SHA::7} sh -c "test ! -f /app/.env && id -u | grep -qx 10001"
 
-      - name: Deployment gate notice
+      - name: Deployment gate & rollback checklist
         run: |
-          echo "Manual approval gate passed. Input=${{ github.event.inputs.confirm_deploy }}"
-          echo "Configure target host/registry secrets before enabling remote push/deploy."
+          if [ "${{ github.event.inputs.confirm_deploy }}" != "DEPLOY" ]; then
+            echo "DRY_RUN complete (confirm_deploy != DEPLOY). No deployment executed."
+            exit 0
+          fi
+          echo "Approval gate passed for immutable tag sha-${GITHUB_SHA::7}."
+          echo "Target host steps: verify .env secrets, run pre-deploy backup, pull image, run docker compose -f docker-compose.yml -f deploy/docker-compose.prod.yml up -d, verify /api/health/ready."
+          echo "Rollback: git checkout <prev-sha> && docker compose -f docker-compose.yml -f deploy/docker-compose.prod.yml up -d --build backend."

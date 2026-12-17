@@ -1,0 +1,49 @@
+name: Sahhay Controlled GHCR Image Publish
+
+on:
+  workflow_dispatch:
+    inputs:
+      confirm_publish:
+        description: "Type PUBLISH to push immutable SHA-tagged image to GHCR"
+        required: true
+        default: "DRY_RUN"
+      release_tag:
+        description: "Optional semantic release tag (e.g. v0.1.0)"
+        required: false
+        default: ""
+
+permissions:
+  contents: read
+
+jobs:
+  publish-ghcr:
+    name: Controlled GHCR Publish (Manual Approval)
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    environment: production
+    permissions:
+      contents: read
+      packages: write
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+
+      - name: Build & verify backend image
+        run: |
+          SHA_TAG="sha-${GITHUB_SHA::7}"
+          IMAGE="ghcr.io/${GITHUB_REPOSITORY,,}/sahhay-backend"
+          docker build --file backend/Dockerfile --tag "${IMAGE}:${SHA_TAG}" ./backend
+          docker run --rm "${IMAGE}:${SHA_TAG}" sh -c "test ! -f /app/.env && id -u | grep -qx 10001"
+
+      - name: Push immutable tags to GHCR (requires confirm_publish=PUBLISH)
+        if: ${{ github.event.inputs.confirm_publish == 'PUBLISH' }}
+        run: |
+          SHA_TAG="sha-${GITHUB_SHA::7}"
+          IMAGE="ghcr.io/${GITHUB_REPOSITORY,,}/sahhay-backend"
+          echo "${{ secrets.GITHUB_TOKEN }}" | docker login ghcr.io -u "${{ github.actor }}" --password-stdin
+          docker push "${IMAGE}:${SHA_TAG}"
+          if [ -n "${{ github.event.inputs.release_tag }}" ]; then
+            docker tag "${IMAGE}:${SHA_TAG}" "${IMAGE}:${{ github.event.inputs.release_tag }}"
+            docker push "${IMAGE}:${{ github.event.inputs.release_tag }}"
+          fi
