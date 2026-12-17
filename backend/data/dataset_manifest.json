@@ -12,20 +12,20 @@
       "name": "sahaay_train",
       "path": "backend/data/sahaay_train.csv",
       "role": "training",
-      "size_bytes": 978272,
+      "size_bytes": 973906,
       "row_count": 4365,
       "columns": ["text", "distress_level", "label", "language", "source"],
-      "sha256": "5b1257fffd34aa814b31da6927b8e7a64067371aea19f398a37269cabdce90df",
+      "sha256": "b917503eb73e8b6a3220d5d5e73288e7a0c7d0d760c2b666096306754bce9783",
       "reproduce_command": "backend\\.venv\\Scripts\\python.exe backend\\scripts\\prepare_dataset.py"
     },
     "validation": {
       "name": "sahaay_val",
       "path": "backend/data/sahaay_val.csv",
       "role": "validation",
-      "size_bytes": 111196,
+      "size_bytes": 110710,
       "row_count": 485,
       "columns": ["text", "distress_level", "label", "language", "source"],
-      "sha256": "bdf46594285a43e2a4b4dfc81a6c7cf2ffbde9660888325acf4bbbf377fb3409",
+      "sha256": "f400b91eaf158ef6c5f35c7b059ec9b1d7c088890563f72287cbc0fd428d49a1",
       "reproduce_command": "backend\\.venv\\Scripts\\python.exe backend\\scripts\\prepare_dataset.py"
     },
     "independent_test": {
@@ -33,10 +33,10 @@
       "path": "backend/data/sahaay_hf_test_clean.csv",
       "role": "independent_evaluation_only",
       "used_for_training_or_tuning": false,
-      "size_bytes": 785415,
+      "size_bytes": 784449,
       "row_count": 965,
       "columns": ["text", "distress_level", "label", "language"],
-      "sha256": "aeb9f6dbd07726cb56d4376bc36ef5543fc2303e0a0aca900ceadec540e88d5c",
+      "sha256": "9b00dd3185ebed5fc0012bd202f173e2cde8606068b08552bc1136960659cf48",
       "note": "Read-only independent evaluation split; never used for model selection or tuning."
     }
   }
