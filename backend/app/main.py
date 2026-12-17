@@ -5,8 +5,10 @@ from __future__ import annotations
 from collections.abc import AsyncGenerator
 from contextlib import asynccontextmanager
 import logging
+import re
 import time
 from typing import cast
+import uuid
 
 from fastapi import FastAPI, Request, Response
 from fastapi.middleware.cors import CORSMiddleware
@@ -43,16 +45,23 @@ request_logger = logging.getLogger("sahhay.http")
 limiter = Limiter(key_func=get_remote_address)
 
 
+_REQUEST_ID_RE = re.compile(r"^[A-Za-z0-9._-]{1,64}$")
+
+
 class RequestObservabilityMiddleware(BaseHTTPMiddleware):
-    """Log request method, path, status, and latency without PII or payloads."""
+    """Log request method, path, status, latency, and request ID without PII or payloads."""
 
     async def dispatch(self, request: Request, call_next) -> Response:  # type: ignore[no-untyped-def]
+        incoming_id = request.headers.get("X-Request-ID", "").strip()
+        request_id = incoming_id if _REQUEST_ID_RE.match(incoming_id) else uuid.uuid4().hex[:12]
         start = time.perf_counter()
         response = await call_next(request)
         elapsed_ms = round((time.perf_counter() - start) * 1000.0, 2)
         response.headers["X-Process-Time-Ms"] = str(elapsed_ms)
+        response.headers["X-Request-ID"] = request_id
         request_logger.info(
-            "method=%s path=%s status=%s latency_ms=%s",
+            "request_id=%s method=%s path=%s status=%s latency_ms=%s",
+            request_id,
             request.method,
             request.url.path,
             response.status_code,

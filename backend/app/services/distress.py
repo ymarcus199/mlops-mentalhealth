@@ -6,6 +6,7 @@ import logging
 import os
 import re
 import threading
+import time
 from datetime import UTC, datetime
 from pathlib import Path
 from typing import Any
@@ -27,6 +28,10 @@ _model_checked: bool = False
 _model_status: str = "rule-based"  # "loading" | "trained" | "rule-based"
 _model_name: str | None = None
 _model_timestamp: str | None = None
+_load_duration_ms: float | None = None
+_load_error: str | None = None
+_inference_count: int = 0
+_inference_error_count: int = 0
 _load_lock = threading.Lock()
 
 # Lexicons for rule-based distress classification
@@ -298,11 +303,13 @@ def load_distress_model(background: bool = True) -> None:
 
     def _worker() -> None:
         global _trained_model, _model_checked, _model_status, _model_name, _model_timestamp
+        global _load_duration_ms, _load_error
         with _load_lock:
             import joblib
 
             if _MURIL_ARTIFACT_PATH.exists():
                 _model_status = "loading"
+                t0 = time.perf_counter()
                 try:
                     artifact = joblib.load(_MURIL_ARTIFACT_PATH)
                     predictor = _MuRILCalibratedPredictor(artifact)
@@ -312,18 +319,20 @@ def load_distress_model(background: bool = True) -> None:
                     _model_name = predictor.model_name
                     mtime = _MURIL_ARTIFACT_PATH.stat().st_mtime
                     _model_timestamp = datetime.fromtimestamp(mtime, UTC).isoformat()
+                    _load_duration_ms = round((time.perf_counter() - t0) * 1000.0, 2)
+                    _load_error = None
                     logger.info(
-                        "Successfully loaded primary MuRIL calibrated classifier (%s) from %s",
+                        "Successfully loaded primary MuRIL calibrated classifier (%s) in %.2f ms",
                         _model_name,
-                        _MURIL_ARTIFACT_PATH,
+                        _load_duration_ms,
                     )
                     return
                 except Exception as exc:
+                    _load_duration_ms = round((time.perf_counter() - t0) * 1000.0, 2)
+                    _load_error = type(exc).__name__
                     logger.warning(
-                        "Failed to load primary MuRIL classifier from %s (%s: %s). Falling back to legacy model.",
-                        _MURIL_ARTIFACT_PATH,
+                        "Failed to load primary MuRIL classifier (%s). Falling back to legacy model.",
                         type(exc).__name__,
-                        exc,
                     )
 
             if not _MODEL_PATH.exists():
@@ -419,6 +428,21 @@ def get_distress_mode() -> str:
     if _model_status == "trained" and _model_name:
         return f"trained-model ({_model_name})"
     return _model_status
+
+
+def get_distress_diagnostics() -> dict[str, Any]:
+    """Return non-sensitive MuRIL model diagnostics without triggering reload."""
+    return {
+        "mode": _model_status,
+        "model_name": _model_name,
+        "timestamp": _model_timestamp,
+        "artifact_available": _MURIL_ARTIFACT_PATH.exists(),
+        "load_duration_ms": _load_duration_ms,
+        "load_error": _load_error,
+        "inference_count": _inference_count,
+        "inference_error_count": _inference_error_count,
+        "ready": _model_status != "loading",
+    }
 
 
 def classify_distress_rule_based(text: str) -> dict[str, Any]:
@@ -590,6 +614,8 @@ def predict_distress(text: str) -> dict[str, Any]:
 
     model = _load_model()
     if model is not None:
+        global _inference_count, _inference_error_count
+        _inference_count += 1
         try:
             probs = model.predict_proba([text])[0]
             classes = model.classes_
@@ -611,6 +637,7 @@ def predict_distress(text: str) -> dict[str, Any]:
                 "is_rule_based": False,
             }
         except Exception as exc:
+            _inference_error_count += 1
             logger.warning(
                 "Inference with trained distress model failed (%s). Falling back to rule-based.",
                 type(exc).__name__,

@@ -46,7 +46,7 @@ extend-exclude = ["alembic"]
 
 [tool.ruff.lint]
 select = ["E", "F", "W", "I", "N", "UP", "B", "A", "SIM"]
-ignore = ["A003", "B008", "E501"]
+ignore = ["A003", "B008", "E501", "N803", "N806", "N812"]
 
 [tool.pytest.ini_options]
 asyncio_mode = "auto"

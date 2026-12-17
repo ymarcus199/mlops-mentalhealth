@@ -5,7 +5,7 @@ services:
       dockerfile: Dockerfile
     container_name: sahhay-backend
     ports:
-      - "${BACKEND_PORT:-8000}:8000"
+      - "127.0.0.1:${BACKEND_PORT:-8000}:8000"
     env_file:
       - path: .env
         required: false
@@ -25,8 +25,8 @@ services:
       - ./backend/models/muril_calibrated_v2:/app/models/muril_calibrated_v2:ro
       # Persistent Hugging Face cache for google/muril-base-cased (avoids re-download on restart)
       - hf_cache:/app/.cache/huggingface
-      # Persistent MLflow SQLite store (preserves historical runs & stores new container runs)
-      - ./mlflow.db:/app/mlflow_data/mlflow.db
+      # Persistent MLflow SQLite store directory (preserves DB + WAL/journal files)
+      - mlflow_data:/app/mlflow_data
       # Historical Windows MLflow artifacts preserved read-only
       - ./backend/mlruns:/app/backend/mlruns:ro
       # Linux-compatible artifact storage for new container-based MLflow runs
@@ -34,6 +34,14 @@ services:
       # Persistent application SQLite database
       - sahhay_app_db:/app/data_db
     restart: unless-stopped
+    stop_grace_period: 30s
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    cpus: "2.0"
+    mem_limit: 3g
+    pids_limit: 256
     healthcheck:
       test: ["CMD", "curl", "-fsS", "http://127.0.0.1:8000/api/health"]
       interval: 30s
@@ -44,4 +52,5 @@ services:
 volumes:
   hf_cache:
   mlflow_artifacts:
+  mlflow_data:
   sahhay_app_db:

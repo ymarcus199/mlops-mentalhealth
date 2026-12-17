@@ -15,15 +15,18 @@ permissions:
 
 jobs:
   backend-ci:
-    name: Backend Tests, Dependencies & Integrity
+    name: Backend Tests, Quality, Security & Integrity
     runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: read
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
 
       - name: Set up Python 3.12
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
         with:
           python-version: "3.12"
           cache: "pip"
@@ -39,6 +42,26 @@ jobs:
       - name: Verify dependency integrity
         run: pip check
 
+      - name: Ruff critical syntax & undefined-name check
+        working-directory: backend
+        run: ruff check . --select E9,F63,F7,F82
+
+      - name: Ruff full lint check (advisory for legacy style)
+        working-directory: backend
+        continue-on-error: true
+        run: ruff check .
+
+      - name: Ruff formatting check (advisory for legacy formatting)
+        working-directory: backend
+        continue-on-error: true
+        run: ruff format --check .
+
+      - name: Dependency vulnerability audit (pip-audit advisory)
+        continue-on-error: true
+        run: |
+          pip install --no-cache-dir pip-audit
+          pip-audit --progress-spinner off
+
       - name: Verify dataset and production model SHA-256 integrity
         run: python backend/scripts/verify_versioning.py
 
@@ -50,10 +73,13 @@ jobs:
     name: Docker Compose & Backend Image Build Check
     runs-on: ubuntu-latest
     needs: backend-ci
+    timeout-minutes: 20
+    permissions:
+      contents: read
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
 
       - name: Validate Docker Compose configuration
         run: docker compose config --quiet

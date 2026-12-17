@@ -85,3 +85,67 @@ def test_versioning_manifests_present_and_valid() -> None:
     )
     assert "train" in manifest["datasets"]
     assert registry["active_production_version"] == "v2"
+
+
+@pytest.mark.asyncio
+async def test_liveness_readiness_diagnostics_and_request_id(client: AsyncClient) -> None:
+    """Verify /health/live, /health/ready, /health/diagnostics, and X-Request-ID header."""
+    live = await client.get("/api/health/live", headers={"X-Request-ID": "req-test-123"})
+    assert live.status_code == 200
+    assert live.json() == {"status": "alive"}
+    assert live.headers.get("X-Request-ID") == "req-test-123"
+
+    ready = await client.get("/api/health/ready")
+    assert ready.status_code == 200
+    r_body = ready.json()
+    assert r_body["status"] == "ready"
+    assert r_body["checks"]["database"] == "ok"
+    assert r_body["checks"]["encryption"] == "active"
+    assert "distress_model" in r_body["checks"]
+
+    diag = await client.get("/api/health/diagnostics")
+    assert diag.status_code == 200
+    d_body = diag.json()
+    assert d_body["database"] == "ok"
+    assert "disk_free_percent" in d_body
+    assert "inference_count" in d_body["distress_model"]
+    assert "load_duration_ms" in d_body["distress_model"]
+
+
+@pytest.mark.asyncio
+async def test_readiness_returns_503_on_simulated_db_failure(
+    client: AsyncClient, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    """Simulated DB failure returns 503 not_ready without leaking exception traces."""
+    from app.routers import health as health_router
+
+    async def _fail_db(_db: object) -> str:
+        return "error"
+
+    monkeypatch.setattr(health_router, "_check_app_db", _fail_db)
+    res = await client.get("/api/health/ready")
+    assert res.status_code == 503
+    body = res.json()
+    assert body["status"] == "not_ready"
+    assert body["checks"]["database"] == "error"
+
+
+def test_mlflow_tracking_check_and_log_privacy(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch, caplog: pytest.LogCaptureFixture
+) -> None:
+    """Verify read-only MLflow SQLite check and confirm zero secret/PII logging."""
+    import sqlite3
+
+    from app.routers.health import _check_mlflow_tracking
+
+    db_file = tmp_path / "mlflow_test.db"
+    conn = sqlite3.connect(db_file)
+    conn.execute("CREATE TABLE t (id INTEGER)")
+    conn.close()
+
+    monkeypatch.setenv("MLFLOW_TRACKING_URI", f"sqlite:///{db_file.as_posix()}")
+    assert _check_mlflow_tracking() == "ok"
+
+    monkeypatch.setenv("MLFLOW_TRACKING_URI", f"sqlite:///{(tmp_path / 'missing.db').as_posix()}")
+    assert _check_mlflow_tracking() == "unavailable"
+    assert "JWT_SECRET" not in caplog.text and "ENCRYPTION_KEY" not in caplog.text
