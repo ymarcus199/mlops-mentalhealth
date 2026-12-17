@@ -1,0 +1,35 @@
+# Virtual environments & Python caches
+.venv/
+.venv*/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+htmlcov/
+.coverage
+coverage.xml
+
+# Secrets & environment files (never bake into Docker image)
+.env
+.env.*
+!.env.example
+
+# Local SQLite databases & MLflow local artifacts (mounted as volumes at runtime)
+*.db
+*.sqlite
+*.sqlite3
+mlflow.db
+mlruns/
+
+# Temporary / generated training runs & datasets not needed for inference image
+models/mlflow_run*/
+models/repro_run*/
+data/sahaay_hf_test*.csv
+data/sahaay_train.csv
+data/sahaay_val.csv
+
+# VCS & OS metadata
+.git/
+.DS_Store
+Thumbs.db
