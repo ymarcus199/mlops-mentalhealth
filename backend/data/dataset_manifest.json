@@ -1,0 +1,43 @@
+{
+  "manifest_version": "1.0.0",
+  "project": "Sahhay",
+  "versioning_strategy": "git-sha256-manifest",
+  "dvc_evaluation": {
+    "dvc_installed": false,
+    "suitable_now": false,
+    "reason": "Training/validation CSVs are under 1 MB each, no remote object storage is approved, and installing DVC would add 50+ transitive dependencies to backend/.venv without remote storage benefit. Lightweight Git + SHA-256 manifest versioning is used instead; DVC can be adopted cleanly when remote storage is approved."
+  },
+  "datasets": {
+    "train": {
+      "name": "sahaay_train",
+      "path": "backend/data/sahaay_train.csv",
+      "role": "training",
+      "size_bytes": 978272,
+      "row_count": 4365,
+      "columns": ["text", "distress_level", "label", "language", "source"],
+      "sha256": "5b1257fffd34aa814b31da6927b8e7a64067371aea19f398a37269cabdce90df",
+      "reproduce_command": "backend\\.venv\\Scripts\\python.exe backend\\scripts\\prepare_dataset.py"
+    },
+    "validation": {
+      "name": "sahaay_val",
+      "path": "backend/data/sahaay_val.csv",
+      "role": "validation",
+      "size_bytes": 111196,
+      "row_count": 485,
+      "columns": ["text", "distress_level", "label", "language", "source"],
+      "sha256": "bdf46594285a43e2a4b4dfc81a6c7cf2ffbde9660888325acf4bbbf377fb3409",
+      "reproduce_command": "backend\\.venv\\Scripts\\python.exe backend\\scripts\\prepare_dataset.py"
+    },
+    "independent_test": {
+      "name": "sahaay_hf_test_clean",
+      "path": "backend/data/sahaay_hf_test_clean.csv",
+      "role": "independent_evaluation_only",
+      "used_for_training_or_tuning": false,
+      "size_bytes": 785415,
+      "row_count": 965,
+      "columns": ["text", "distress_level", "label", "language"],
+      "sha256": "aeb9f6dbd07726cb56d4376bc36ef5543fc2303e0a0aca900ceadec540e88d5c",
+      "note": "Read-only independent evaluation split; never used for model selection or tuning."
+    }
+  }
+}
