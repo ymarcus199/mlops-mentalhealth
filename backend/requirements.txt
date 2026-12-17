@@ -1,7 +1,7 @@
 # Core Backend Dependencies (Pinned for Reproducibility)
 fastapi==0.162.2
 uvicorn[standard]==0.54.0
-sqlalchemy[asyncio]==2.1.8
+sqlalchemy[asyncio]==2.1.10
 aiosqlite==0.22.1
 alembic==1.20.1
 pydantic==2.14.3
