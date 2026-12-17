@@ -38,3 +38,18 @@ The workflow runs `pytest -q -rs` in `backend/` with `TESTING=1` (set in [confte
 ## 7. Known Limitations
 - Because Docker Engine is not installed locally, `docker-build-verify` is statically validated locally and executes on GitHub-hosted `ubuntu-latest` runners once pushed.
 - Local `mlflow.db` is excluded from Git by `.gitignore`, so `verify_versioning.py` cleanly skips the local SQLite MLflow DB check in CI while verifying all tracked dataset/model SHA-256 hashes.
+
+## 8. Verified GitHub Actions Execution Evidence
+- **Run ID:** `50025696840` (`status=completed`, `conclusion=success`)
+- **Run URL:** https://github.com/ymarcus199/mlops-mentalhealth/actions/runs/50025696840
+- **Branch & Commit SHA:** `develop` (`4ac6284e9970fcf5a9e73b9615980a6e51140801`)
+- **Job 1 (`backend-ci` — `Backend Tests, Dependencies & Integrity`):** `success` (https://github.com/ymarcus199/mlops-mentalhealth/actions/runs/50025696840/job/154210193057)
+  - Set up Python `3.12`: `success`
+  - Install pinned dependencies (`requirements.txt` + `requirements-ml.txt`): `success`
+  - `pip check`: `success`
+  - `python backend/scripts/verify_versioning.py`: `success`
+  - `pytest -q -rs` (in `backend/`): `success`
+- **Job 2 (`docker-build-verify` — `Docker Compose & Backend Image Build Check`):** `success` (https://github.com/ymarcus199/mlops-mentalhealth/actions/runs/50025696840/job/154212178184)
+  - `docker compose config --quiet`: `success`
+  - `docker build --file backend/Dockerfile --tag sahhay-backend:ci-test ./backend`: `success`
+  - Non-root UID `10001` & absence of `/app/.env` check: `success`
