@@ -1,0 +1,62 @@
+{
+  "registry_version": "1.0.0",
+  "project": "Sahhay",
+  "active_production_version": "v2",
+  "models": {
+    "v2": {
+      "model_name": "MuRIL-MLPClassifier",
+      "version": "v2",
+      "status": "production",
+      "artifact_path": "backend/models/muril_calibrated_v2/muril_classifier.joblib",
+      "metadata_path": "backend/models/muril_calibrated_v2/model_metadata.json",
+      "config_path": "backend/models/muril_calibrated_v2/config.json",
+      "artifact_size_bytes": 2571338,
+      "artifact_sha256": "d43bf72b2fc360ab41b467964388c92a606acd63d71fd95c6714bac9e16375a0",
+      "architecture": "Frozen google/muril-base-cased (768-d attention-mask mean-pooled + L2-normalized) + MLPClassifier(256, 64)",
+      "base_model": "google/muril-base-cased",
+      "model_revision": "afd9f36c7923d54e97903922ff1b260d091d202f",
+      "classifier_type": "MLPClassifier",
+      "training_config_path": "backend/configs/train_muril.json",
+      "training_config_sha256": "b54ecf5b5796192007806755b7afab7932a1016e745737a051ac3d792463c067",
+      "created_at": "2026-12-17T05:09:12.730554+00:00",
+      "mlflow": {
+        "experiment_name": "Sahhay-MuRIL-Experiments",
+        "experiment_id": "1",
+        "original_training_run_id": null,
+        "original_run_note": "Production artifact was trained in Phase 1/2 prior to Phase 3 MLflow integration; exact original run ID is unavailable.",
+        "verified_reproduction_runs": [
+          {
+            "run_name": "sahhay-muril-run-1",
+            "run_id": "aaea9f1104514937b2728cf303fce30e",
+            "val_accuracy": 0.7876,
+            "val_macro_f1": 0.7865,
+            "val_crisis_recall": 0.8693,
+            "logged_artifact_sha256": "b0cd7caf7f6af9dbed63026b66da6e978bf2214e7594e65f2f339eec22daf78a"
+          },
+          {
+            "run_name": "sahhay-muril-run-2",
+            "run_id": "9dfdc209ee3343129c6f2e22c72a0751",
+            "val_accuracy": 0.7876,
+            "val_macro_f1": 0.7865,
+            "val_crisis_recall": 0.8693,
+            "logged_artifact_sha256": "b0cd7caf7f6af9dbed63026b66da6e978bf2214e7594e65f2f339eec22daf78a"
+          }
+        ]
+      }
+    },
+    "v1_legacy": {
+      "model_name": "legacy-baseline",
+      "version": "v1",
+      "status": "archived_metadata_only",
+      "directory": "backend/ml/models",
+      "available_files": [
+        "backend/ml/models/metrics.json",
+        "backend/ml/models/comparison_table.md",
+        "backend/ml/models/comparison.png",
+        "backend/ml/models/deep_vocab.json"
+      ],
+      "artifact_sha256": "unknown (legacy binary weights excluded by .gitignore and not migrated)",
+      "mlflow_run_id": "unknown (pre-MLflow)"
+    }
+  }
+}

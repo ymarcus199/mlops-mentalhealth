@@ -1,0 +1,56 @@
+{
+  "lineage_version": "1.0.0",
+  "project": "Sahhay",
+  "git": {
+    "repository": "https://github.com/ymarcus199/mlops-mentalhealth",
+    "baseline_commit": "8ddf961",
+    "active_branch_strategy": {
+      "stable": "main",
+      "integration": "develop",
+      "feature": "feature/phase4-versioning"
+    }
+  },
+  "dataset_lineage": {
+    "manifest_path": "backend/data/dataset_manifest.json",
+    "train_dataset": {
+      "path": "backend/data/sahaay_train.csv",
+      "sha256": "5b1257fffd34aa814b31da6927b8e7a64067371aea19f398a37269cabdce90df",
+      "rows": 4365
+    },
+    "val_dataset": {
+      "path": "backend/data/sahaay_val.csv",
+      "sha256": "bdf46594285a43e2a4b4dfc81a6c7cf2ffbde9660888325acf4bbbf377fb3409",
+      "rows": 485
+    },
+    "independent_test_dataset": {
+      "path": "backend/data/sahaay_hf_test_clean.csv",
+      "sha256": "aeb9f6dbd07726cb56d4376bc36ef5543fc2303e0a0aca900ceadec540e88d5c",
+      "rows": 965,
+      "used_in_training": false
+    }
+  },
+  "training_lineage": {
+    "script": "backend/scripts/train_muril_calibrated.py",
+    "config_path": "backend/configs/train_muril.json",
+    "config_sha256": "b54ecf5b5796192007806755b7afab7932a1016e745737a051ac3d792463c067",
+    "base_model": "google/muril-base-cased",
+    "model_revision": "afd9f36c7923d54e97903922ff1b260d091d202f",
+    "seed": 42
+  },
+  "model_lineage": {
+    "registry_path": "mlops/registry/model_registry.json",
+    "production_version": "v2",
+    "artifact_path": "backend/models/muril_calibrated_v2/muril_classifier.joblib",
+    "artifact_sha256": "d43bf72b2fc360ab41b467964388c92a606acd63d71fd95c6714bac9e16375a0",
+    "mlflow_experiment": "Sahhay-MuRIL-Experiments",
+    "mlflow_experiment_id": "1",
+    "mlflow_reproduction_run_ids": [
+      "aaea9f1104514937b2728cf303fce30e",
+      "9dfdc209ee3343129c6f2e22c72a0751"
+    ]
+  },
+  "missing_historical_metadata": [
+    "Production muril_calibrated_v2/muril_classifier.joblib was generated prior to Phase 3 MLflow integration; its original training run has no MLflow run ID, though Phase 3 runs aaea9f1104514937b2728cf303fce30e and 9dfdc209ee3343129c6f2e22c72a0751 reproduce identical validation metrics (val_macro_f1=0.7865, val_crisis_recall=0.8693).",
+    "Legacy v1 binary model weights in backend/ml/models/ were excluded by .gitignore before migration and have unknown SHA-256 and no MLflow run ID."
+  ]
+}
