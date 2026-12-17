@@ -24,6 +24,7 @@ from app.db import Base
 from app.deps import get_db
 from app.main import app
 from app.models.user import User
+from app.routers.chat import limiter as chat_limiter
 from app.security import create_access_token, hash_password
 from app.services.encryption import init_encryption
 
@@ -32,9 +33,10 @@ get_settings.cache_clear()
 test_settings = get_settings()
 init_encryption(test_settings.encryption_key)
 
-# Disable limiter globally for unit tests so test suite doesn't hit 429;
-# test_rate_limit.py enables it explicitly.
+# Disable limiters globally for unit tests so full-suite /api/chat/message
+# calls don't hit 429; test_rate_limit.py tests auth rate limiting explicitly.
 app.state.limiter.enabled = False
+chat_limiter.enabled = False
 
 test_engine = create_async_engine(
     test_settings.database_url,
