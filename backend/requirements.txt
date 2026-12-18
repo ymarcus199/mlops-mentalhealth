@@ -8,7 +8,7 @@ pydantic==2.14.3
 pydantic-settings==2.16.2
 passlib[argon2]==1.7.4
 argon2-cffi==25.1.0
-python-jose[cryptography]==3.5.0
+PyJWT==2.15.1
 cryptography==50.0.2
 slowapi==0.1.10
 httpx==0.28.1

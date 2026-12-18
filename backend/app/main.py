@@ -20,6 +20,7 @@ from starlette.middleware.base import BaseHTTPMiddleware
 
 from app.config import get_settings
 from app.db import create_tables, engine
+from app.metrics import dec_in_flight, inc_in_flight, record_http_request
 from app.routers import (
     auth_router,
     chat_router,
@@ -29,6 +30,7 @@ from app.routers import (
     hospitals_router,
     journal_router,
     me_router,
+    metrics_router,
     mood_router,
     nutrition_router,
     resources_router,
@@ -54,9 +56,17 @@ class RequestObservabilityMiddleware(BaseHTTPMiddleware):
     async def dispatch(self, request: Request, call_next) -> Response:  # type: ignore[no-untyped-def]
         incoming_id = request.headers.get("X-Request-ID", "").strip()
         request_id = incoming_id if _REQUEST_ID_RE.match(incoming_id) else uuid.uuid4().hex[:12]
+        inc_in_flight()
         start = time.perf_counter()
-        response = await call_next(request)
-        elapsed_ms = round((time.perf_counter() - start) * 1000.0, 2)
+        try:
+            response = await call_next(request)
+        finally:
+            dec_in_flight()
+        elapsed_s = time.perf_counter() - start
+        elapsed_ms = round(elapsed_s * 1000.0, 2)
+        route_obj = request.scope.get("route")
+        route_tpl = getattr(route_obj, "path", "unmatched")
+        record_http_request(request.method, route_tpl, response.status_code, elapsed_s)
         response.headers["X-Process-Time-Ms"] = str(elapsed_ms)
         response.headers["X-Request-ID"] = request_id
         request_logger.info(
@@ -149,7 +159,7 @@ def create_app() -> FastAPI:
         allow_origins=settings.cors_origin_list,
         allow_credentials=True,
         allow_methods=["GET", "POST", "PATCH", "DELETE", "OPTIONS"],
-        allow_headers=["*"],
+        allow_headers=["Authorization", "Content-Type", "X-Request-ID"],
     )
 
     # Mount API Routers under /api
@@ -166,8 +176,9 @@ def create_app() -> FastAPI:
     app.include_router(hospitals_router, prefix=api_prefix)
     app.include_router(geocode_router, prefix=api_prefix)
     app.include_router(health_router, prefix=api_prefix)
-    # Also expose /health at root for health checks
+    # Also expose /health and /metrics at root for health checks and internal scraping
     app.include_router(health_router)
+    app.include_router(metrics_router)
 
     return app
 

@@ -4,7 +4,8 @@ from __future__ import annotations
 
 from datetime import UTC, datetime, timedelta
 
-from jose import JWTError, jwt
+import jwt
+from jwt import PyJWTError
 from passlib.context import CryptContext
 
 from app.config import get_settings
@@ -45,8 +46,11 @@ def decode_access_token(token: str) -> str | None:
             token,
             settings.jwt_secret,
             algorithms=[settings.jwt_algorithm],
+            options={"require": ["exp", "sub"]},
         )
-        user_id: str | None = payload.get("sub")
+        user_id = payload.get("sub")
+        if not isinstance(user_id, str) or not user_id:
+            return None
         return user_id
-    except JWTError:
+    except PyJWTError:
         return None
