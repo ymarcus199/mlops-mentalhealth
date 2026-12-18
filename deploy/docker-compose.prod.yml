@@ -5,6 +5,7 @@
 
 services:
   backend:
+    image: "${SAHHAY_BACKEND_IMAGE:?SAHHAY_BACKEND_IMAGE must be set to an immutable sha256 digest}"
     environment:
       ENVIRONMENT: production
       CORS_ORIGINS: ${CORS_ORIGINS:?CORS_ORIGINS must be set to exact HTTPS origin(s)}
@@ -38,6 +39,35 @@ services:
     mem_limit: 256m
     pids_limit: 64
 
+  prometheus:
+    image: prom/prometheus:v2.55.1
+    container_name: sahhay-prometheus
+    profiles:
+      - monitoring
+    depends_on:
+      backend:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:9090:9090"
+    volumes:
+      - ./deploy/monitoring/prometheus.yml:/etc/prometheus/prometheus.yml:ro
+      - ./deploy/monitoring/alerts.yml:/etc/prometheus/alerts.yml:ro
+      - prometheus_data:/prometheus
+    command:
+      - "--config.file=/etc/prometheus/prometheus.yml"
+      - "--storage.tsdb.path=/prometheus"
+      - "--storage.tsdb.retention.time=15d"
+    restart: unless-stopped
+    read_only: true
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    cpus: "0.5"
+    mem_limit: 512m
+    pids_limit: 64
+
 volumes:
   caddy_data:
   caddy_config:
+  prometheus_data:

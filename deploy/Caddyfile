@@ -13,8 +13,8 @@
         -Server
     }
 
-    # Restrict internal diagnostics endpoints from public internet access
-    @diagnostics path /api/health/diagnostics /health/diagnostics
+    # Restrict internal diagnostics and metrics endpoints from public internet access
+    @diagnostics path /api/health/diagnostics /health/diagnostics /metrics
     respond @diagnostics 403
 
     reverse_proxy backend:8000 {

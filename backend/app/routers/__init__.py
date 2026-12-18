@@ -3,7 +3,7 @@
 from app.routers.auth import router as auth_router
 from app.routers.chat import router as chat_router
 from app.routers.geocode import router as geocode_router
-from app.routers.health import router as health_router
+from app.routers.health import metrics_router, router as health_router
 from app.routers.helplines import router as helplines_router
 from app.routers.hospitals import router as hospitals_router
 from app.routers.journal import router as journal_router
@@ -26,4 +26,5 @@ __all__ = [
     "hospitals_router",
     "geocode_router",
     "health_router",
+    "metrics_router",
 ]

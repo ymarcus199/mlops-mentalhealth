@@ -1,0 +1,18 @@
+{
+  "title": "Sahhay Production & MLOps Observability (Synthetic Preview Until VPS Provisioned)",
+  "uid": "sahhay-prod-ops",
+  "schemaVersion": 39,
+  "version": 1,
+  "tags": ["sahhay", "mlops", "synthetic-preview"],
+  "panels": [
+    {"id": 1, "title": "API Overview (Requests/s)", "type": "timeseries", "targets": [{"expr": "sum(rate(sahhay_http_requests_total[5m]))"}]},
+    {"id": 2, "title": "Request Latency p95 (s)", "type": "timeseries", "targets": [{"expr": "histogram_quantile(0.95, sum(rate(sahhay_http_request_duration_seconds_bucket[5m])) by (le))"}]},
+    {"id": 3, "title": "HTTP 4xx / 5xx Error Rate", "type": "timeseries", "targets": [{"expr": "sum by (status_class) (rate(sahhay_http_requests_total{status_class=~\"4xx|5xx\"}[5m]))"}]},
+    {"id": 4, "title": "MuRIL Inference Latency p95 & Availability", "type": "timeseries", "targets": [{"expr": "histogram_quantile(0.95, sum(rate(sahhay_muril_inference_duration_seconds_bucket[5m])) by (le))"}, {"expr": "max(sahhay_muril_model_loaded)"}]},
+    {"id": 5, "title": "Container CPU & Memory Usage", "type": "timeseries", "targets": [{"expr": "container_memory_working_set_bytes{name=\"sahhay-backend\"}"}]},
+    {"id": 6, "title": "MLflow Store Availability", "type": "stat", "targets": [{"expr": "sahhay_mlflow_up"}]},
+    {"id": 7, "title": "Database Health & Free Disk %", "type": "stat", "targets": [{"expr": "sahhay_database_up"}, {"expr": "sahhay_disk_free_percent"}]},
+    {"id": 8, "title": "Backup Freshness (Host Exporter)", "type": "stat", "targets": [{"expr": "time() - sahhay_last_backup_timestamp_seconds"}]},
+    {"id": 9, "title": "HTTPS Certificate Days Remaining (Blackbox)", "type": "stat", "targets": [{"expr": "(probe_ssl_earliest_cert_expiry - time()) / 86400"}]}
+  ]
+}

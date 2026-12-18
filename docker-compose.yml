@@ -35,6 +35,10 @@ services:
       - sahhay_app_db:/app/data_db
     restart: unless-stopped
     stop_grace_period: 30s
+    read_only: true
+    tmpfs:
+      - /tmp:rw,nosuid,nodev,size=512m
+      - /home/sahhay:rw,nosuid,nodev,size=64m
     security_opt:
       - no-new-privileges:true
     cap_drop:

@@ -1,0 +1,152 @@
+groups:
+  - name: sahhay-production-alerts
+    rules:
+      - alert: SahhayApiUnavailable
+        expr: up{job="sahhay-backend"} == 0
+        for: 1m
+        labels:
+          severity: critical
+        annotations:
+          summary: "Sahhay API is unreachable"
+          response: "Inspect sahhay-backend container logs and restart/roll back if crashed."
+          human_intervention: "true"
+
+      - alert: SahhayElevated5xxRate
+        expr: sum(rate(sahhay_http_requests_total{status_class="5xx"}[5m])) / clamp_min(sum(rate(sahhay_http_requests_total[5m])), 0.001) > 0.05
+        for: 5m
+        labels:
+          severity: critical
+        annotations:
+          summary: "Sahhay HTTP 5xx error rate exceeds 5%"
+          response: "Check FastAPI logs for unhandled exceptions, DB locks, or Gemini/Overpass timeouts."
+          human_intervention: "true"
+
+      - alert: SahhayHighRequestLatency
+        expr: histogram_quantile(0.95, sum(rate(sahhay_http_request_duration_seconds_bucket[5m])) by (le)) > 2.5
+        for: 5m
+        labels:
+          severity: warning
+        annotations:
+          summary: "Sahhay p95 HTTP request latency exceeds 2.5s"
+          response: "Check MuRIL CPU saturation, LLM timeouts, and concurrent request load."
+          human_intervention: "true"
+
+      - alert: SahhayMurilModelUnavailable
+        expr: max(sahhay_muril_model_loaded) == 0
+        for: 2m
+        labels:
+          severity: critical
+        annotations:
+          summary: "MuRIL distress model is not loaded"
+          response: "Verify /app/models/muril_calibrated_v2 mount, hf_cache volume, and HF_HUB_OFFLINE=1."
+          human_intervention: "true"
+
+      - alert: SahhayMurilInferenceFailures
+        expr: increase(sahhay_muril_inference_total{outcome="error"}[5m]) > 3
+        for: 2m
+        labels:
+          severity: warning
+        annotations:
+          summary: "MuRIL inference errors detected (>3 in 5m)"
+          response: "Check backend logs for tokenizer/PyTorch errors; rule-based fallback remains active."
+          human_intervention: "true"
+
+      - alert: SahhayDatabaseUnavailable
+        expr: sahhay_database_up == 0
+        for: 1m
+        labels:
+          severity: critical
+        annotations:
+          summary: "Application SQLite database check failed"
+          response: "Verify sahhay_app_db volume mount, file permissions (UID 10001), and disk space."
+          human_intervention: "true"
+
+      - alert: SahhayMlflowUnavailable
+        expr: sahhay_mlflow_up == 0
+        for: 5m
+        labels:
+          severity: warning
+        annotations:
+          summary: "MLflow SQLite tracking store unavailable"
+          response: "Verify mlflow_data volume mount and sqlite:////app/mlflow_data/mlflow.db integrity."
+          human_intervention: "true"
+
+      - alert: SahhayLowDiskSpace
+        expr: sahhay_disk_free_percent < 15
+        for: 5m
+        labels:
+          severity: critical
+        annotations:
+          summary: "Host/container disk free space below 15%"
+          response: "Prune old unused Docker images (never volumes) and verify backup retention pruning."
+          human_intervention: "true"
+
+      - alert: SahhayHighCpuUsage
+        expr: rate(process_cpu_seconds_total[5m]) > 1.8
+        for: 10m
+        labels:
+          severity: warning
+        annotations:
+          summary: "Sustained high CPU usage (>1.8 cores)"
+          response: "Inspect request concurrency and MuRIL batching; consider scaling VPS vCPUs."
+          human_intervention: "false"
+
+      - alert: SahhayHighMemoryUsage
+        expr: container_memory_working_set_bytes{name="sahhay-backend"} / 3221225472 > 0.85
+        for: 5m
+        labels:
+          severity: warning
+        annotations:
+          summary: "Backend memory usage exceeds 85% of 3 GiB limit"
+          response: "Inspect worker memory footprint to prevent OOMKill (exit 137)."
+          human_intervention: "true"
+
+      - alert: SahhayBackupFailure
+        expr: time() - sahhay_last_backup_timestamp_seconds > 93600
+        for: 15m
+        labels:
+          severity: critical
+        annotations:
+          summary: "No verified Sahhay backup within 26 hours"
+          response: "Run scripts/backup_sahhay.sh and scripts/verify_sahhay_backup.sh on the VPS."
+          human_intervention: "true"
+
+      - alert: SahhayTlsCertificateExpiringSoon
+        expr: (probe_ssl_earliest_cert_expiry - time()) / 86400 < 14
+        for: 1h
+        labels:
+          severity: warning
+        annotations:
+          summary: "HTTPS TLS certificate expires in less than 14 days"
+          response: "Inspect Caddy ACME renewal logs (docker logs sahhay-caddy) and ports 80/443."
+          human_intervention: "true"
+
+      - alert: SahhayBackupIntegrityFailure
+        expr: sahhay_backup_verified == 0 and sahhay_last_backup_timestamp_seconds > 0
+        for: 5m
+        labels:
+          severity: critical
+        annotations:
+          summary: "Backup integrity verification failed"
+          response: "Inspect manifest SHA-256 / AES-GCM verification logs and re-run backup before pruning."
+          human_intervention: "true"
+
+      - alert: SahhayBackupExecutionFailed
+        expr: sahhay_backup_success == 0 and sahhay_last_backup_timestamp_seconds > 0
+        for: 5m
+        labels:
+          severity: critical
+        annotations:
+          summary: "Encrypted backup execution or encryption failed"
+          response: "Check SAHHAY_BACKUP_KEY_B64 availability, SQLite lock state, and disk space."
+          human_intervention: "true"
+
+      - alert: SahhayOffsiteSyncFailure
+        expr: sahhay_offsite_sync_status == 0 and sahhay_last_backup_timestamp_seconds > 0
+        for: 30m
+        labels:
+          severity: warning
+        annotations:
+          summary: "Encrypted backup not yet synced offsite"
+          response: "Check offsite object storage credentials, network connectivity, and rclone/S3 logs."
+          human_intervention: "true"

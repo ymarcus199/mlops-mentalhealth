@@ -330,6 +330,9 @@ def load_distress_model(background: bool = True) -> None:
                 except Exception as exc:
                     _load_duration_ms = round((time.perf_counter() - t0) * 1000.0, 2)
                     _load_error = type(exc).__name__
+                    from app.metrics import record_muril_load_failure
+
+                    record_muril_load_failure()
                     logger.warning(
                         "Failed to load primary MuRIL classifier (%s). Falling back to legacy model.",
                         type(exc).__name__,
@@ -615,9 +618,14 @@ def predict_distress(text: str) -> dict[str, Any]:
     model = _load_model()
     if model is not None:
         global _inference_count, _inference_error_count
+        from app.metrics import record_muril_inference
+
         _inference_count += 1
+        inf_t0 = time.perf_counter()
+        offline_flag = os.environ.get("HF_HUB_OFFLINE", "").strip() == "1"
         try:
             probs = model.predict_proba([text])[0]
+            record_muril_inference(True, time.perf_counter() - inf_t0, offline_flag)
             classes = model.classes_
             prob_dict = {str(c): float(p) for c, p in zip(classes, probs, strict=False)}
 
@@ -638,6 +646,7 @@ def predict_distress(text: str) -> dict[str, Any]:
             }
         except Exception as exc:
             _inference_error_count += 1
+            record_muril_inference(False, time.perf_counter() - inf_t0, offline_flag)
             logger.warning(
                 "Inference with trained distress model failed (%s). Falling back to rule-based.",
                 type(exc).__name__,

@@ -11,12 +11,13 @@ from pathlib import Path
 from typing import Any
 
 from fastapi import APIRouter, Depends, status
-from fastapi.responses import JSONResponse
+from fastapi.responses import JSONResponse, PlainTextResponse
 from sqlalchemy import text
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from app.config import get_settings
 from app.deps import get_db
+from app.metrics import render_prometheus_metrics
 from app.services.distress import (
     get_distress_diagnostics,
     get_distress_mode,
@@ -26,6 +27,7 @@ from app.services.emotion import get_emotion_mode, get_emotion_status
 
 logger = logging.getLogger(__name__)
 router = APIRouter(prefix="/health", tags=["health"])
+metrics_router = APIRouter(tags=["metrics"])
 
 
 async def _check_app_db(db: AsyncSession) -> str:
@@ -154,3 +156,23 @@ async def diagnostics_check(db: AsyncSession = Depends(get_db)) -> dict[str, Any
         "distress_model": distress_diag,
         "disk_free_percent": disk_free_pct,
     }
+
+
+@metrics_router.get("/metrics", response_class=PlainTextResponse)
+async def prometheus_metrics(db: AsyncSession = Depends(get_db)) -> PlainTextResponse:
+    """Expose bounded-cardinality Prometheus metrics (no PII or secrets)."""
+    db_status = await _check_app_db(db)
+    mlflow_status = _check_mlflow_tracking()
+    distress_diag = get_distress_diagnostics()
+    usage = shutil.disk_usage("/")
+    disk_free_pct = round((usage.free / usage.total) * 100.0, 2) if usage.total else 0.0
+    body = render_prometheus_metrics(
+        db_ok=db_status == "ok",
+        mlflow_ok=mlflow_status == "ok",
+        disk_free_pct=disk_free_pct,
+        distress_diag=distress_diag,
+    )
+    return PlainTextResponse(
+        content=body,
+        media_type="text/plain; version=0.0.4; charset=utf-8",
+    )
