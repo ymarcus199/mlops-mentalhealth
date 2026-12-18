@@ -54,7 +54,10 @@ jobs:
         run: |
           python -m pip install --upgrade pip
           pip install -r backend/requirements.txt -r backend/requirements-ml.txt
+          pip install --no-cache-dir pip-audit
           pip check
+          pip-audit -r backend/requirements.txt --progress-spinner off
+          (cd backend && ruff check . --select E9,F63,F7,F82)
           python backend/scripts/verify_versioning.py
 
       - name: Run full backend pytest suite with coverage
@@ -64,5 +67,33 @@ jobs:
       - name: Validate Compose & backend image (no publish)
         run: |
           docker compose config --quiet
-          docker build --file backend/Dockerfile --tag sahhay-backend:release-candidate ./backend
-          docker run --rm sahhay-backend:release-candidate sh -c "test ! -f /app/.env && id -u | grep -qx 10001"
+          CORS_ORIGINS="https://sahaay.example.org" SAHHAY_DOMAIN="sahaay.example.org" \
+            SAHHAY_BACKEND_IMAGE="ghcr.io/ymarcus199/mlops-mentalhealth/sahhay-backend@sha256:0000000000000000000000000000000000000000000000000000000000000000" \
+            docker compose -f docker-compose.yml -f deploy/docker-compose.prod.yml config --quiet
+          docker build --file backend/Dockerfile --tag sahhay-backend:sha-${GITHUB_SHA} ./backend
+          docker run --rm sahhay-backend:sha-${GITHUB_SHA} sh -c "test ! -f /app/.env && id -u | grep -qx 10001"
+
+      - name: Scan release image for CRITICAL vulnerabilities (Trivy)
+        uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25 # v0.36.0
+        with:
+          image-ref: sahhay-backend:sha-${GITHUB_SHA}
+          scan-type: image
+          format: table
+          severity: CRITICAL
+          exit-code: "1"
+
+      - name: Generate CycloneDX SBOM (Trivy)
+        uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25 # v0.36.0
+        with:
+          image-ref: sahhay-backend:sha-${GITHUB_SHA}
+          scan-type: image
+          format: cyclonedx
+          output: sbom-release-cyclonedx.json
+          exit-code: "0"
+
+      - name: Upload release SBOM artifact
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: sahhay-release-sbom
+          path: sbom-release-cyclonedx.json
+          retention-days: 30
